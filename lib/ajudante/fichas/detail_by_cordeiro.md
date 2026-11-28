@@ -5,7 +5,7 @@ Versão de 28/11/2026. Horas no fuso de Lisboa.
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
 - Entende áudio e fotos (a foto do carro e o comprovante do sinal).
-- Fala português de Portugal (por "tu") ou inglês, conforme o cliente; outra língua, em inglês.
+- Português de Portugal (por "tu") ou inglês, conforme o cliente.
 - WhatsApp: ignora quem está salvo no celular do Martim (28/11; também a meio da conversa). Lembretes e confirmações saem; follow-up não.
 
 ## Agenda
@@ -68,7 +68,7 @@ Versão de 28/11/2026. Horas no fuso de Lisboa.
 - O cliente pediu o Martim; reclamação; cancelamento; não é cliente (ex.: fornecedor).
 - Pedido para hoje ou à porta; negociação de preço; recolha do carro.
 
-Fora desta lista, o agente responde ele próprio. Se disser que passa algo ao Martim, o Martim é avisado.
+Fora da lista responde ele próprio; se diz que passa ao Martim, o Martim é avisado.
 
 ## Lista de espera
 - Ligada.
