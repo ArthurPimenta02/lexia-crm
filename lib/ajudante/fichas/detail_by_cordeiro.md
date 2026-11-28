@@ -1,11 +1,12 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 27/11/2026. Horas no fuso de Lisboa.
+Versão de 28/11/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
 - Entende áudio e fotos (a foto do carro e o comprovante do sinal).
 - Fala português de Portugal (por "tu") ou inglês, conforme o cliente; outra língua, em inglês.
+- Desde 28/11 (pedido do Martim): no WhatsApp, NÃO responde a quem está salvo nos contactos do celular do Martim. Se ele salva alguém a meio da conversa, o agente para logo na mensagem seguinte, e os follow-ups de venda dessa pessoa são encerrados. Confirmações e lembretes de marcações continuam a sair. Instagram e Messenger não mudam.
 
 ## Agenda
 - A fonte é a agenda Google do Martim. Lê também as marcações feitas à mão.
