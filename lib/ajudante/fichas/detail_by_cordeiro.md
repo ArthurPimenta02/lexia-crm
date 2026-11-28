@@ -1,14 +1,15 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 27/11/2026. Horas no fuso de Lisboa.
+Versão de 28/11/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
 - Entende áudio e fotos (a foto do carro e o comprovante do sinal).
-- Fala português de Portugal (por "tu") ou inglês, conforme o cliente; outra língua, em inglês.
+- Português de Portugal (por "tu") ou inglês, conforme o cliente.
+- WhatsApp: ignora quem está salvo no celular do Martim (28/11; também a meio da conversa). Lembretes e confirmações saem; follow-up não.
 
 ## Agenda
-- A fonte é a agenda Google do Martim. Lê também as marcações feitas à mão.
+- Fonte: agenda Google do Martim, incluindo marcações à mão.
 - Martim: de segunda a sexta das 9h às 18h, e no sábado das 9h às 13h.
 - Fechado aos domingos e nos feriados nacionais.
 - Almoço das 12h30 às 13h00; 15 minutos de margem no fim de cada serviço.
@@ -59,15 +60,15 @@ Versão de 27/11/2026. Horas no fuso de Lisboa.
 - Às vezes responde em áudio na voz clonada do Martim (1.ª pessoa, 15% mais rápida), só o áudio (diz preços e horários). Conversa (WhatsApp/Instagram): só respostas longas, nunca a 1.ª nem dados (marcação, sinal, morada), máx. 1 por conversa a cada 24 h, 1 em cada 2. Follow-up: só o de 3 dias e o da data pedida. Falha → texto.
 
 ## Pausas
-- Quando passa a conversa ao Martim, o agente fica calado 24 h: o Martim assume. Escolha do Martim.
+- Ao passar ao Martim, fica calado 24 h (escolha do Martim).
 - Não pausa por marcar nem por mandar lembrete.
-- Antes de cada mensagem confere se o Martim entrou na conversa. Se entrou, o resto não sai.
+- Se o Martim entrou na conversa, o resto não sai.
 
 ## Passa para o Martim (lista fechada)
 - O cliente pediu o Martim; reclamação; cancelamento; não é cliente (ex.: fornecedor).
 - Pedido para hoje ou à porta; negociação de preço; recolha do carro.
 
-Fora desta lista, o agente responde ele próprio. Se disser que passa algo ao Martim, o Martim é avisado.
+Fora da lista responde ele próprio; se diz que passa ao Martim, o Martim é avisado.
 
 ## Lista de espera
 - Ligada.
