@@ -1,6 +1,6 @@
 # Como funciona a Carla, agente da Claudia Leite Spa
 
-Versão de 27/11/2026, em produção desde 24/11. Horas de Nova Iorque.
+Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
@@ -11,13 +11,14 @@ Versão de 27/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 - Cada profissional tem o seu horário:
   - **Claudia**: segunda a quarta das 9h às 19h; quinta e sexta das 9h às 18h.
   - **Jessica**: quarta a sexta das 9h às 19h; sábado das 9h às 14h.
-  - **Suellen**: segunda a sexta das 9h às 17h30.
+  - **Suellen**: segunda a sexta das 9h às 17h.
   - **Priscilla** (enfermeira): sexta das 12h30 às 18h30.
 - Atendimentos ao mesmo tempo: 2 na segunda e na terça, 3 de quarta a sexta, 1 no sábado. 15 minutos entre atendimentos da mesma pessoa.
 - Marca de amanhã até 60 dias à frente.
 - Fechado aos domingos, Thanksgiving, Natal, Ano Novo e 4 de Julho.
 - Cada serviço vai para quem o faz. Ex.: cílios com a Suellen, procedimentos médicos com a Priscilla, PRP capilar só à sexta à tarde.
 - Respeita os horários que a cliente disse que não pode e não repete um serviço que ela já tem marcado.
+- A agenda diz se está cheio, fechado, fora do horário do serviço ou além dos 60 dias. Ano da data corrigido pelo sistema.
 
 ## Preço e promoções
 - O preço sai do catálogo do spa. Na maior parte dos serviços, só fala de preço se a cliente perguntar.
@@ -57,7 +58,7 @@ Versão de 27/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 
 ## Lista de espera
 - Configurável (interruptor "lista de espera").
-- Quem queria um dia cheio é avisada se abrir vaga: uma de cada vez, 2 h para responder, sem reserva.
+- Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.
 
 ## Pausas
 - Quando a equipe escreve, a Carla fica calada 1 hora.
