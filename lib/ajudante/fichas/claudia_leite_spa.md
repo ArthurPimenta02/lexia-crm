@@ -1,4 +1,4 @@
-# Como funciona a Carla, agente da Claudia Leite Spa
+# Como funciona a Lucy, agente da Claudia Leite Spa
 
 Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 
@@ -22,10 +22,10 @@ Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 
 ## Preço e promoções
 - O preço sai do catálogo do spa. Na maior parte dos serviços, só fala de preço se a cliente perguntar.
-- Avaliação: o valor vira crédito no tratamento. A Carla não faz a conta de quanto o tratamento "sai".
+- Avaliação: o valor vira crédito no tratamento. A Lucy não faz a conta de quanto o tratamento "sai".
 - **Promoções com data** (ex.: Black Friday) vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
   - Vale para quem marca e paga dentro do período. A data do atendimento pode ser depois.
-  - A Carla não recebe pagamentos: a equipe envia como pagar.
+  - A Lucy não recebe pagamentos: a equipe envia como pagar.
 - Qualquer outro desconto, cupom, pacote ou gift card passa para a equipe.
 
 ## Marcação e confirmação
@@ -37,16 +37,16 @@ Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 - **Um lembrete 48 h antes**. Se a marcação foi feita com menos de 48 h, sai 12 h antes.
   - Por WhatsApp, das 8h às 21h30. Dois serviços no mesmo dia: um lembrete só.
   - Vale também para marcações feitas à mão pela equipe, se o telefone estiver no evento.
-  - Pede para confirmar a presença. Na resposta, a Carla agradece, cancela ou remarca (regras abaixo).
+  - Pede para confirmar a presença. Na resposta, a Lucy agradece, cancela ou remarca (regras abaixo).
 - Marcação sem telefone: o spa é avisado de que fica sem lembrete.
 
 ## Remarcar e cancelar
-- **Remarcar**: a Carla faz sozinha, pela agenda real, e diz qual horário deixa de valer.
+- **Remarcar**: a Lucy faz sozinha, pela agenda real, e diz qual horário deixa de valer.
 - **Cancelar**: só quando a cliente pede claramente. Apaga e avisa o spa.
 - Só nas que ela marcou e seguem no horário dela; feitas ou movidas pela equipe vão para a equipe.
 
 ## Follow-up (quem parou de responder)
-- 1.º 1 h depois da última resposta da Carla. 2.º cerca de 22 h depois da última mensagem da cliente.
+- 1.º 1 h depois da última resposta da Lucy. 2.º cerca de 22 h depois da última mensagem da cliente.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta.
 - Se a cliente disse quando volta ("te falo sexta"), o follow-up sai nesse dia às 10h.
 - **Follow-ups de 3 e 7 dias** (configurável, interruptor "follow-ups longos"), conforme a temperatura do lead:
@@ -61,7 +61,7 @@ Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 - Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.
 
 ## Pausas
-- Quando a equipe escreve, a Carla fica calada 1 hora.
+- Quando a equipe escreve, a Lucy fica calada 1 hora.
 - Quando passa a conversa para a equipe, fica calada 24 horas.
 - Pausa manual pelo painel: fica calada até a pausa ser tirada.
 - Antes de cada mensagem confere se a equipe entrou na conversa.

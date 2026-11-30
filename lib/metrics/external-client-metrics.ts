@@ -68,7 +68,7 @@ const clientConfigs: Record<string, ExternalClientConfig> = {
       appointmentDateColumn: "inicio",
       dateColumn: "criado_no_google",
       hasClienteSlug: true,
-      // As que a Carla marcou (como a Miranda, cuja tabela é a do agente): a conversão é do agente.
+      // As que a Lucy marcou (como a Miranda, cuja tabela é a do agente): a conversão é do agente.
       onlyWhere: { column: "origem", value: "agente" },
       serviceColumn: "servico",
       statusColumn: "estado",
