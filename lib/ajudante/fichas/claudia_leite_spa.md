@@ -58,7 +58,7 @@ Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
 
 ## Lista de espera
 - Configurável (interruptor "lista de espera").
-- Só para dia cheio que possa abrir vaga: uma de cada vez, 2 h para responder, sem reserva.
+- Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.
 
 ## Pausas
 - Quando a equipe escreve, a Carla fica calada 1 hora.
