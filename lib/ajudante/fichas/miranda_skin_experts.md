@@ -1,6 +1,6 @@
 # Como funciona a Carol, agente da Miranda Skin Experts
 
-Versão em produção de 24/11/2026. Horas no fuso de Boston.
+Versão em produção de 30/11/2026. Horas no fuso de Boston.
 
 ## Canais e idiomas
 - Atende no WhatsApp e no Direct do Instagram.
@@ -9,8 +9,9 @@ Versão em produção de 24/11/2026. Horas no fuso de Boston.
 - Não atende números salvos no celular do Samuel nem contatos bloqueados no painel.
 
 ## Agenda
-- A fonte é a agenda Google do Samuel. Só oferece horários que a agenda devolveu livres. Lê as marcações que o cliente já tem e respeita o que ele disse que não pode ("de manhã não", "só depois das 5").
+- A fonte é a agenda Google do Samuel. Só oferece horários livres nela. Lê as marcações que o cliente já tem e respeita o que ele disse que não pode ("de manhã não", "só depois das 5").
 - Marca de amanhã até 60 dias à frente. Nunca marca para hoje: se o cliente pede hoje, tenta fechar para amanhã e avisa a equipe.
+- Dia ou período só é "cheio" se a agenda está ocupada; sem atendimento, diz isso.
 - Domingo fechado.
 - Samuel, de segunda a sexta: início entre 3:30 PM e 7:00 PM. Terça e quinta tudo termina até 7:30 PM; nos outros dias, até 8:00 PM.
 - Sábado: das 10 AM às 8 PM. Pedido de sábado antes das 10 AM: não nega nem confirma, a equipe avalia caso a caso.
@@ -20,7 +21,7 @@ Versão em produção de 24/11/2026. Horas no fuso de Boston.
 - Na primeira resposta a quem veio de um anúncio, fala do que o anúncio oferecia.
 - Conduz para a Consulta de Avaliação com o Samuel: primeiro explica o serviço e pergunta o que incomoda o cliente, depois convida.
 - Preço: segue a regra de cada serviço. Em muitos, só diz valores se o cliente insistir.
-- Cliente dá prazo ("respondo na quarta"): ela só diz que aguarda, sem oferecer horário; se ele pedir horários junto, oferece.
+- Cliente dá prazo ("respondo na quarta"): ela só diz que aguarda; só oferece horários se ele pedir.
 - Endereço pedido vai sempre na resposta.
 - Promoções: só as oficiais da ficha dos serviços (ex.: a tabela da primeira sessão de laser por número de áreas). Nunca cria desconto, brinde ou condição especial.
 
@@ -31,8 +32,8 @@ Versão em produção de 24/11/2026. Horas no fuso de Boston.
 - **Depois de marcar, a Carol fica em silêncio para sempre naquele número.** Pedido do Samuel: daí em diante só a equipe responde.
 
 ## Lembretes
-- Um lembrete por consulta, por WhatsApp, entre 24 h e 2 h antes da hora. Só sai entre 7h e 20h, qualquer dia, inclusive domingo.
-- Pede para o cliente confirmar presença e diz que, se houver imprevisto, remarca.
+- Um lembrete por consulta, por WhatsApp, entre 24 h e 2 h antes da hora. Só sai entre 7h e 20h, também no domingo.
+- Pede para confirmar presença e diz que, se houver imprevisto, remarca.
 - Depois do lembrete, a conversa fica em pausa: a resposta do cliente é lida só pela equipe, não pela Carol.
 
 ## Remarcar e cancelar
@@ -46,7 +47,7 @@ Versão em produção de 24/11/2026. Horas no fuso de Boston.
 - 1.º cerca de 1 h depois e 2.º cerca de 24 h depois. Só de segunda a sábado, das 7h às 20h.
 - Se o cliente combinou um dia ("fala comigo sexta"), o follow-up sai nesse dia.
 - No Instagram só dentro das 24 h da Meta; fora disso, o Samuel é avisado para retomar à mão.
-- Alguns follow-ups levam um áudio gravado pelo Samuel.
+- Alguns levam um áudio gravado pelo Samuel.
 - **Follow-ups de 3 e 7 dias** (configurável, interruptor "follow-ups longos"): a IA classifica o lead.
   - Frio: só os de 1 h e 24 h.
   - Morno: mais um aos 7 dias.
