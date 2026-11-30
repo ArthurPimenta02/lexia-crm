@@ -36,7 +36,7 @@ const correr = async (slug: string, args: Record<string, unknown> = {}) => (awai
 // Uma frase que só existe na ficha de cada cliente.
 const MARCA: Record<string, RegExp> = {
   asteric: /Pix gerado/,
-  claudia_leite_spa: /Carla/,
+  claudia_leite_spa: /Lucy/,
   detail_by_cordeiro: /Martim/,
   jessica_beauty: /Ainda sem agente configurado/,
   miranda_skin_experts: /Carol/,
@@ -81,7 +81,7 @@ test("ferramenta: cada empresa só recebe a SUA ficha, mesmo que o modelo peça 
     const d = await correr(slug, { cliente: "asteric", slug: "asteric" });
     assert.equal(d.ficha, fichaDoAgente(slug));
     for (const outro of SLUGS_COM_FICHA.filter((s) => s !== slug)) assert.notEqual(d.ficha, fichaDoAgente(outro));
-    assert.doesNotMatch(d.ficha ?? "", slug === "miranda_skin_experts" ? /Martim|Carla/ : slug === "detail_by_cordeiro" ? /Carol|Carla/ : /Carol|Martim/);
+    assert.doesNotMatch(d.ficha ?? "", slug === "miranda_skin_experts" ? /Martim|Lucy/ : slug === "detail_by_cordeiro" ? /Carol|Lucy/ : /Carol|Martim|Carla/);
   }
 });
 

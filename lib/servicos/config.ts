@@ -237,7 +237,7 @@ const agendaveisConfigs: Record<string, ServicosAgendaveisConfig> = {
       modo: "texto",
     },
     // 25/11: o app e o painel marcam para todos os clientes com Google (pedido do Arthur);
-    // antes ficava só leitura porque as marcações eram só da Carla.
+    // antes ficava só leitura porque as marcações eram só da Lucy.
     moeda: "USD",
     precoColumn: "preco",
     tabela: "servicos_claudia",

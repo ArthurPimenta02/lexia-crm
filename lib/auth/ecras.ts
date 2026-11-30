@@ -63,7 +63,7 @@ export type EcraDoPainel = (typeof ECRAS_DO_PAINEL)[number];
  */
 const ecrasPorCliente: Record<string, readonly EcraDoPainel[]> = {
   braz_insurance: ["/app/area-testes"],
-  // 13/11: claudia_leite_spa saiu daqui — vê o painel inteiro (a Carla está pronta para produção).
+  // 13/11: claudia_leite_spa saiu daqui — vê o painel inteiro (a Lucy está pronta para produção).
   // 06/11: conta de demonstração (revisor da Apple). Vê o painel com dados fictícios, menos a Área de
   // testes e as Execuções: nesta empresa a Área de testes fala com a cópia da Carol (Miranda).
   // 20/11: a Jessica entra para testar a Lexie (agente em código, /lexia-agente-jessica/) e dar

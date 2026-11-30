@@ -27,7 +27,7 @@ Versão de 30/11/2026. Horas no fuso de Lisboa.
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo: "Então sexta-feira, 18/12 às 09:30, … a partir de 85€, certo?".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
-- Ao marcar: cria o evento, avisa o Martim (e o sócio) e manda a confirmação com o sinal.
+- Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal.
 - Quando chega o comprovante, avisa o Martim.
 - Depois de marcar, continua a responder.
 

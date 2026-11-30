@@ -89,7 +89,7 @@ const clientConfigs: Record<string, AgentLocksClientConfig> = {
   // são `lexia:claudia_leite_spa:<canal>:v1:<tipo>:<conversa>` (producao/entrada.ts `chave`), a
   // intervenção da equipe pausa 1 h (CONFIG.ttlIntervencao = 3600) e o handoff 24 h (86400).
   // Sem pausa eterna. O Redis é o Upstash próprio da Claudia (CLAUDIA_UPSTASH_REDIS_REST_*).
-  // Sem esta entrada o painel não pausava nem mostrava as pausas da Carla (o Detail esteve
+  // Sem esta entrada o painel não pausava nem mostrava as pausas da Lucy (o Detail esteve
   // meses assim pelo mesmo motivo).
   claudia_leite_spa: {
     envPrefix: "CLAUDIA",
