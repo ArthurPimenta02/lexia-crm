@@ -1,33 +1,33 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 28/11/2026. Horas no fuso de Lisboa.
+Versão de 30/11/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
-- Entende áudio e fotos (a foto do carro e o comprovante do sinal).
+- Entende áudio e fotos (carro, comprovante do sinal).
 - Português de Portugal (por "tu") ou inglês, conforme o cliente.
-- WhatsApp: ignora quem está salvo no celular do Martim (28/11; também a meio da conversa). Lembretes e confirmações saem; follow-up não.
+- WhatsApp: ignora quem está salvo no celular do Martim (também a meio da conversa). Lembretes e confirmações saem; follow-up não.
 
 ## Agenda
-- Fonte: agenda Google do Martim, incluindo marcações à mão.
-- Martim: de segunda a sexta das 9h às 18h, e no sábado das 9h às 13h.
-- Fechado aos domingos e nos feriados nacionais.
-- Almoço das 12h30 às 13h00; 15 minutos de margem no fim de cada serviço.
+- Fonte: agenda Google do Martim.
+- Martim: seg–sex 9h–18h, sábado 9h–13h. Fechado aos domingos e feriados nacionais.
+- Almoço 12h30–13h00; 15 min de margem no fim de cada serviço.
 - Marca de amanhã até 60 dias à frente. Pedido para hoje passa para o Martim.
-- Avaliações presenciais: 15 minutos, só com o Martim.
+- Avaliações: 15 min, só com o Martim; não impedem serviços.
+- Serviço que passa do fecho: sem vaga no próprio dia para o pedido (ou se quiser essa hora), fica pronto no dia seguinte, com aviso, se o estúdio abrir e houver espaço.
 - Respeita o que o cliente disse que não pode.
 
 ## Preço e sinal
 - O preço sai da tabela do Martim, pela categoria do carro. A IA nunca o calcula.
 - Diz "a partir de". O valor máximo só se o cliente perguntar. Nunca dá desconto. Não repete preço já dito.
 - Se recomenda um serviço, não pergunta "qual dos dois". Um "ok" não é escolha.
-- Sinal de 40% para fechar a marcação. Os dados de pagamento (IBAN e MB WAY) vão na mensagem de confirmação, escrita pelo sistema.
+- Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
 
 ## Marcação e confirmação
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo: "Então sexta-feira, 18/12 às 09:30, … a partir de 85€, certo?".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
-- Ao marcar: cria o evento na agenda, avisa o Martim (e o sócio) e manda a confirmação com o sinal.
+- Ao marcar: cria o evento, avisa o Martim (e o sócio) e manda a confirmação com o sinal.
 - Quando chega o comprovante, avisa o Martim.
 - Depois de marcar, continua a responder.
 
@@ -46,7 +46,7 @@ Versão de 28/11/2026. Horas no fuso de Lisboa.
 - Só nas que o agente marcou e seguem no horário dele; feitas ou movidas pelo Martim vão para ele.
 
 ## Follow-up (quem parou de responder)
-- Nunca há follow-up de 1 h (desde 25/11). WhatsApp: 20 h, 3 dias e 7 dias (os longos pela temperatura, com o interruptor "follow-ups longos"; frio só o de 20 h). Os longos: até 10/dia, seg–sáb, 10h–18h.
+- Nunca há follow-up de 1 h. WhatsApp: 20 h, 3 dias e 7 dias (os longos pela temperatura, com o interruptor "follow-ups longos"; frio só o de 20 h). Os longos: até 10/dia, seg–sáb, 10h–18h.
 - Instagram e Messenger: só o de ~20 h (janela de 24 h da Meta); depois o Martim recebe aviso.
 - Na dúvida não sai. Não sai a quem: tem marcação na agenda, está com o Martim, disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
 - Deu data ("semana que vem aviso"): uma mensagem nessa data e mais nenhuma.
@@ -56,7 +56,7 @@ Versão de 28/11/2026. Horas no fuso de Lisboa.
 - Uma língua por mensagem; duração da tabela; no Instagram dá o WhatsApp (+351 911 702 463) se pedirem.
 - Não repete a abertura, a pergunta das vagas nem o emoji. Sem o carro, dá a faixa de preço (citadino e carro grande).
 
-## Áudios (desde 27/11)
+## Áudios
 - Às vezes responde em áudio na voz clonada do Martim (1.ª pessoa, 15% mais rápida), só o áudio (diz preços e horários). Conversa (WhatsApp/Instagram): só respostas longas, nunca a 1.ª nem dados (marcação, sinal, morada), máx. 1 por conversa a cada 24 h, 1 em cada 2. Follow-up: só o de 3 dias e o da data pedida. Falha → texto.
 
 ## Pausas
