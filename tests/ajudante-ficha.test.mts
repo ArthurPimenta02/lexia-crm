@@ -38,7 +38,7 @@ const MARCA: Record<string, RegExp> = {
   asteric: /Pix gerado/,
   claudia_leite_spa: /Lucy/,
   detail_by_cordeiro: /Martim/,
-  jessica_beauty: /Ainda sem agente configurado/,
+  jessica_beauty: /Lexie/,
   miranda_skin_experts: /Carol/,
 };
 
@@ -111,7 +111,8 @@ test("ferramenta: interruptores lidos de lexia_clientes, só os que o agente usa
   const jes = await correr("jessica_beauty");
   assert.deepEqual(jes.interruptores, []);
   assert.match(jes.conta ?? "", /inativo/);
-  assert.match(jes.ficha ?? "", /Ainda sem agente configurado/);
+  assert.match(jes.ficha ?? "", /só atende se a conta estiver no ar/);
+  assert.match(jes.modo_teste ?? "", /modo de teste/);
 });
 
 test("ferramenta: o CRM falhou → a ficha sai na mesma e os interruptores dizem que não se leram", async () => {

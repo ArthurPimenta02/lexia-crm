@@ -61,6 +61,7 @@ test("os prazos configurados são os que foram medidos nos workflows", async () 
   assert.deepEqual(getAgentLocksClientSlugs().sort(), [
     "claudia_leite_spa",
     "detail_by_cordeiro",
+    "jessica_beauty",
     "miranda_skin_experts",
   ]);
   assert.deepEqual(getStatusTtls("detail_by_cordeiro"), detail);
@@ -69,4 +70,8 @@ test("os prazos configurados são os que foram medidos nos workflows", async () 
   const claudia = getStatusTtls("claudia_leite_spa");
   assert.ok(claudia, "a Claudia tem prazos configurados");
   assert.deepEqual(Object.values(claudia!).sort((a, b) => Number(a) - Number(b)), [3600, 86400]);
+  // Jessica (01/12): os mesmos prazos (CONFIG da Lexie).
+  const jessica = getStatusTtls("jessica_beauty");
+  assert.ok(jessica, "a Jessica tem prazos configurados");
+  assert.deepEqual(Object.values(jessica!).sort((a, b) => Number(a) - Number(b)), [3600, 86400]);
 });
