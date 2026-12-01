@@ -1,10 +1,11 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 30/11/2026, em produção desde 24/11. Horas de Nova Iorque.
+Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
 - Português do Brasil, inglês ou espanhol, na língua da cliente (+55 → português), uma língua por mensagem. No Instagram, se pedirem, dá o WhatsApp +1 617-820-1023.
+- Anúncio de origem: só o da chegada (1.º minuto da ficha).
 
 ## Agenda
 - A fonte são as agendas Google das profissionais. Só oferece horários que a agenda devolveu. Duração sempre a do catálogo.
