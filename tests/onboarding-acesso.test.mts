@@ -73,11 +73,11 @@ test("equipe da Lexia: a empresa pedida, mas só se existir", async () => {
   assert.equal(await acessoAoOnboarding(), null, "sem cliente escolhido não há acesso");
 });
 
-test("a conta da Jessica abre só a Área de testes (onde aterra) e os Feedbacks", () => {
+test("a conta da Jessica abre só a Área de testes (onde aterra), as Conversas, os Handoffs e os Feedbacks (01/12)", () => {
   const J = "jessica_beauty";
   assert.equal(ecras.soOnboarding(J), false, "já não está só no onboarding: o menu mostra as telas, as outras 'Em breve'");
   assert.equal(ecras.ecraDeEntrada(J), "/app/area-testes");
-  const abertas = ["/app/area-testes", "/app/feedbacks"];
+  const abertas = ["/app/area-testes", "/app/conversas", "/app/handoffs", "/app/feedbacks"];
   for (const ecra of ecras.ECRAS_DO_PAINEL) assert.equal(ecras.ecraPermitido(J, ecra), abertas.includes(ecra), ecra);
   // quem vê o painel inteiro não está em onboarding; a demo da Braz também não
   assert.equal(ecras.soOnboarding("detail_by_cordeiro"), false);

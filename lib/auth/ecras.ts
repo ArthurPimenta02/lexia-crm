@@ -69,7 +69,8 @@ const ecrasPorCliente: Record<string, readonly EcraDoPainel[]> = {
   // 20/11: a Jessica entra para testar a Lexie (agente em código, /lexia-agente-jessica/) e dar
   // feedback. Só a Área de testes (onde aterra) e os Feedbacks; o resto do painel fica "Em breve".
   // Antes (16/11) a conta só abria o onboarding.
-  jessica_beauty: ["/app/area-testes", "/app/feedbacks"],
+  // 01/12: tudo pronto para ativar; abre também as Conversas e os Handoffs (vazios até a Lexie ser ativada).
+  jessica_beauty: ["/app/area-testes", "/app/conversas", "/app/handoffs", "/app/feedbacks"],
   // 24/11: Kelly (K-Glow Aesthetics, Philadelphia) começa o onboarding com o entrevistador, como a Jessica a 16/11.
   // 26/11: onboarding acabado; a Kelly entra para testar a Anna (agente em código, /lexia-agente-kglow/) e dar
   // feedback. Aterra na Área de testes; o onboarding continua aberto para ela rever o que respondeu.

@@ -99,6 +99,16 @@ const clientConfigs: Record<string, AgentLocksClientConfig> = {
     statusTtlHandoff: 86400,
     statusTtlIntervencao: 3600,
   },
+  // Jessica Bruns Beauty Studio (01/12/2026): as mesmas chaves e prazos, no Redis próprio dela
+  // (JESSICA_UPSTASH_REDIS_REST_*: mesma API REST, num servidor da Lexia). A Lexie ainda não está ativada.
+  jessica_beauty: {
+    envPrefix: "JESSICA",
+    eternalPauseChannels: [],
+    namespacePrefix: "lexia:jessica_beauty:",
+    namespaceSuffix: ":v1",
+    statusTtlHandoff: 86400,
+    statusTtlIntervencao: 3600,
+  },
 };
 
 const allowedChannels = ["whatsapp", "instagram", "messenger"];
