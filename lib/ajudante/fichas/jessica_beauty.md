@@ -18,7 +18,9 @@ Versão de 01/12/2026. Horas de Boston.
 - **Jessica**: sobrancelhas (micropigmentação), injetáveis, laser e avaliações. **Millena**: design, henna, laminação, spa de sobrancelha e Hydra Lips. Micropigmentação labial: as duas.
 
 ## Preço e avaliação
-- O preço sai do catálogo e só é dito se a cliente perguntar. Não dá desconto nem negocia.
+- Funil, um passo por mensagem: entende o que ela procura e explica o serviço (só com a ficha), pergunta se já fez, recomenda e convida. **Horários só depois do "sim" dela ou se ela pedir.** Nos simples (design, henna, laminação, spa e Hydra Lips), uma pergunta e o convite.
+- O preço só sai se ela perguntar, sem horários junto. Nos personalizados, espera uma vez até ela dizer o que procura; se insistir, sai logo. Não dá desconto nem negocia.
+- Sobrancelha já feita por outra profissional: pede uma foto e passa para a Jessica avaliar antes de marcar.
 - A avaliação dura 30 minutos e é com a Jessica. Custa US$ 30, abatidos do procedimento se ela fechar. O valor aparece no resumo.
 - Alguns serviços, como os preenchimentos, só marcam a avaliação.
 - Promoções vêm de uma tabela, com as datas e as condições.
@@ -35,7 +37,7 @@ Versão de 01/12/2026. Horas de Boston.
 - Valem também para as marcações feitas pela equipe, se tiverem telefone. Sem telefone, a equipe é avisada.
 
 ## Remarcar e cancelar
-- Faz sozinha só no que ela marcou e que continua no horário dela. O resto vai para a equipe.
+- **Sempre com a equipe**, também na resposta ao lembrete. A Lexie acolhe, avisa a equipe e não mexe na agenda. Trocar de horário antes de confirmar é marcação normal.
 
 ## Passa para a equipe
 - Saúde, gravidez, alergia ou remédio; problema depois do procedimento; reclamação; valor da avaliação; encaixe; ou quando pedem uma pessoa.
@@ -43,8 +45,9 @@ Versão de 01/12/2026. Horas de Boston.
 - O que a cliente escreveu na pausa pode ser respondido depois, se a equipe não tiver respondido.
 
 ## Follow-up (quem parou de responder)
-- O 1.º sai cerca de 1 h depois da resposta da Lexie, e o 2.º cerca de 22 h depois da última mensagem da cliente. Quem adiou tem um ritmo mais leve.
-- Os de 3 e 7 dias e a lista de espera estão desligados.
+- 1 h depois da resposta da Lexie e 24 h depois da última mensagem da cliente (no Instagram, às 22 h). Um de cada vez, com 2 a 5 minutos entre envios. Quem adiou tem um ritmo mais leve.
+- **3 e 7 dias**, só no WhatsApp e pelo interesse: quente recebe os dois, morno só o de 7 dias, frio nenhum. Até 10 por dia.
+- Não sai para quem já marcou, recusou, foi rude, está em pausa, bloqueada ou salva no celular. Lista de espera desligada.
 
 ## O que a Lexie não faz
-- Não diagnostica, não libera nem proíbe por motivo de saúde, não pede número de cartão e não responde a quem está bloqueado no painel.
+- Não diagnostica, não libera nem proíbe por motivo de saúde, não pede número de cartão e não responde a quem está bloqueado no painel ou salvo no celular da Jessica (só WhatsApp; a conversa fica no painel e os lembretes continuam).

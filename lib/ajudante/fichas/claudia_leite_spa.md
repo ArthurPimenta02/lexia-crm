@@ -22,7 +22,8 @@ Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
 - A agenda diz se está cheio, fechado, fora do horário do serviço ou além dos 60 dias. Ano da data corrigido pelo sistema.
 
 ## Preço e promoções
-- O preço sai do catálogo do spa. Na maior parte dos serviços, só fala de preço se a cliente perguntar.
+- Funil: entende, recomenda e convida. **Horários só com o "sim" ou a pedido.** Só explica serviços com texto do spa.
+- O preço sai do catálogo, só se ela perguntar e sem horários junto.
 - Avaliação: o valor vira crédito no tratamento. A Lucy não faz a conta de quanto o tratamento "sai".
 - **Promoções com data** (ex.: Black Friday) vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
   - Vale para quem marca e paga dentro do período. A data do atendimento pode ser depois.
@@ -47,14 +48,14 @@ Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
 - Só nas que ela marcou e seguem no horário dela; feitas ou movidas pela equipe vão para a equipe.
 
 ## Follow-up (quem parou de responder)
-- 1.º 1 h depois da última resposta da Lucy. 2.º cerca de 22 h depois da última mensagem da cliente.
+- 1.º em 1 h e 2.º cerca de 22 h depois da mensagem dela, um de cada vez.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta.
 - Se a cliente disse quando volta ("te falo sexta"), o follow-up sai nesse dia às 10h.
-- **Follow-ups de 3 e 7 dias** (configurável, interruptor "follow-ups longos"), conforme a temperatura do lead:
+- **Follow-ups de 3 e 7 dias** (interruptor "follow-ups longos"), pela temperatura:
   - Morno: mais um aos 7 dias.
   - Quente: mais um aos 3 dias e outro aos 7 dias.
   - Só por WhatsApp, no máximo 10 por dia, de segunda a sábado das 10h às 18h.
-- Cada follow-up muda de abordagem e não repete a pergunta do anterior.
+- Nunca repete a pergunta anterior.
 - Nunca sai com marcação feita, à espera do "sim" do resumo, em pausa, depois de recusa ou despedida, em reclamação ou em conversa conduzida pela equipe.
 
 ## Lista de espera
