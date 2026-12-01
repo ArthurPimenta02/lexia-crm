@@ -47,7 +47,7 @@ Versão de 01/12/2026. Horas de Boston.
 ## Follow-up (quem parou de responder)
 - 1 h depois da resposta da Lexie e 24 h depois da última mensagem da cliente (no Instagram, às 22 h). Um de cada vez, com 2 a 5 minutos entre envios. Quem adiou tem um ritmo mais leve.
 - **3 e 7 dias**, só no WhatsApp e pelo interesse: quente recebe os dois, morno só o de 7 dias, frio nenhum. Até 10 por dia.
-- Não sai para quem já marcou, recusou, foi rude, está em pausa, bloqueada ou salva no celular. Lista de espera desligada.
+- Não sai para quem já marcou, recusou, foi rude, está em pausa ou bloqueada. Lista de espera desligada.
 
 ## O que a Lexie não faz
-- Não diagnostica, não libera nem proíbe por motivo de saúde, não pede número de cartão e não responde a quem está bloqueado no painel ou salvo no celular da Jessica (só WhatsApp; a conversa fica no painel e os lembretes continuam).
+- Não diagnostica, não libera nem proíbe por motivo de saúde, não pede número de cartão e não responde a quem está na lista de bloqueados (a conversa fica no painel; quem está bloqueado também não recebe follow-up nem lembrete). Estar salvo no celular da Jessica não bloqueia.
