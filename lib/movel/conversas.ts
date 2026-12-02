@@ -110,6 +110,10 @@ function previaDe(l: Linha) {
 export async function listarConversas(clienteSlug: string, agora = new Date(), dias = DIAS_DA_LISTA): Promise<ResumoConversa[]> {
   const base = createAdminClient();
   const desde = new Date(agora.getTime() - dias * 86_400_000).toISOString();
+  // 02/12: o que não depende das mensagens começa já (antes esperava pelas páginas: ~1 s a mais).
+  const travasP = (ehContaDemo(clienteSlug) ? travasDemo() : listAgentLocks(clienteSlug)).catch(() => ({ locks: [] as AgentLock[] }));
+  const esperasP = listarEsperas(clienteSlug, agora).catch(() => []);
+  const temperaturasP = lerTemperaturas(base, clienteSlug).catch(() => new Map());
   const linhas: Linha[] = [];
   for (let de = 0; de < 12_000; de += 1000) {
     const { data, error } = await base
@@ -117,6 +121,8 @@ export async function listarConversas(clienteSlug: string, agora = new Date(), d
       .select("id, identificador_conversa, direccao, origem, tipo, criado_em")
       .eq("cliente_slug", clienteSlug)
       .gte("criado_em", desde)
+      // 02/12: as conversas da Área de testes ("teste:…") não são de clientes — o painel web já as tirava.
+      .not("identificador_conversa", "like", "teste:%")
       .order("criado_em", { ascending: false })
       .range(de, de + 999);
     if (error) throw new Error("Não foi possível ler as conversas.");
@@ -150,9 +156,9 @@ export async function listarConversas(clienteSlug: string, agora = new Date(), d
     conversas.length
       ? base.from("lexia_contactos").select("identificador_conversa, nome, telefone").eq("cliente_slug", clienteSlug).in("identificador_conversa", conversas.slice(0, 1000))
       : Promise.resolve({ data: [] as { identificador_conversa: string; nome: string | null; telefone: string | null }[] }),
-    (ehContaDemo(clienteSlug) ? travasDemo() : listAgentLocks(clienteSlug)).catch(() => ({ locks: [] as AgentLock[] })),
-    listarEsperas(clienteSlug, agora).catch(() => []),
-    lerTemperaturas(base, clienteSlug).catch(() => new Map()),
+    travasP,
+    esperasP,
+    temperaturasP,
   ]);
   // "À espera" vem SEMPRE da lista única (lib/movel/esperas.ts): é o mesmo
   // número da aba, do chip e do ícone do iPhone.
