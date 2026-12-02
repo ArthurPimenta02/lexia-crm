@@ -114,6 +114,7 @@ test("preferências: omissões iguais às do serviço; cada um só grava as suas
     pediu_pessoa: true,
     resumo_manha: true,
     resumo_semana: true,
+    sinal_pendente: true,
     todos_os_clientes: false,
   });
 

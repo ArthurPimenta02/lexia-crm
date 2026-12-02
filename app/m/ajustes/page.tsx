@@ -4,6 +4,7 @@ import { esperasPorEmpresa } from "@/lib/movel/esperas";
 import { iniciais } from "@/lib/movel/formato";
 import { NOME_DO_IDIOMA } from "@/lib/i18n/idiomas";
 import { COOKIE_MODO_MOVEL, modoValido } from "@/lib/movel/modo";
+import { temSinal } from "@/lib/sinais/config";
 import { cookies } from "next/headers";
 
 import Link from "next/link";
@@ -74,10 +75,12 @@ export default async function AjustesMovel() {
           confirmar: t("Confirmar quem veio (20h30)"),
           espera: t("Clientes esperando"),
           resumos: t("Resumos"),
+          sinal: t("À espera de sinal"),
           todos: t("Todas as empresas"),
           erro: t("Não foi possível gravar."),
         }}
         admin={c.admin}
+        sinal={temSinal(c.clienteSlug)}
       />
 
       <div className="m-rotulo-g">{t("App")}</div>
