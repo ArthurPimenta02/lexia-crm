@@ -14,8 +14,8 @@
 --
 -- Só um pedido vivo (aguarda/pago) por conversa. Só a service role lê e escreve
 -- (o painel lê com a service role e filtra pela empresa da sessão), como as presenças.
+-- Sem begin/commit: no SQL Editor do Supabase um bloco com begin/commit chegou a não gravar (20/11).
 
-begin;
 
 create table if not exists public.lexia_sinais (
   id uuid primary key default gen_random_uuid(),
@@ -68,4 +68,3 @@ alter table public.lexia_app_preferencias add constraint lexia_app_preferencias_
   'todos_os_clientes', 'campanha'
 ));
 
-commit;
