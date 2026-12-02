@@ -2,6 +2,7 @@ import "server-only";
 
 import { normalizarTelefone, pareceTelefone } from "@/lib/clientes/telefone";
 import { agendaDe, criarEvento, ocupadoEntre } from "@/lib/agenda/google";
+import { extraDoAlmoco, feriadoPT } from "@/lib/agenda/regras-detail";
 import { getClientTimezone, instanteNoFuso } from "@/lib/clientes/timezone";
 import { getMoedaDoCliente } from "@/lib/servicos/config";
 import {
@@ -307,8 +308,15 @@ export async function prepararNovaMarcacao({
     return recusar("A duração precisa ser um número de minutos acima de zero.");
   }
 
+  // 02/12: no Detail, um serviço que atravessa o almoço (12:30–13:00) acaba 30 min depois — a mesma conta do agente.
+  const extraAlmoco = (() => {
+    if (clienteSlug !== "detail_by_cordeiro") return 0;
+    const { diaDaSemana: d, horaDecimal: h } = diaEHoraNoFuso(inicioIso, timeZone);
+    const j = horarioPorCliente[clienteSlug]?.[executor.chave]?.(d);
+    return j ? extraDoAlmoco(Math.round(h * 60), duracaoMinutos, j[1]) : 0;
+  })();
   const fimIso = new Date(
-    new Date(inicioIso).getTime() + duracaoMinutos * 60_000,
+    new Date(inicioIso).getTime() + (duracaoMinutos + extraAlmoco) * 60_000,
   ).toISOString();
 
   let valor: number | null = null;
@@ -343,8 +351,9 @@ export async function prepararNovaMarcacao({
   const avisos: AvisoDaMarcacao[] = [];
   const { diaDaSemana, horaDecimal } = diaEHoraNoFuso(inicioIso, timeZone);
   const horario = horarioPorCliente[clienteSlug]?.[executor.chave] ?? null;
-  const janela = horario?.(diaDaSemana) ?? null;
-  const fimDecimal = horaDecimal + duracaoMinutos / 60;
+  // 02/12: feriado de Portugal = o Martim não trabalha (o app oferecia o 08/12).
+  const janela = clienteSlug === "detail_by_cordeiro" && feriadoPT(dia) ? null : horario?.(diaDaSemana) ?? null;
+  const fimDecimal = horaDecimal + (duracaoMinutos + extraAlmoco) / 60;
 
   if (new Date(inicioIso).getTime() < Date.now()) {
     avisos.push({

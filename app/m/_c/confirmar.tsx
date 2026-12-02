@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 
 import { presencaMovel } from "../agenda/[id]/acoes";
+import { erroDeRede } from "@/app/m/_c/sem-rede";
 
 export type ItemConfirmar = { id: string; quando: string; nome: string; servico: string | null };
 type Textos = { compareceu: string; faltou: string; titulo: string; verTodos: string | null };
@@ -25,7 +26,7 @@ export function ListaConfirmar({ itens, textos: t, compacto }: { compacto: boole
     setFeitos((s) => new Set(s).add(id));
     setErro(null);
     inicia(async () => {
-      const r = await presencaMovel(id, p);
+      const r = await presencaMovel(id, p).catch(() => ({ erro: erroDeRede(), ok: false as const }));
       if (!r.ok) {
         setFeitos((s) => { const n = new Set(s); n.delete(id); return n; });
         setErro(r.erro);

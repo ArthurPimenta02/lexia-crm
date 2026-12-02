@@ -1,5 +1,7 @@
 import "server-only";
 
+import { comecaNoAlmoco, extraDoAlmoco, feriadoPT, MARGEM_DETAIL_MIN } from "@/lib/agenda/regras-detail";
+
 import { agendaDe, agendasDe } from "@/lib/agenda/google";
 import { horarioPorCliente } from "@/lib/agenda/marcar";
 import { canalQuePedeNota, isCanalDeAquisicao, type CanalDeAquisicao } from "@/lib/clientes/ficha";
@@ -144,11 +146,14 @@ export async function horariosLivres({
   clienteSlug,
   dia,
   duracaoMinutos,
+  excluirId,
   executor,
 }: {
   clienteSlug: string;
   dia: string;
   duracaoMinutos: number;
+  /** Remarcar: o próprio agendamento (id do espelho) não tapa os horários à volta dele. */
+  excluirId?: string;
   executor: string;
 }): Promise<string[]> {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(dia) || !(duracaoMinutos > 0)) return [];
@@ -164,7 +169,7 @@ export async function horariosLivres({
 
   const consulta = createAdminClient()
     .from("lexia_agendamentos")
-    .select("inicio, fim, executor, calendario_id, estado, dia_inteiro, origem")
+    .select("inicio, fim, executor, calendario_id, estado, dia_inteiro, origem, id")
     .eq("cliente_slug", clienteSlug)
     .neq("estado", "cancelado")
     .lt("inicio", fimDia)
@@ -177,23 +182,31 @@ export async function horariosLivres({
     // vale para a clínica toda — o espelho dá-lhe um profissional por omissão,
     // e confiar nisso deixava marcar a outra pessoa num feriado.
     .filter((l) => !partilhada || l.origem === "manual" || !l.executor || String(l.executor).toLowerCase() === executor.toLowerCase())
-    .map((l) => [Date.parse(String(l.inicio)), Date.parse(String(l.fim))] as const);
+    .map((l) => [Date.parse(String(l.inicio)), Date.parse(String(l.fim)), String(l.id ?? "")] as const);
 
   const diaDaSemana = new Date(`${dia}T12:00:00Z`).getUTCDay() || 7;
   const horario = horarioPorCliente[clienteSlug]?.[executor];
+  // 02/12: as regras do agente do Detail (feriados fechados, almoço, margem de 15 min) — lib/agenda/regras-detail.ts.
+  const detail = clienteSlug === "detail_by_cordeiro";
+  if (detail && feriadoPT(dia)) return [];
   const janela = horario ? horario(diaDaSemana) : JANELA_PADRAO;
   if (!janela) return [];
 
   const agora = Date.now();
   const livres: string[] = [];
   for (let m = janela[0] * 60; m + duracaoMinutos <= janela[1] * 60; m += PASSO_MINUTOS) {
+    if (detail && comecaNoAlmoco(m)) continue;
+    const extra = detail ? extraDoAlmoco(m, duracaoMinutos, janela[1]) : 0;
+    if (m + duracaoMinutos + extra > janela[1] * 60) continue;
     const hora = `${String(Math.floor(m / 60)).padStart(2, "0")}:${String(m % 60).padStart(2, "0")}`;
     const ini = instanteNoFuso(dia, hora, fuso);
     if (!ini) continue;
     const a = Date.parse(ini);
-    const b = a + duracaoMinutos * 60_000;
+    const b = a + (duracaoMinutos + extra + (detail ? MARGEM_DETAIL_MIN : 0)) * 60_000;
     if (a < agora) continue;
-    if (ocupados.some(([x, y]) => a < y && b > x)) continue;
+    // A margem conta para os dois lados: o novo não pode começar antes de o anterior + 15 min acabar.
+    const margem = detail ? MARGEM_DETAIL_MIN * 60_000 : 0;
+    if (ocupados.filter(([, , id]) => !excluirId || id !== excluirId).some(([x, y]) => a < y + margem && b > x)) continue;
     livres.push(hora);
   }
   return livres;

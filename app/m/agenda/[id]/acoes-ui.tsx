@@ -7,6 +7,7 @@ import { useState, useTransition } from "react";
 import { IcCalendario, IcCheck, IcConversa, IcFechar, IcTelefone } from "../../_c/icones";
 import { cancelarMovel, presencaMovel } from "./acoes";
 import { atualizarWidgetDoIphone } from "@/app/components/ponte-do-app";
+import { erroDeRede } from "@/app/m/_c/sem-rede";
 
 type Presenca = "compareceu" | "faltou";
 type Textos = Record<"cancelar" | "cancelarPergunta" | "cancelarTexto" | "compareceu" | "desfazer" | "faltou" | "ligar" | "manter" | "pergunta" | "remarcar" | "simCancelar" | "whatsapp", string>;
@@ -24,13 +25,13 @@ export function AcoesAgendamento(props: { children: React.ReactNode; conversa: s
     setPresenca(p);
     setErro(null);
     inicia(async () => {
-      const r = await presencaMovel(props.id, p);
+      const r = await presencaMovel(props.id, p).catch(() => ({ erro: erroDeRede(), ok: false as const }));
       if (!r.ok) { setPresenca(antes); setErro(r.erro); return; }
       router.refresh();
     });
   };
   const cancelar = () => inicia(async () => {
-    const r = await cancelarMovel(props.id);
+    const r = await cancelarMovel(props.id).catch(() => ({ erro: erroDeRede(true), ok: false as const }));
     if (!r.ok) { setErro(r.erro); setConfirmarCancelar(false); return; }
     setConfirmarCancelar(false);
     atualizarWidgetDoIphone();

@@ -11,12 +11,12 @@ import { partesNoFuso } from "@/lib/movel/formato";
 export type ResultadoAgendar = { avisos: string[]; conflitos: string[]; erro: string | null; ok: boolean; texto?: string };
 
 /** Os horários livres de um profissional num dia (meia em meia hora). */
-export async function livresAgendar(dia: string, executor: string, duracaoMinutos: number): Promise<string[]> {
+export async function livresAgendar(dia: string, executor: string, duracaoMinutos: number, excluirId?: string): Promise<string[]> {
   const c = await contextoMovel();
   if (!c) return [];
   if (ehContaDemo(c.clienteSlug)) return ["09:00", "10:30", "13:00", "14:30", "16:00"];
   try {
-    return await horariosLivres({ clienteSlug: c.clienteSlug, dia, duracaoMinutos, executor });
+    return await horariosLivres({ clienteSlug: c.clienteSlug, dia, duracaoMinutos, executor, ...(excluirId ? { excluirId } : {}) });
   } catch (e) {
     console.error("[agendar] horários livres", e);
     return [];
@@ -79,7 +79,7 @@ export async function agendarMovel(formData: FormData): Promise<ResultadoAgendar
       // O título no Google: "Serviço — Nome", como as marcações do painel.
       tituloBruto: `${texto("servico_nome") || "Agendamento"} — ${ficha.nome}`,
       valorBruto: texto("valor"),
-      viaturaBruto: "",
+      viaturaBruto: texto("viatura"),
     },
     clienteSlug: c.clienteSlug,
   });
