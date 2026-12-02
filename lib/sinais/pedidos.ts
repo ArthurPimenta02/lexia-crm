@@ -28,12 +28,14 @@ export type PedidoSinal = {
   guardada_ate: string;
   prazo_ate: string;
   pago_por: string | null;
+  pago_em: string | null;
+  nota: string | null;
   comprovativo: string | null;
   atualizado_em: string;
   criado_em: string;
 };
 
-const COLUNAS = "id, identificador_conversa, canal, nome, servico, viatura, inicio, sinal, estado, guardada_ate, prazo_ate, pago_por, comprovativo, atualizado_em, criado_em";
+const COLUNAS = "id, identificador_conversa, canal, nome, servico, viatura, inicio, sinal, estado, guardada_ate, prazo_ate, pago_por, pago_em, comprovativo, nota, atualizado_em, criado_em";
 
 /** À espera (dentro do prazo) e pagos a marcar; resolvidos (marcada/ocupada) das últimas 48 h. Sem tabela: vazio. */
 export async function lerSinais(clienteSlug: string, agora = new Date()): Promise<{ pendentes: PedidoSinal[]; resolvidos: PedidoSinal[] }> {

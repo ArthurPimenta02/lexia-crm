@@ -137,3 +137,15 @@ test("contaPendentes e idValido", () => {
   assert.equal(idValido("abc"), false);
   assert.equal(idValido(undefined), false);
 });
+
+// 02/12 (caça a bugs da tela de sinais): sem rede a tela não cai; pago preso mostra a conversa; recarga sempre.
+test("tela de sinais: sem rede devolve erro em vez de derrubar a tela; pago demorado mostra a conversa; recarrega sozinha", async () => {
+  const { readFileSync } = await import("node:fs");
+  const lista = readFileSync(new URL("../app/m/sinais/lista.tsx", import.meta.url), "utf8");
+  const pagina = readFileSync(new URL("../app/m/sinais/page.tsx", import.meta.url), "utf8");
+  assert.match(lista, /await sinalRecebidoMovel\(id\)\.catch\(\(\) => \(\{ erro: t\.semRede/);
+  assert.match(lista, /await cancelarPedidoSinalMovel\(id\)\.catch\(\(\) => \(\{ erro: t\.semRede/);
+  assert.match(lista, /i\.demorado \? <p className="sn-tempo">\{t\.demorado\}/);
+  assert.match(lista, /aMarcar \? 20_000 : 60_000/);
+  assert.match(pagina, /demorado: p\.estado === "pago" && agora\.getTime\(\) - Date\.parse\(p\.pago_em \?\? p\.atualizado_em\) > 10 \* 60_000/);
+});

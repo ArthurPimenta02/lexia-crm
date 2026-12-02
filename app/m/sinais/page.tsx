@@ -29,6 +29,8 @@ export default async function SinaisMovel() {
     return {
       conversa: p.identificador_conversa,
       estado: p.estado === "pago" ? "pago" : "aguarda",
+      // 02/12 (caça a bugs): pago há mais de 10 min e ainda não marcado = algo correu mal; mostra-se, com a conversa.
+      demorado: p.estado === "pago" && agora.getTime() - Date.parse(p.pago_em ?? p.atualizado_em) > 10 * 60_000,
       id: p.id,
       linha: [p.servico, quando(p.inicio)].join(" · "),
       nome: p.nome || t("Cliente"),
@@ -53,7 +55,9 @@ export default async function SinaisMovel() {
             cancelarTexto: t("A data fica livre. O cliente não recebe mensagem."),
             conversa: t("Abrir conversa"),
             manter: t("Manter"),
+            demorado: t("Ainda não marcado — veja a conversa"),
             marcando: t("Sinal recebido. A marcar…"),
+            semRede: t("Sem conexão. Tente de novo."),
             recebido: t("Sinal recebido"),
             simCancelar: t("Sim, cancelar"),
           }}
@@ -68,7 +72,7 @@ export default async function SinaisMovel() {
               <li key={p.id}>
                 <Link href={`/m/conversas/${encodeURIComponent(p.identificador_conversa)}`}>
                   <span className="tx"><b>{p.nome || t("Cliente")}</b><small>{[p.servico, quando(p.inicio)].join(" · ")}</small></span>
-                  <span className={`sn-res ${p.estado}`}>{p.estado === "marcada" ? t("Marcado ✓") : t("Data ocupada — o agente oferece outra")}</span>
+                  <span className={`sn-res ${p.estado}`}>{p.estado === "marcada" ? t("Marcado ✓") : /data passou/.test(p.nota ?? "") ? t("Não marcado — fale com o cliente") : t("Data ocupada — o agente oferece outra")}</span>
                 </Link>
               </li>
             ))}

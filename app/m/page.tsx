@@ -48,9 +48,12 @@ export default async function HojeMovel() {
 
   const pode = (ecra: string) => ecraPermitido(c.clienteSlug, ecra);
   // Compareceu/faltou dos últimos 7 dias (25/11): o que falta confirmar.
-  const confirmar = pode("/app/agenda") ? await itensParaConfirmar(c, agora) : [];
   // À espera de sinal (02/12): só nas empresas com sinal antes de marcar; sem pendentes, nada aparece.
-  const sinais = pode("/app/agenda") && temSinal(c.clienteSlug) ? await contarSinais(c.clienteSlug, agora).catch(() => 0) : 0;
+  // Compareceu/faltou e sinais em paralelo (02/12: o cartão dos sinais não pode deixar a Hoje mais lenta).
+  const [confirmar, sinais] = await Promise.all([
+    pode("/app/agenda") ? itensParaConfirmar(c, agora) : Promise.resolve([]),
+    pode("/app/agenda") && temSinal(c.clienteSlug) ? contarSinais(c.clienteSlug, agora).catch(() => 0) : Promise.resolve(0),
+  ]);
   const dinheiro = (v: number) => moeda(v, c.locale, d?.moeda ?? moedaPadraoDoCliente(c.clienteSlug));
   const hhmm = (iso: string) => partesNoFuso(iso, c.fuso).hora;
   const semNome = (canal: string) => (canal === "instagram" ? t("Cliente do Instagram") : canal === "messenger" ? t("Cliente do Messenger") : t("Cliente"));
