@@ -8,6 +8,7 @@ import { IcFechar } from "../../../_c/icones";
 import { livresAgendar } from "../../../agendar/acoes";
 import { remarcarMovel } from "../acoes";
 import { atualizarWidgetDoIphone } from "@/app/components/ponte-do-app";
+import { erroDeRede } from "@/app/m/_c/sem-rede";
 
 type Textos = Record<"confirmar" | "dia" | "escolha" | "fechar" | "agoraEsta" | "horario" | "maisHorarios" | "mesmoAssim" | "nenhumLivre" | "ocupado" | "outroDia" | "outroHorario" | "remarcado" | "titulo", string>;
 
@@ -26,11 +27,11 @@ export function FormRemarcar(props: { agora: string; dia: string; dias: { chave:
   const [feito, setFeito] = useState(false);
   const [pendente, inicia] = useTransition();
 
-  const pergunta = `${dia}|${props.executor}|${props.duracaoMinutos}`;
+  const pergunta = `${dia}|${props.executor}|${props.duracaoMinutos}|${props.id}`;
   useEffect(() => {
-    const [d, ex, min] = pergunta.split("|");
+    const [d, ex, min, id] = pergunta.split("|");
     let vivo = true;
-    livresAgendar(d, ex, Number(min))
+    livresAgendar(d, ex, Number(min), id)
       .then((lista) => { if (vivo) setLivresDe({ lista, pergunta }); })
       .catch(() => { if (vivo) setLivresDe({ lista: [], pergunta }); });
     return () => { vivo = false; };
@@ -42,7 +43,7 @@ export function FormRemarcar(props: { agora: string; dia: string; dias: { chave:
     if (!hora) return;
     setErro(null);
     inicia(async () => {
-      const r = await remarcarMovel(props.id, dia, hora, conflitos.length > 0);
+      const r = await remarcarMovel(props.id, dia, hora, conflitos.length > 0).catch(() => ({ conflitos: [] as string[], erro: erroDeRede(true), ok: false as const }));
       if (r.ok) { atualizarWidgetDoIphone(); setFeito(true); window.setTimeout(() => { router.push(`/m/agenda/${props.id}`); router.refresh(); }, 1000); return; }
       setConflitos(r.conflitos ?? []);
       setErro(r.erro);
