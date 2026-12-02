@@ -5,8 +5,9 @@ import { maisRapido } from "@/lib/movel/cache";
 import { exigirContextoMovel } from "@/lib/movel/contexto";
 import { chaveDoDia, diferencaDias, iniciais, moeda } from "@/lib/movel/formato";
 import type { DadosMais } from "@/lib/movel/mais";
+import { temSinal } from "@/lib/sinais/config";
 
-import { IcAnuncios, IcBarras, IcEngrenagem, IcEstrela, IcFrasco, IcPessoas, IcSeta, IcSino } from "../_c/icones";
+import { IcAnuncios, IcBarras, IcEngrenagem, IcEstrela, IcEuro, IcFrasco, IcPessoas, IcSeta, IcSino } from "../_c/icones";
 
 export const dynamic = "force-dynamic";
 
@@ -38,6 +39,7 @@ export default async function MaisMovel() {
   const telas = [
     pode("/app/campanhas") ? item("/m/campanhas", <IcAnuncios tamanho={18} />, t("Campanhas"), d?.anuncios ? moeda(d.anuncios.gasto, c.locale, d.anuncios.moeda) : null) : null,
     pode("/app/clientes") ? item("/m/clientes", <IcPessoas tamanho={18} />, t("Clientes")) : null,
+    pode("/app/agenda") && temSinal(c.clienteSlug) ? item("/m/sinais", <IcEuro tamanho={18} />, t("Sinais")) : null,
     pode("/app/agenda") ? item("/m/clientes/sumidos", <IcPessoas tamanho={18} />, t("Clientes sumidos")) : null,
     // Agenda passou para a barra de baixo (25/11); Resultados veio para aqui, "em breve".
     item("/m/resultados", <IcBarras tamanho={18} />, t("Resultados"), t("Em breve")),

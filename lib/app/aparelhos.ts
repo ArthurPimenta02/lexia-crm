@@ -28,6 +28,8 @@ export const TIPOS_DE_AVISO = [
   "resumo_semana",
   "meta_batida",
   "confirmar_presenca",
+  // 02/12: pedido à espera de sinal (só nas empresas com sinal antes de marcar).
+  "sinal_pendente",
   "todos_os_clientes",
 ] as const;
 

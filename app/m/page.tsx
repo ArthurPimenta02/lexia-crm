@@ -8,8 +8,10 @@ import { esperasPorEmpresa } from "@/lib/movel/esperas";
 import { duracaoCurta, iniciais, moeda, partesNoFuso } from "@/lib/movel/formato";
 import type { DadosHoje } from "@/lib/movel/hoje";
 import { moedaPadraoDoCliente } from "@/lib/servicos/config";
+import { temSinal } from "@/lib/sinais/config";
+import { contarSinais } from "@/lib/sinais/pedidos";
 
-import { IcAnuncios, IcBusca, IcCheck, IcConversa, IcMais, IcPessoas, IcSeta, IcSino } from "./_c/icones";
+import { IcAnuncios, IcBusca, IcCheck, IcConversa, IcEuro, IcMais, IcPessoas, IcSeta, IcSino } from "./_c/icones";
 import { ListaConfirmar } from "./_c/confirmar";
 import { Iniciais, Moldado } from "./_c/pecas";
 
@@ -47,6 +49,8 @@ export default async function HojeMovel() {
   const pode = (ecra: string) => ecraPermitido(c.clienteSlug, ecra);
   // Compareceu/faltou dos últimos 7 dias (25/11): o que falta confirmar.
   const confirmar = pode("/app/agenda") ? await itensParaConfirmar(c, agora) : [];
+  // À espera de sinal (02/12): só nas empresas com sinal antes de marcar; sem pendentes, nada aparece.
+  const sinais = pode("/app/agenda") && temSinal(c.clienteSlug) ? await contarSinais(c.clienteSlug, agora).catch(() => 0) : 0;
   const dinheiro = (v: number) => moeda(v, c.locale, d?.moeda ?? moedaPadraoDoCliente(c.clienteSlug));
   const hhmm = (iso: string) => partesNoFuso(iso, c.fuso).hora;
   const semNome = (canal: string) => (canal === "instagram" ? t("Cliente do Instagram") : canal === "messenger" ? t("Cliente do Messenger") : t("Cliente"));
@@ -113,6 +117,14 @@ export default async function HojeMovel() {
 
       {pode("/app/agenda") ? (
         <Link className="ag-grande" href="/m/agendar"><IcMais tamanho={22} />{t("Novo agendamento")}</Link>
+      ) : null}
+
+      {sinais ? (
+        <Link className="sn-cartao" href="/m/sinais">
+          <span aria-hidden="true" className="ic"><IcEuro tamanho={18} /></span>
+          <span className="tx">{sinais === 1 ? t("1 à espera de sinal") : t("{n} à espera de sinal", { n: sinais })}</span>
+          <IcSeta tamanho={16} />
+        </Link>
       ) : null}
 
       {confirmar.length ? (
