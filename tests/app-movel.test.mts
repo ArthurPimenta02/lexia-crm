@@ -217,3 +217,15 @@ test("app: a lista de conversas do iPhone continua com 14 dias; quem pede 60 vê
   assert.deepEqual(sessenta.map((c) => c.conversa), ["whatsapp:351910000002", "whatsapp:351910000001"]);
   base.substituir("lexia_mensagens", []);
 });
+
+// 02/12: a conversa da Área de testes do Detail ("teste:sinal0212a") apareceu na lista do Martim; o painel web já a tirava.
+test("app: as conversas da Área de testes (teste:…) não aparecem na lista do iPhone", async () => {
+  const agora = new Date("2026-12-02T20:00:00Z");
+  base.substituir("lexia_mensagens", [
+    { cliente_slug: "empresa_a", conteudo: "Sim", criado_em: "2026-12-02T18:18:00Z", direccao: "recebida", id: "t1", identificador_conversa: "teste:sinal0212a", origem: null, tipo: "texto" },
+    { cliente_slug: "empresa_a", conteudo: "olá", criado_em: "2026-12-02T16:00:00Z", direccao: "recebida", id: "r1", identificador_conversa: "whatsapp:351910000009", origem: null, tipo: "texto" },
+  ]);
+  const lista = await listarConversas("empresa_a", agora);
+  assert.deepEqual(lista.map((c) => c.conversa), ["whatsapp:351910000009"]);
+  base.substituir("lexia_mensagens", []);
+});
