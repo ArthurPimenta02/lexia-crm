@@ -10,6 +10,7 @@ import { COOKIE_MODO_MOVEL, modoValido } from "@/lib/movel/modo";
 
 import { AbasMovel } from "./_c/abas";
 import { BarraDeEstado } from "./_c/modo";
+import { PuxarParaAtualizar } from "./_c/puxar";
 import { TecladoGlobal } from "./_c/teclado";
 import "./m.css";
 
@@ -46,6 +47,7 @@ export default async function LayoutMovel({ children }: { children: React.ReactN
       <TecladoGlobal />
       <PonteDoApp />
       <GestoVoltar />
+      <PuxarParaAtualizar />
     </div>
   );
 }

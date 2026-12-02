@@ -836,3 +836,16 @@ select.ag-inp { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://w
 .sn-res { font-size: 13px; text-align: right; max-width: 45%; }
 .sn-res.marcada { color: var(--m-texto2); }
 .sn-res.ocupada { color: var(--m-alerta); }
+
+/* Puxar para atualizar (02/12): o círculo que desce do topo com o dedo (app/m/_c/puxar.tsx). */
+.m-puxar {
+  position: fixed; left: 50%; top: calc(env(safe-area-inset-top, 0px) - 40px); z-index: 70;
+  width: 40px; height: 40px; border-radius: 20px; display: flex; align-items: center; justify-content: center;
+  background: var(--m-fundo); color: var(--m-texto3); border: 1px solid var(--m-fio);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14); pointer-events: none;
+  transition: color 120ms ease-out, background-color 120ms ease-out;
+}
+.m-puxar.pronto { color: var(--m-acento); }
+.m-puxar.roda svg { animation: m-puxar-roda 700ms linear infinite; }
+@keyframes m-puxar-roda { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .m-puxar.roda svg { animation-duration: 1600ms; } }
