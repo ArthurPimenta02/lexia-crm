@@ -225,8 +225,9 @@ test("uma marcação válida entra no Google e deixa o espelho do painel", async
   assert.equal(corpo.calendarioId, "detailbycordeiro@gmail.com");
   assert.equal(corpo.titulo, "Lavagem Detalhada — Martim Teste");
   assert.equal(corpo.inicioIso, "2026-11-18T09:00:00.000Z");
-  // 225 minutos a partir das 09:00 dão 12:45.
-  assert.equal(corpo.fimIso, "2026-11-18T12:45:00.000Z");
+  // 225 minutos a partir das 09:00 dão 12:45 — mas atravessam o almoço do Martim (12:30–13:00): +30 min, como o
+  // agente do Detail conta (02/12; antes o app gravava o evento 30 min mais curto e o agente podia marcar outro carro aí).
+  assert.equal(corpo.fimIso, "2026-11-18T13:15:00.000Z");
   assert.equal(corpo.fuso, "Europe/Lisbon");
 
   // Da ficha, nunca do formulário: é o número que liga a marcação ao
@@ -408,6 +409,17 @@ test("ao domingo avisa-se, e nada é escrito até o dono confirmar", async () =>
   assert.equal(preparacao.avisos.length, 1);
   assert.match(preparacao.avisos[0].texto, /não trabalha/i);
   assert.equal(chamadas.length, 0, "marcou ao domingo sem ninguém confirmar");
+});
+
+// 02/12: feriado de Portugal (08/12/2027, quarta) avisa como o domingo — o "Outro horário" do app passava sem aviso.
+test("num feriado avisa-se, e nada é escrito até o dono confirmar", async () => {
+  reiniciar();
+
+  const { preparacao } = await marcarTudo({ dataBruto: "2027-12-08" });
+
+  assert.equal(preparacao.erro, null);
+  assert.ok(preparacao.avisos.some((a) => /não trabalha/i.test(a.texto)), JSON.stringify(preparacao.avisos));
+  assert.equal(chamadas.length, 0, "marcou num feriado sem ninguém confirmar");
 });
 
 test("depois do aviso, confirmar marca mesmo", async () => {

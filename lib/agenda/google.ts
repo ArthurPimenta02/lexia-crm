@@ -1,5 +1,7 @@
 import "server-only";
 
+import { diaInteiroBloqueia } from "@/lib/agenda/regras-detail";
+
 import { decifrar } from "@/lib/conexoes/cifra";
 import { createAdminClient } from "@/lib/supabase/admin";
 
@@ -181,11 +183,13 @@ export async function ocupadoEntre(
       (evento) =>
         evento.status !== "cancelled" &&
         evento.transparency !== "transparent" &&
-        Boolean(evento.start?.dateTime),
+        // 02/12: um dia inteiro de "Férias"/"Fechado"/"Cheio"/"Bloqueio" fecha a agenda (como no agente do Detail);
+        // aniversários e lembretes de dia inteiro continuam sem bloquear.
+        (Boolean(evento.start?.dateTime) || (Boolean(evento.start?.date) && diaInteiroBloqueia(evento.summary))),
     )
     .map((evento) => ({
-      fim: evento.end?.dateTime ?? null,
-      inicio: evento.start?.dateTime ?? null,
+      fim: evento.end?.dateTime ?? evento.end?.date ?? null,
+      inicio: evento.start?.dateTime ?? evento.start?.date ?? null,
       titulo: evento.summary ?? null,
     }));
 }

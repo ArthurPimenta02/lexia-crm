@@ -6,6 +6,7 @@ import { useState, useTransition } from "react";
 
 import { IcFechar } from "../../_c/icones";
 import { bloquearMovel } from "./acoes";
+import { erroDeRede } from "@/app/m/_c/sem-rede";
 
 type Textos = Record<"ate" | "bloquear" | "bloquearDia" | "bloqueado" | "de" | "dia" | "diaInteiro" | "dica" | "fechar" | "motivo" | "outro" | "outroMotivo" | "quem" | "semAgenda" | "titulo" | "todos", string>;
 
@@ -36,7 +37,7 @@ export function FormBloquear(props: { dia: string; hoje: string; motivos: string
 
   const enviar = () => inicia(async () => {
     setErro(null);
-    const r = await bloquearMovel({ dia, executor: quem, fim: inteiro ? "23:59" : ate, inicio: inteiro ? "00:00" : de, motivo: outro ? texto : motivo });
+    const r = await bloquearMovel({ dia, executor: quem, fim: inteiro ? "23:59" : ate, inicio: inteiro ? "00:00" : de, motivo: outro ? texto : motivo }).catch(() => ({ erro: erroDeRede(true), ok: false as const }));
     if (!r.ok) { setErro(r.erro); return; }
     setFeito(true);
     window.setTimeout(() => { router.push(volta); router.refresh(); }, 900);

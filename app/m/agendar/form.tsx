@@ -8,6 +8,7 @@ import { IcFechar } from "../_c/icones";
 import { atualizarWidgetDoIphone } from "@/app/components/ponte-do-app";
 
 import { agendarMovel, livresAgendar } from "./acoes";
+import { erroDeRede } from "@/app/m/_c/sem-rede";
 
 type Executor = { chave: string; duracaoMinutos: number; nome: string };
 type Servico = { executores: Executor[]; id: string; nome: string; preco: number | null; precoTexto: string | null };
@@ -15,7 +16,7 @@ type Contacto = { id: string; nome: string; telefone: string };
 type Textos = Record<
   | "cancelar" | "cliente" | "clienteNovo" | "confirmarWhats" | "confirmarWhatsDica" | "idioma" | "clienteNovoTexto" | "confirmar" | "de" | "deOpcional" | "deOutro" | "dia" | "duracao" | "escolher" | "fechar"
   | "horario" | "jaCliente" | "jaMarcados" | "maisHorarios" | "marcar" | "marcarAs" | "naoLigado" | "nenhumLivre" | "nomeDoCliente" | "novo" | "observacao" | "ocupado"
-  | "origens" | "outroDia" | "outroHorario" | "profissional" | "servico" | "telefone" | "valor",
+  | "origens" | "outroDia" | "outroHorario" | "profissional" | "servico" | "telefone" | "valor" | "viatura",
   string
 >;
 
@@ -49,6 +50,7 @@ export function FormAgendar(props: {
   ligado: boolean;
   locale: string;
   moeda: string;
+  mostraViatura: boolean;
   servicos: Servico[];
   textos: Textos;
   volta: string;
@@ -74,6 +76,7 @@ export function FormAgendar(props: {
   const [livresDe, setLivresDe] = useState<{ lista: string[]; pergunta: string } | null>(null);
   const [valor, setValor] = useState("");
   const [observacao, setObservacao] = useState("");
+  const [viatura, setViatura] = useState("");
   const [origem, setOrigem] = useState("");
   const [origemNota, setOrigemNota] = useState("");
   const [confirmar, setConfirmar] = useState(props.confirma);
@@ -129,6 +132,9 @@ export function FormAgendar(props: {
   const rotuloDoDia = (props.diaFixo ? null : props.dias.find((d) => d.chave === dia)?.rotulo.toLowerCase()) ?? new Intl.DateTimeFormat(locale, { day: "numeric", month: "short", timeZone: "UTC" }).format(new Date(`${dia}T12:00:00Z`)).replace(/\./g, "");
 
   const enviar = () => {
+    // 02/12 (caça a bugs): depois de "Marcado!" o botão voltava a ficar activo; um 2.º toque marcava outra vez e o
+    // cliente recebia duas confirmações no WhatsApp. Marcado = fica travado até sair da tela.
+    if (feito || pendente) return;
     if (!servico || !executor || !hora) { setErro(`${t.servico} · ${t.horario}`); return; }
     const f = new FormData();
     if (contacto) f.set("contacto_id", contacto.id);
@@ -147,13 +153,14 @@ export function FormAgendar(props: {
     f.set("hora", hora);
     f.set("valor", valor);
     f.set("observacao", observacao);
+    if (props.mostraViatura) f.set("viatura", viatura);
     f.set("idioma", idioma);
     if (confirmar) f.set("confirmar", "sim");
     if (avisos.length || conflitos.length) f.set("confirmado", "sim");
     if (conflitos.length) f.set("ignorar_conflito", "sim");
     setErro(null);
     inicia(async () => {
-      const r = await agendarMovel(f);
+      const r = await agendarMovel(f).catch(() => ({ avisos: [] as string[], conflitos: [] as string[], erro: erroDeRede(true), ok: false as const, texto: undefined }));
       if (r.ok) {
         atualizarWidgetDoIphone();
         // Marcado; se a confirmação não saiu, o aviso vai na mesma mensagem (a marcação não se desfaz).
@@ -261,7 +268,8 @@ export function FormAgendar(props: {
         <div>
           <label className="ag-rot" htmlFor="ag-dur">{t.duracao}</label>
           <select className="ag-inp" id="ag-dur" onChange={(e) => { setDuracao(Number(e.target.value)); setHora(""); }} value={duracao}>
-            {DURACOES.map((m) => <option key={m} value={m}>{emHoras(m, locale)}</option>)}
+            {/* 02/12: serviços com mais de 10 h (Polimentos, 960 min) mostravam "0,5 h"; a duração do serviço entra sempre na lista. */}
+            {[...new Set([...DURACOES, duracao])].sort((a, b) => a - b).map((m) => <option key={m} value={m}>{emHoras(m, locale)}</option>)}
           </select>
         </div>
         <div>
@@ -282,6 +290,13 @@ export function FormAgendar(props: {
             </div>
           )}
           {outroHorario ? <input aria-label={t.outroHorario} className="ag-inp" onChange={(e) => { setHora(e.target.value); limparConfirmacao(); }} step={900} style={{ marginTop: 8 }} type="time" value={hora} /> : null}
+        </div>
+      ) : null}
+
+      {props.mostraViatura ? (
+        <div className="ag-campo">
+          <label className="ag-rot" htmlFor="ag-viat">{t.viatura}</label>
+          <input autoCapitalize="words" className="ag-inp" id="ag-viat" maxLength={160} onChange={(e) => setViatura(e.target.value)} placeholder="BMW 320d" value={viatura} />
         </div>
       ) : null}
 
@@ -323,7 +338,7 @@ export function FormAgendar(props: {
           </div>
         ) : null}
         {erro ? <p className="ag-erro" role="alert">{erro}</p> : null}
-        <button className="m-botao verde" disabled={pendente || !servico || !hora || (!contacto && !donoDoNumero && (!nome.trim() || digitos(telefone).length < 8))} onClick={enviar} type="button">
+        <button className="m-botao verde" disabled={pendente || feito !== null || !servico || !hora || (!contacto && !donoDoNumero && (!nome.trim() || digitos(telefone).length < 8))} onClick={enviar} type="button">
           {avisos.length || conflitos.length ? t.confirmar : hora ? t.marcarAs.replace("{dia}", rotuloDoDia).replace("{hora}", hora) : t.marcar}
         </button>
       </div>

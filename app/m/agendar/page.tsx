@@ -10,6 +10,7 @@ import { getMoedaDoCliente } from "@/lib/servicos/config";
 import { getServicosAgendaveis } from "@/lib/servicos/read";
 
 import { FormAgendar } from "./form";
+import { mostraViatura } from "@/lib/clientes/ficha";
 
 export const dynamic = "force-dynamic";
 
@@ -71,6 +72,7 @@ export default async function AgendarMovel({ searchParams }: { searchParams: Pro
       ligado={ligado && servicos.length > 0}
       locale={c.locale}
       moeda={codigoMoeda}
+      mostraViatura={mostraViatura(c.clienteSlug)}
       servicos={servicos.map((s) => ({
         executores: s.executores.map((e) => ({ chave: e.chave, duracaoMinutos: e.duracaoMinutos, nome: e.nome })),
         id: s.id,
@@ -112,6 +114,7 @@ export default async function AgendarMovel({ searchParams }: { searchParams: Pro
         servico: t("Serviço"),
         telefone: t("Telefone"),
         valor: t("Valor"),
+        viatura: t("Veículo"),
         origens: JSON.stringify([
           ["meta", t("Anúncio")],
           ["organico", t("Orgânico")],
