@@ -22,12 +22,13 @@ Versão de 30/11/2026. Horas no fuso de Lisboa.
 - Diz "a partir de". O valor máximo só se o cliente perguntar. Nunca dá desconto. Não repete preço já dito.
 - Se recomenda um serviço, não pergunta "qual dos dois". Um "ok" não é escolha.
 - Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
+- **Sinal antes de marcar (02/12, a pedido do Martim)**: interruptor `SINAL_ANTES`. **Desligado na produção**, ligado só na Área de testes. Ligado: todos os serviços pagam 40% (a avaliação nunca); o "sim" ao resumo cria um **pedido à espera do sinal** (tabela `lexia_sinais` do CRM), não a marcação. A vaga fica guardada 2 h para as outras conversas; paga até 48 h depois ou até 1 h antes do serviço, com o estúdio aberto. Marca sozinho quando o comprovante confere (valor, não agendado) ou quando o Martim toca "Sinal recebido" no app (em até 1 minuto). Se a vaga foi ocupada entretanto, o sinal fica válido para outra data. Pedido sem pagamento no prazo expira sem mensagem.
 
 ## Marcação e confirmação
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo: "Então sexta-feira, 18/12 às 09:30, … a partir de 85€, certo?".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
-- Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal.
+- Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal (em linhas, com 📋🚗📅👤; de 27/11 a 02/12 a confirmação com sinal saiu numa linha só, sem os ícones — corrigido a 02/12).
 - Quando chega o comprovante, avisa o Martim.
 - Depois de marcar, continua a responder.
 
