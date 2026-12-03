@@ -1,6 +1,6 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 30/11/2026. Horas no fuso de Lisboa.
+Versão de 03/12/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
@@ -24,7 +24,7 @@ Versão de 30/11/2026. Horas no fuso de Lisboa.
 - Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
 
 ## Marcação e confirmação
-- Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo: "Então sexta-feira, 18/12 às 09:30, … a partir de 85€, certo?".
+- Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo e pede o "sim".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
 - Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal.
@@ -54,10 +54,10 @@ Versão de 30/11/2026. Horas no fuso de Lisboa.
 
 ## Escrita
 - Uma língua por mensagem; duração da tabela; no Instagram dá o WhatsApp (+351 911 702 463) se pedirem.
-- Não repete a abertura, a pergunta das vagas nem o emoji. Sem o carro, dá a faixa de preço (citadino e carro grande).
+- Não repete a abertura, a pergunta das vagas nem o emoji. Cliente escreve de novo enquanto ele pensa: uma resposta só, às duas. Sem o carro, dá a faixa de preço (citadino e carro grande).
 
 ## Áudios
-- Às vezes responde em áudio na voz clonada do Martim (1.ª pessoa, 15% mais rápida), só o áudio (diz preços e horários). Conversa (WhatsApp/Instagram): só respostas longas, nunca a 1.ª nem dados (marcação, sinal, morada), máx. 1 por conversa a cada 24 h, 1 em cada 2. Follow-up: só o de 3 dias e o da data pedida. Falha → texto.
+- Às vezes responde em áudio na voz clonada do Martim, só o áudio (diz preços e horários). Conversa (WhatsApp/Instagram): só respostas longas, nunca a 1.ª nem dados (marcação, sinal, morada), máx. 1 por conversa a cada 24 h, 1 em cada 2. Follow-up: só o de 3 dias e o da data pedida. Falha → texto.
 
 ## Pausas
 - Ao passar ao Martim, fica calado 24 h (escolha do Martim).

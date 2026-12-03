@@ -1,6 +1,6 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
+Versão de 03/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
@@ -17,15 +17,15 @@ Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
 - Atendimentos ao mesmo tempo: 2 na segunda e na terça, 3 de quarta a sexta, 1 no sábado. 15 minutos entre atendimentos da mesma pessoa.
 - Marca de amanhã até 60 dias à frente.
 - Fechado aos domingos, Thanksgiving, Natal, Ano Novo e 4 de Julho.
-- Cada serviço vai para quem o faz. Ex.: cílios com a Suellen, procedimentos médicos com a Priscilla, PRP capilar só à sexta à tarde.
+- Cada serviço vai para quem o faz. Ex.: cílios com a Suellen, PRP capilar só à sexta à tarde.
 - Respeita os horários que a cliente disse que não pode e não repete um serviço que ela já tem marcado.
-- A agenda diz se está cheio, fechado, fora do horário do serviço ou além dos 60 dias. Ano da data corrigido pelo sistema.
+- Sem vaga, diz o motivo que a agenda deu.
 
 ## Preço e promoções
 - Funil: entende, recomenda e convida. **Horários só com o "sim" ou a pedido.** Só explica serviços com texto do spa.
 - O preço sai do catálogo, só se ela perguntar e sem horários junto.
 - Avaliação: o valor vira crédito no tratamento. A Lucy não faz a conta de quanto o tratamento "sai".
-- **Promoções com data** (ex.: Black Friday) vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
+- **Promoções com data** (ex.: 7th Anniversary, 5 a 15/12) vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
   - Vale para quem marca e paga dentro do período. A data do atendimento pode ser depois.
   - A Lucy não recebe pagamentos: a equipe envia como pagar.
 - Qualquer outro desconto, cupom, pacote ou gift card passa para a equipe.
@@ -67,6 +67,7 @@ Versão de 01/12/2026, em produção desde 24/11. Horas de Nova Iorque.
 - Quando passa a conversa para a equipe, fica calada 24 horas.
 - Pausa manual pelo painel: fica calada até a pausa ser tirada.
 - Antes de cada mensagem confere se a equipe entrou na conversa.
+- Se a cliente escreve de novo enquanto a Lucy pensa, sai uma resposta só, às duas mensagens.
 
 ## Passa para a equipe
 - Problema depois de um procedimento: urgente. Pede uma foto e nunca diz "é normal".
