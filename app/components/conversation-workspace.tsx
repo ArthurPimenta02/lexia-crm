@@ -280,7 +280,8 @@ export async function HistoricoConversa({
           const anterior = mensagens[i - 1];
           const diaAnterior = anterior ? getConversationDayKey(anterior.criado_em, timeZone) : null;
           const mostrarReportar =
-            isSentConversationMessage(message) && message.partIndex === message.partCount - 1;
+            // 03/12: só nas respostas do AGENTE (reportar serve para ensinar o agente; a mensagem da equipe não se reporta).
+            isSentConversationMessage(message) && message.origem !== "humano" && message.partIndex === message.partCount - 1;
 
           return (
             <Fragment key={message.displayId}>
