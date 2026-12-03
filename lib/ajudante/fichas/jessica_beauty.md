@@ -1,10 +1,10 @@
 # Como funciona a Lexie, agente da Jessica Bruns Beauty Studio
 
-Versão de 01/12/2026. Horas de Boston.
+Versão de 03/12/2026. Horas de Boston.
 
 ## Situação
-- Configurada e em testes. **Ela só atende se a conta estiver no ar**. Com a conta inativa ou em modo de teste, nada é enviado a clientes e ela só responde na Área de testes.
-- Ao ativar, as conversas com movimento nas últimas 24 h ficam 24 h com a equipe, e os lembretes que já deviam ter saído não saem atrasados.
+- **No ar desde 03/12, 3h de Boston**, no WhatsApp e no Instagram.
+- As conversas que estavam em andamento ao ligar (últimas 48 h) ficam com a equipe até passarem 2 dias sem contato. Os lembretes que já deviam ter saído não saíram atrasados.
 
 ## Canais e idiomas
 - WhatsApp (+1 781-215-2208) e Instagram, com texto, áudio, foto, vídeo e PDF.
@@ -30,7 +30,7 @@ Versão de 01/12/2026. Horas de Boston.
 - Faz um resumo e só marca com um "sim" claro. Medo, gravidez, dúvida, áudio ou foto nunca contam como "sim".
 - Sem resposta ao resumo, pergunta 15 minutos depois. **Nunca marca sozinha.**
 - Se o Pabau criar uma cobrança de sinal, o link só vai à cliente depois de conferido. Senão, só a equipe é avisada.
-- Cada agendamento novo, remarcado ou cancelado avisa a Jessica e a equipe da Lexia.
+- Cada agendamento novo, remarcado ou cancelado avisa a equipe e a Lexia. Os avisos à equipe vão para o WhatsApp das meninas (+1 781-215-2208), nunca para o celular pessoal da Jessica.
 
 ## Lembretes
 - Dois por marcação, por WhatsApp, das 8h às 21h30: **24 h antes** (pede para confirmar) e **2 h antes** (só lembra).
@@ -48,6 +48,10 @@ Versão de 01/12/2026. Horas de Boston.
 - 1 h depois da resposta da Lexie e 24 h depois da última mensagem da cliente (no Instagram, às 22 h). Um de cada vez, com 2 a 5 minutos entre envios. Quem adiou tem um ritmo mais leve.
 - **3 e 7 dias**, só no WhatsApp e pelo interesse: quente recebe os dois, morno só o de 7 dias, frio nenhum. Até 10 por dia.
 - Não sai para quem já marcou, recusou, foi rude, está em pausa ou bloqueada. Lista de espera desligada.
+
+## Escrita
+- Não repete o que a cliente já leu nem a mesma ideia duas vezes na mesma resposta.
+- Se a cliente escreve de novo enquanto a Lexie pensa, sai uma resposta só, às duas mensagens.
 
 ## O que a Lexie não faz
 - Não diagnostica, não libera nem proíbe por motivo de saúde, não pede número de cartão e não responde a quem está na lista de bloqueados (a conversa fica no painel; quem está bloqueado também não recebe follow-up nem lembrete). Estar salvo no celular da Jessica não bloqueia.
