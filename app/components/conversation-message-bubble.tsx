@@ -35,6 +35,10 @@ export function ConversationMessageBubble({
 }: ConversationMessageBubbleProps) {
   const { locale, t } = useIdioma();
   const isSent = isSentConversationMessage(message);
+  // 03/12 (Arthur: "o aplicativo já tem isso, na plataforma não"): mensagem da EQUIPE (enviada, origem "humano") tem
+  // outra cor que a do AGENTE, como no app (/m): o agente fica com a cor da marca, a equipe com o balão escuro
+  // (claro no modo escuro). E a hora leva "Agente" ou "Equipe", para não depender só da cor.
+  const daEquipe = isSent && message.origem === "humano";
   const isMedia = mediaTypes.has(message.displayType);
   // Só chega aqui sem texto: o que sai é um rótulo fixo ("Imagem"…), não a
   // mensagem do lead, por isso pode ser traduzido.
@@ -63,9 +67,11 @@ export function ConversationMessageBubble({
     >
       <div
         className={`relative max-w-[91%] rounded-lg px-3 py-1.5 text-[14px] leading-[1.35] shadow-[0_1px_1px_rgba(16,19,26,0.08)] sm:max-w-[82%] xl:max-w-[76%] ${
-          isSent
-            ? "rounded-tr-sm bg-primary text-primary-foreground"
-            : "rounded-tl-sm border border-border bg-surface text-foreground"
+          daEquipe
+            ? "rounded-tr-sm bg-foreground text-background"
+            : isSent
+              ? "rounded-tr-sm bg-primary text-primary-foreground"
+              : "rounded-tl-sm border border-border bg-surface text-foreground"
         }`}
       >
         {isMedia ? (
@@ -99,9 +105,10 @@ export function ConversationMessageBubble({
           {feedback ? <div className="min-w-0">{feedback}</div> : <span />}
           <span
             className={
-              isSent ? "text-primary-foreground/60" : "text-muted-foreground"
+              daEquipe ? "text-background/60" : isSent ? "text-primary-foreground/60" : "text-muted-foreground"
             }
           >
+            {isSent ? `${t(daEquipe ? "Equipe" : "Agente")} · ` : null}
             {message.criado_em
               ? new Intl.DateTimeFormat(locale, {
                   hour: "2-digit",
