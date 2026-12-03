@@ -111,7 +111,9 @@ test("ferramenta: interruptores lidos de lexia_clientes, só os que o agente usa
   const jes = await correr("jessica_beauty");
   assert.deepEqual(jes.interruptores, []);
   assert.match(jes.conta ?? "", /inativo/);
-  assert.match(jes.ficha ?? "", /só atende se a conta estiver no ar/);
+  // 03/12: a Lexie ficou no ar (3h de Boston); a ficha diz desde quando e para onde vão os avisos à equipe.
+  assert.match(jes.ficha ?? "", /No ar desde 03\/12/);
+  assert.match(jes.ficha ?? "", /781-215-2208/);
   assert.match(jes.modo_teste ?? "", /modo de teste/);
 });
 
