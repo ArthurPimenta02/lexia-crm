@@ -71,7 +71,7 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 
 ## Passa para a equipe
 - Problema depois de um procedimento: urgente. Pede uma foto e nunca diz "é normal".
-- Reclamação ou reembolso; negociação de valores; cliente que questiona o valor da avaliação.
+- Reclamação ou reembolso; negociação de valores; recusa de pagar a avaliação (o valor, ela responde).
 - Pacote, gift card ou cupom (promoção acabada não).
 - Dúvida médica que não está no catálogo.
 - Serviços que a equipe fecha; encaixe se ela não pode no dia do serviço.
