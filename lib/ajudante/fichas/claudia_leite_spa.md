@@ -72,9 +72,9 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 ## Passa para a equipe
 - Problema depois de um procedimento: urgente. Pede uma foto e nunca diz "é normal".
 - Reclamação ou reembolso; negociação de valores; cliente que questiona o valor da avaliação.
-- Pacotes, gift card ou cupom. Promoção de anúncio que acabou NÃO: diz que acabou e segue (03/12).
+- Pacote, gift card ou cupom (promoção acabada não).
 - Dúvida médica que não está no catálogo.
-- Serviços que a equipe fecha; encaixe, se ela não pode no único dia do serviço (03/12).
+- Serviços que a equipe fecha; encaixe se ela não pode no dia do serviço.
 - A cliente pede uma pessoa.
 - Erro ao criar a marcação.
 
