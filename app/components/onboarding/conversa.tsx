@@ -968,7 +968,14 @@ export function ConversaOnboarding({
     };
   }, [buscar, aplicar, inicial]);
 
+  // 04/12 (Arthur): ao abrir, a página começa no TOPO. Só rola até o fim quando a conversa anda (mensagem nova,
+  // enviando, a entrevistadora a pensar), nunca na primeira carga das mensagens.
+  const carregouUmaVez = useRef(false);
   useEffect(() => {
+    if (!carregouUmaVez.current) {
+      if (mensagens?.length) carregouUmaVez.current = true;
+      return;
+    }
     fim.current?.scrollIntoView({ behavior: "smooth", block: "end" });
   }, [mensagens, pendente, enviando]);
 
