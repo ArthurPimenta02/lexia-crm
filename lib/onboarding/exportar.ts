@@ -38,6 +38,7 @@ export type ClienteDaExportacao = {
  */
 const CLIENTES: Record<string, Omit<ClienteDaExportacao, "slug">> = {
   kglow_aesthetics: { sufixo: "kglow", nomesEmIngles: true, sql: "supabase/clientes/kglow_tabelas.sql" },
+  rosane_bird: { sufixo: "rosane", nomesEmIngles: true, sql: "supabase/clientes/rosane_tabelas.sql" },
 };
 
 export function clienteDaExportacao(slug: string): ClienteDaExportacao | null {
