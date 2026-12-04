@@ -39,7 +39,7 @@ create table if not exists public.servicos_rosane (
   precos_por_profissional jsonb,
   preco_retoque           numeric,
   dias_retoque            integer,
-  moxie_servico_id        text,
+  vagaro_servico_id       text,
   origem_item_id          uuid unique,
   criado_em               timestamptz not null default now()
 );
