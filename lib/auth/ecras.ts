@@ -75,6 +75,8 @@ const ecrasPorCliente: Record<string, readonly EcraDoPainel[]> = {
   // 26/11: onboarding acabado; a Kelly entra para testar a Anna (agente em código, /lexia-agente-kglow/) e dar
   // feedback. Aterra na Área de testes; o onboarding continua aberto para ela rever o que respondeu.
   kglow_aesthetics: ["/app/area-testes", "/app/feedbacks", "/app/onboarding"],
+  // 04/12: Rosane Bird (paramedical tattoo, Marietta GA) começa o onboarding com o entrevistador; a conta só abre o onboarding.
+  rosane_bird: ["/app/onboarding"],
   clinica_teste: [
     "/app", "/app/conversas", "/app/agenda", "/app/pipeline", "/app/clientes", "/app/campanhas",
     "/app/servicos", "/app/produtos", "/app/handoffs", "/app/feedbacks", "/app/analista", "/app/configuracoes", "/app/followups",
