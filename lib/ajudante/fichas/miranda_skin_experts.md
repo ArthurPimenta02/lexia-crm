@@ -1,10 +1,9 @@
 # Como funciona a Carol, agente da Miranda Skin Experts
 
-Versão de 03/12/2026. Horas no fuso de Boston.
+Versão de 05/12/2026. Horas no fuso de Boston.
 
 ## Canais e idiomas
 - Atende no WhatsApp e no Direct do Instagram.
-- Junta mensagens seguidas (60 s).
 - Responde em português, inglês ou espanhol, na língua do cliente, também nos lembretes e textos fixos.
 - Não atende números salvos no celular do Samuel nem contatos bloqueados no painel.
 
@@ -23,13 +22,13 @@ Versão de 03/12/2026. Horas no fuso de Boston.
 - Preço: segue a regra de cada serviço. Em muitos, só diz valores se o cliente insistir.
 - Cliente dá prazo ("respondo na quarta"): ela só diz que aguarda; só oferece horários se ele pedir.
 - Endereço pedido vai sempre na resposta.
-- Promoções: só as oficiais da ficha dos serviços (ex.: a tabela da primeira sessão de laser por número de áreas). Nunca cria desconto, brinde ou condição especial.
+- Promoções: só as oficiais da ficha dos serviços. Nunca cria desconto, brinde ou condição especial.
 
 ## Confirmação da marcação
 - Antes de marcar, faz um resumo e pede o "sim". Se o cliente some, 15 minutos depois pergunta "posso confirmar?".
 - Mais 15 minutos sem resposta: **a Carol confirma sozinha** e diz que, se quiser cancelar ou mudar, é só avisar. Vale a qualquer hora, menos para quem já tem outra marcação.
 - Quando marca, avisa o Samuel (e a Lexia) pelo WhatsApp.
-- **Depois de marcar, a Carol fica em silêncio para sempre naquele número.** Pedido do Samuel: daí em diante só a equipe responde.
+- **Depois de marcar, a Carol fica em silêncio para sempre naquele número.**
 
 ## Lembretes
 - Um lembrete por consulta, por WhatsApp, entre 24 h e 2 h antes da hora. Só sai entre 7h e 20h, também no domingo.
@@ -44,15 +43,17 @@ Versão de 03/12/2026. Horas no fuso de Boston.
 - Feitas ou movidas pela equipe, ou para hoje: passam para a equipe.
 
 ## Follow-up (quem parou de responder)
+- Só emoji ou reação a story ("😂"): sem resposta nem follow-up, salvo 1.º contato, anúncio ou pergunta em aberto (05/12).
+- Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º cerca de 1 h depois e 2.º cerca de 24 h depois. Só de segunda a sábado, das 7h às 20h.
 - Se o cliente combinou um dia ("fala comigo sexta"), o follow-up sai nesse dia.
 - No Instagram só dentro das 24 h da Meta; fora disso, o Samuel é avisado para retomar à mão.
 - Alguns levam um áudio gravado pelo Samuel.
-- **Follow-ups de 3 e 7 dias** (configurável, interruptor "follow-ups longos"): a IA classifica o lead.
+- **Follow-ups de 3 e 7 dias** (interruptor "follow-ups longos"): a IA classifica o lead.
   - Frio: só os de 1 h e 24 h.
   - Morno: mais um aos 7 dias.
   - Quente: mais um aos 3 dias e outro aos 7 dias.
-  - Só por WhatsApp, até 10 por dia, seg a sáb, 10h–18h.
+  - Só WhatsApp, até 10/dia, seg–sáb, 10h–18h.
 - Cada follow-up muda de abordagem e não repete a pergunta do anterior.
 - Se a Carol disse que o Samuel vai contatar e a equipe ainda não escreveu, não sai follow-up.
 - Não manda follow-up a quem já marcou, a números salvos no celular do Samuel, em reclamação, em conversa conduzida pela equipe nem a conversas em pausa. Na pausa, adia; não cancela.
@@ -69,8 +70,7 @@ Versão de 03/12/2026. Horas no fuso de Boston.
 - Cliente pede uma pessoa; dúvidas de pagamento que ela não sabe.
 
 ## Lista de espera
-- Ligada (no servidor do agente).
-- Quem queria um dia cheio é avisado se abrir vaga: um de cada vez, por ordem de chegada, 2 h para responder, sem reserva.
+- Ligada. Quem queria um dia cheio é avisado se abrir vaga: um de cada vez, 2 h para responder, sem reserva.
 
 ## O que a Carol nunca faz
 - Inventa preço, horário ou promoção; pede sinal ou depósito; passa dados bancários.
