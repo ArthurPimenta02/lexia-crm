@@ -1,11 +1,11 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 03/12/2026. Horas de Nova Iorque.
+Versão de 05/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
-- Português do Brasil, inglês ou espanhol, na língua da cliente (+55 → português), uma língua por mensagem. No Instagram, se pedirem, dá o WhatsApp +1 617-820-1023.
-- Anúncio de origem: só o da chegada (1.º minuto da ficha).
+- Português do Brasil, inglês ou espanhol, na língua da cliente, uma língua por mensagem. No Instagram, se pedirem, dá o WhatsApp +1 617-820-1023.
+- Anúncio de origem: só o da chegada.
 
 ## Agenda
 - A fonte são as agendas Google das profissionais. Só oferece horários que a agenda devolveu. Duração sempre a do catálogo.
@@ -17,7 +17,7 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 - Atendimentos ao mesmo tempo: 2 na segunda e na terça, 3 de quarta a sexta, 1 no sábado. 15 minutos entre atendimentos da mesma pessoa.
 - Marca de amanhã até 60 dias à frente.
 - Fechado aos domingos, Thanksgiving, Natal, Ano Novo e 4 de Julho.
-- Cada serviço vai para quem o faz. Ex.: cílios com a Suellen, PRP capilar só à sexta à tarde.
+- Cada serviço vai para quem o faz.
 - Respeita os horários que a cliente disse que não pode e não repete um serviço que ela já tem marcado.
 - Sem vaga, diz o motivo que a agenda deu.
 
@@ -25,7 +25,7 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 - Funil: entende, recomenda e convida. **Horários só com o "sim" ou a pedido.** Só explica serviços com texto do spa.
 - O preço sai do catálogo, só se ela perguntar e sem horários junto.
 - Avaliação: o valor vira crédito no tratamento. A Lucy não faz a conta de quanto o tratamento "sai".
-- **Promoções com data** (ex.: 7th Anniversary, 5 a 15/12) vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
+- **Promoções com data** vêm de uma tabela de promoções. O sistema decide se já se pode falar dela, o preço fechado e o brinde.
   - Vale para quem marca e paga dentro do período. A data do atendimento pode ser depois.
   - A Lucy não recebe pagamentos: a equipe envia como pagar.
 - Outro desconto, cupom, pacote ou gift card: equipe.
@@ -48,6 +48,8 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 - Só nas que ela marcou e seguem no horário dela; feitas ou movidas pela equipe vão para a equipe.
 
 ## Follow-up (quem parou de responder)
+- Só emoji ou reação a story ("😂"): sem resposta nem follow-up, salvo 1.º contato, anúncio ou pergunta em aberto (05/12).
+- Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º em 1 h e 2.º cerca de 22 h depois da mensagem dela, um de cada vez.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta.
 - Se a cliente disse quando volta ("te falo sexta"), o follow-up sai nesse dia às 10h.
@@ -59,14 +61,12 @@ Versão de 03/12/2026. Horas de Nova Iorque.
 - Nunca sai com marcação feita, à espera do "sim" do resumo, em pausa, depois de recusa, adiamento ou despedida, em reclamação ou em conversa conduzida pela equipe.
 
 ## Lista de espera
-- Configurável (interruptor "lista de espera").
-- Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.
+- Interruptor "lista de espera". Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.
 
 ## Pausas
 - Quando a equipe escreve, a Lucy fica calada 1 hora.
 - Quando passa a conversa para a equipe, fica calada 24 horas.
 - Pausa manual pelo painel: fica calada até a pausa ser tirada.
-- Antes de cada mensagem confere se a equipe entrou na conversa.
 - Se a cliente escreve de novo enquanto a Lucy pensa, sai uma resposta só, às duas mensagens.
 
 ## Passa para a equipe
