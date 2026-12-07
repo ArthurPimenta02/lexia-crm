@@ -43,7 +43,8 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Feitas ou movidas pela equipe, ou para hoje: passam para a equipe.
 
 ## Follow-up (quem parou de responder)
-- Só emoji ou reação a story ("😂"): sem resposta nem follow-up, salvo 1.º contato, anúncio ou pergunta em aberto (05/12).
+- Só emoji/reação ("😂"): sem resposta nem follow-up, salvo pergunta em aberto (07/12).
+- Sem follow-up com marcação ou lembrete há < 48 h (07/12).
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º cerca de 1 h depois e 2.º cerca de 24 h depois. Só de segunda a sábado, das 7h às 20h.
 - Se o cliente combinou um dia ("fala comigo sexta"), o follow-up sai nesse dia.
