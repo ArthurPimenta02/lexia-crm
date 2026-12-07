@@ -1,6 +1,6 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 05/12/2026. Horas de Nova Iorque.
+Versão de 07/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - Atende no WhatsApp, no Instagram e no Messenger.
@@ -39,16 +39,16 @@ Versão de 05/12/2026. Horas de Nova Iorque.
 - **Um lembrete 48 h antes**. Se a marcação foi feita com menos de 48 h, sai 12 h antes.
   - Por WhatsApp, das 8h às 21h30. Dois serviços no mesmo dia: um lembrete só.
   - Vale também para marcações feitas à mão pela equipe, se o telefone estiver no evento.
-  - Pede para confirmar a presença. Na resposta, a Lucy agradece, cancela ou remarca (regras abaixo).
+  - Pede para confirmar a presença; a resposta segue as regras abaixo.
 - Marcação sem telefone: o spa é avisado de que fica sem lembrete.
 
 ## Remarcar e cancelar
 - **Remarcar**: a Lucy faz sozinha, pela agenda real, e diz qual horário deixa de valer.
-- **Cancelar**: só quando a cliente pede claramente. Apaga e avisa o spa.
+- **Cancelar**: só quando a cliente pede claramente. Apaga e avisa o spa. Não vem: oferece outro dia e avisa o spa (07/12).
 - Só nas que ela marcou e seguem no horário dela; feitas ou movidas pela equipe vão para a equipe.
 
 ## Follow-up (quem parou de responder)
-- Só emoji ou reação a story ("😂"): sem resposta nem follow-up, salvo 1.º contato, anúncio ou pergunta em aberto (05/12).
+- Só emoji/reação ("😂"): sem resposta nem follow-up, salvo pergunta em aberto (07/12).
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º em 1 h e 2.º cerca de 22 h depois da mensagem dela, um de cada vez.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta.
@@ -58,7 +58,7 @@ Versão de 05/12/2026. Horas de Nova Iorque.
   - Quente: mais um aos 3 dias e outro aos 7 dias.
   - Só por WhatsApp, no máximo 10 por dia, de segunda a sábado das 10h às 18h.
 - Nunca repete a pergunta anterior.
-- Nunca sai com marcação feita, à espera do "sim" do resumo, em pausa, depois de recusa, adiamento ou despedida, em reclamação ou em conversa conduzida pela equipe.
+- Nunca sai com marcação feita ou lembrete há < 48 h, à espera do "sim" do resumo, em pausa, depois de recusa, adiamento ou despedida, em reclamação ou em conversa conduzida pela equipe.
 
 ## Lista de espera
 - Interruptor "lista de espera". Só em dia cheio que possa abrir vaga; avisa uma cliente de cada vez, 2 h para responder, sem reserva.

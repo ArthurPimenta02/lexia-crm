@@ -44,11 +44,11 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Só nas que o agente marcou e seguem no horário dele; feitas ou movidas pelo Martim vão para ele.
 
 ## Follow-up (quem parou de responder)
-- Só emoji ou reação a story ("😂"): sem resposta nem follow-up, salvo 1.º contacto, anúncio ou pergunta em aberto (05/12).
+- Só emoji/reação ("😂"): sem resposta nem follow-up, salvo pergunta em aberto (07/12).
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - Nunca há follow-up de 1 h. WhatsApp: 20 h, 3 dias e 7 dias (os longos pela temperatura, com o interruptor "follow-ups longos"; frio só o de 20 h). Os longos: até 10/dia, seg–sáb, 10h–18h.
 - Instagram e Messenger: só o de ~20 h (janela de 24 h da Meta); depois o Martim recebe aviso.
-- Na dúvida não sai. Não sai a quem: tem marcação na agenda, está com o Martim, disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
+- Na dúvida não sai. Não sai a quem: tem marcação ou lembrete há < 48 h, está com o Martim, disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
 - Deu data ("semana que vem aviso"): uma mensagem nessa data e mais nenhuma.
 - Nunca propõe dia ou hora nem repete nada da conversa.
 
