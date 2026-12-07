@@ -8,7 +8,7 @@ Versão de 07/12/2026. Horas de Nova Iorque.
 - Anúncio de origem: só o da chegada.
 
 ## Agenda
-- A fonte são as agendas Google das profissionais. Só oferece horários que a agenda devolveu. Duração sempre a do catálogo.
+- Fonte: agendas Google das profissionais; só horários que a agenda devolveu, duração do catálogo.
 - Cada profissional tem o seu horário:
   - **Claudia**: segunda a quarta das 9h às 19h; quinta e sexta das 9h às 18h.
   - **Jessica**: quarta a sexta das 9h às 19h; sábado das 9h às 14h.
@@ -48,7 +48,7 @@ Versão de 07/12/2026. Horas de Nova Iorque.
 - Só nas que ela marcou e seguem no horário dela; feitas ou movidas pela equipe vão para a equipe.
 
 ## Follow-up (quem parou de responder)
-- Só emoji/reação ("😂"): sem resposta nem follow-up, salvo pergunta em aberto (07/12).
+- Emoji/reação ou resposta à story sem assunto do spa: sem resposta nem follow-up, salvo pergunta em aberto (07/12).
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º em 1 h e 2.º cerca de 22 h depois da mensagem dela, um de cada vez.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta.
