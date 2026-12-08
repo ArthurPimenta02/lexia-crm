@@ -143,6 +143,27 @@ test("uma lista vazia fecha tudo, não abre tudo", () => {
   assert.equal(ecras.ecraPermitido(BRAZ, "/app/conversas"), false);
 });
 
+test("a Jessica vê o painel inteiro, como os clientes normais (08/12)", () => {
+  assert.equal(ecras.temOPainelInteiro("jessica_beauty"), true);
+  for (const ecra of ecras.ECRAS_DO_PAINEL) {
+    assert.equal(ecras.ecraPermitido("jessica_beauty", ecra), true, `a Jessica perdeu ${ecra}`);
+  }
+  assert.equal(ecras.ecraDeEntrada("jessica_beauty"), "/app");
+  assert.equal(ecras.soOnboarding("jessica_beauty"), false);
+});
+
+test("a Rosane saiu do modo só onboarding: Área de testes, Feedbacks e o onboarding (08/12)", () => {
+  const R = "rosane_bird";
+  assert.equal(ecras.soOnboarding(R), false, "o menu dela não pode ser só o onboarding");
+  assert.equal(ecras.ecraDeEntrada(R), "/app/area-testes");
+  const abertos = ["/app/area-testes", "/app/feedbacks", "/app/onboarding"];
+  for (const ecra of ecras.ECRAS_DO_PAINEL) {
+    const deve = abertos.includes(ecra);
+    assert.equal(ecras.ecraPermitido(R, ecra), deve, `${ecra} devia estar ${deve ? "aberto" : "fechado"} para a Rosane`);
+    assert.equal(guardar(R, ecra), deve ? null : "/app/area-testes");
+  }
+});
+
 test("toda a página de /app chama a guarda com o seu próprio endereço", () => {
   const raiz = path.join(process.cwd(), "app", "app");
 

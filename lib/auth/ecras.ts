@@ -70,13 +70,15 @@ const ecrasPorCliente: Record<string, readonly EcraDoPainel[]> = {
   // feedback. Só a Área de testes (onde aterra) e os Feedbacks; o resto do painel fica "Em breve".
   // Antes (16/11) a conta só abria o onboarding.
   // 01/12: tudo pronto para ativar; abre também as Conversas e os Handoffs (vazios até a Lexie ser ativada).
-  jessica_beauty: ["/app/area-testes", "/app/conversas", "/app/handoffs", "/app/feedbacks"],
+  // 08/12: jessica_beauty saiu daqui — vê o painel inteiro, como a Claudia (pedido do Arthur).
   // 24/11: Kelly (K-Glow Aesthetics, Philadelphia) começa o onboarding com o entrevistador, como a Jessica a 16/11.
   // 26/11: onboarding acabado; a Kelly entra para testar a Anna (agente em código, /lexia-agente-kglow/) e dar
   // feedback. Aterra na Área de testes; o onboarding continua aberto para ela rever o que respondeu.
   kglow_aesthetics: ["/app/area-testes", "/app/feedbacks", "/app/onboarding"],
   // 04/12: Rosane Bird (paramedical tattoo, Marietta GA) começa o onboarding com o entrevistador; a conta só abre o onboarding.
-  rosane_bird: ["/app/onboarding"],
+  // 08/12: entrevista acabada e a Anna ligada à Área de testes; a Rosane entra para testar e dar feedback,
+  // como a Kelly a 26/11. Aterra na Área de testes; o onboarding continua aberto para rever o que respondeu.
+  rosane_bird: ["/app/area-testes", "/app/feedbacks", "/app/onboarding"],
   clinica_teste: [
     "/app", "/app/conversas", "/app/agenda", "/app/pipeline", "/app/clientes", "/app/campanhas",
     "/app/servicos", "/app/produtos", "/app/handoffs", "/app/feedbacks", "/app/analista", "/app/configuracoes", "/app/followups",
