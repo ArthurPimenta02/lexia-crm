@@ -40,6 +40,7 @@ const MARCA: Record<string, RegExp> = {
   detail_by_cordeiro: /Martim/,
   jessica_beauty: /Lexie/,
   miranda_skin_experts: /Carol/,
+  rosane_bird: /Anna, agente da Rosane Bird/,
 };
 
 test("ficha: cada cliente tem um .md e só os slugs da lista têm ficha", () => {
@@ -74,6 +75,13 @@ test("ficha: as regras que o analista mais precisa estão escritas (lembretes, p
   assert.match(cla, /12 h antes/);
   assert.match(cla, /Nunca marca sozinha/);
   assert.match(fichaDoAgente("asteric")!, /NÃO tem[\s\S]*Lembretes de horário/);
+  // 08/12: a Anna da Rosane ainda não vê o Vagaro: nunca marca, só manda o link; avisos ao WhatsApp pessoal da Rosane.
+  const ros = fichaDoAgente("rosane_bird")!;
+  assert.match(ros, /A Anna nunca marca/);
+  assert.match(ros, /US\$ 100/);
+  assert.match(ros, /770-882-5976/);
+  assert.match(ros, /Ainda não manda lembretes/);
+  assert.doesNotMatch(ros, /Moxie|Kelly|K-Glow|Botox/);
 });
 
 test("ferramenta: cada empresa só recebe a SUA ficha, mesmo que o modelo peça outra", async () => {

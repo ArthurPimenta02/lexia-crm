@@ -9,7 +9,7 @@ import { readFileSync } from "node:fs";
  * ficha; qualquer outro devolve null (nunca se lê um caminho vindo de fora).
  * Cada ficha fica abaixo de ~1.500 tokens (tests/ajudante-ficha.test.mts).
  */
-export const SLUGS_COM_FICHA = ["miranda_skin_experts", "detail_by_cordeiro", "claudia_leite_spa", "asteric", "jessica_beauty"] as const;
+export const SLUGS_COM_FICHA = ["miranda_skin_experts", "detail_by_cordeiro", "claudia_leite_spa", "asteric", "jessica_beauty", "rosane_bird"] as const;
 export type SlugComFicha = (typeof SLUGS_COM_FICHA)[number];
 
 // Uma leitura com caminho LITERAL por ficheiro: assim o bundler copia só estes
@@ -21,6 +21,7 @@ const LER: Record<SlugComFicha, () => string> = {
   detail_by_cordeiro: () => readFileSync(new URL("./detail_by_cordeiro.md", import.meta.url), "utf8"),
   jessica_beauty: () => readFileSync(new URL("./jessica_beauty.md", import.meta.url), "utf8"),
   miranda_skin_experts: () => readFileSync(new URL("./miranda_skin_experts.md", import.meta.url), "utf8"),
+  rosane_bird: () => readFileSync(new URL("./rosane_bird.md", import.meta.url), "utf8"),
 };
 
 const temFicha = (slug: string): slug is SlugComFicha => (SLUGS_COM_FICHA as readonly string[]).includes(slug);
