@@ -25,6 +25,7 @@ const clientTimezones: Record<string, string> = {
   jessica_beauty: "America/New_York", // Boston
   clinica_teste: "America/New_York",
   kglow_aesthetics: "America/New_York", // Philadelphia
+  rosane_bird: "America/New_York", // Marietta, Geórgia
 };
 
 /** O fuso de quem ainda não está no mapa. */
