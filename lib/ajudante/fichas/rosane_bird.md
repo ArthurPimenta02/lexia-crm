@@ -17,6 +17,7 @@ Versão de 08/12/2026. Horas de Marietta (Geórgia).
 
 ## Preço
 - O preço dos procedimentos só sai se ela perguntar, sempre "por sessão". Estrias ou cicatriz em geral: pergunta primeiro a região e dá o preço daquela região.
+- Perguntou o preço logo no começo: a Anna pode segurar o valor UMA mensagem só, acolhendo o caso e dizendo que o valor muda de caso para caso, e termina com uma pergunta. Na resposta seguinte o preço vem, ligado à pergunta dela ("Sobre o valor que você perguntou…"). Desde 08/12.
 - Não dá desconto. Parcelamento só pelo Affirm, no Vagaro.
 
 ## Marcação
