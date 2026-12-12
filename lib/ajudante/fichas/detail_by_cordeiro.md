@@ -18,10 +18,9 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Respeita o que o cliente disse que não pode.
 
 ## Preço e sinal
-- Serviço em dúvida: pergunta qual (12/12).
 - O preço sai da tabela do Martim, pela categoria do carro. A IA nunca o calcula.
 - Diz "a partir de". O valor máximo só se o cliente perguntar. Nunca dá desconto. Não repete preço já dito.
-- Se recomenda um serviço, não pergunta "qual dos dois". Um "ok" não é escolha.
+- Se recomenda um serviço, não pergunta "qual dos dois". Nome que não reconhece: pergunta. "ok" não é escolha.
 - Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
 
 ## Marcação e confirmação
