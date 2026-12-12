@@ -19,6 +19,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 ## Como vende
 - Na primeira resposta a quem veio de um anúncio, fala do que o anúncio oferecia.
 - Conduz para a Consulta de Avaliação com o Samuel: primeiro explica o serviço e pergunta o que incomoda o cliente, depois convida.
+- Serviço em dúvida: pergunta qual (12/12).
 - Preço: segue a regra de cada serviço. Em muitos, só diz valores se o cliente insistir.
 - Cliente dá prazo ("respondo na quarta"): ela só diz que aguarda; só oferece horários se ele pedir.
 - Endereço pedido vai sempre na resposta.
