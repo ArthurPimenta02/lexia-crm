@@ -3,7 +3,7 @@
 Versão de 05/12/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
-- Atende no WhatsApp, no Instagram e no Messenger.
+- WhatsApp, Instagram e Messenger.
 - Entende áudio e fotos (carro, comprovante do sinal).
 - Português de Portugal (por "tu") ou inglês, conforme o cliente.
 - WhatsApp: ignora quem está salvo no celular do Martim. Lembretes e confirmações saem; follow-up não.
@@ -15,7 +15,6 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Marca de amanhã até 60 dias à frente. Pedido para hoje passa para o Martim.
 - Avaliações: 15 min, só com o Martim; não impedem serviços.
 - Serviço que passa do fecho: sem vaga no próprio dia para o pedido (ou se quiser essa hora), fica pronto no dia seguinte, com aviso, se o estúdio abrir e houver espaço.
-- Respeita o que o cliente disse que não pode.
 
 ## Preço e sinal
 - O preço sai da tabela do Martim, pela categoria do carro. A IA nunca o calcula.
@@ -24,6 +23,7 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
 
 ## Marcação e confirmação
+- A hora que o Martim deu nunca é negada nem trocada (13/12).
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo e pede o "sim".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
@@ -32,7 +32,7 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 
 ## Lembretes
 - **Lembrete da marcação**: um por marcação, cerca de 48 h antes (entre 48 h e 2 h antes). Só sai das 8h às 20h, por WhatsApp.
-  - Leva dia, hora, serviço com valor e estado do sinal.
+  - Leva dia, data, hora, serviço com valor e estado do sinal.
   - Se o Martim mudar a hora, sai um lembrete novo com a hora certa.
   - Quem disse nos últimos dias que não pode vir não recebe o lembrete.
 - **Lembrete do sinal**: sinal por pagar 24 h depois de pedido → uma mensagem (8h–20h), sem valores nem IBAN. Não sai a quem recusou o sinal.
