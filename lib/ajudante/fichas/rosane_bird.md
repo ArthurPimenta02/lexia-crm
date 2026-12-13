@@ -17,6 +17,7 @@ Versão de 09/12/2026. Horas de Marietta (Geórgia).
 - A **consulta** só quando a cliente hesita ou quer conhecer a Rosane, com queloide, e nos serviços com consulta antes (vitiligo, manchas brancas, olheiras, rosto, pelos encravados). Presencial, 30 minutos, **US$ 100**: US$ 30 de depósito no Vagaro e US$ 70 no estúdio; vira crédito se ela seguir.
 
 ## Preço
+- Serviço em dúvida: pergunta qual (12/12).
 - Sai no convite para a primeira sessão. Pedido logo no começo: segura uma mensagem só e dá na seguinte. Estrias ou cicatriz em geral: pergunta a região (nunca de novo) e dá o preço dela. Preços do onboarding, não do Vagaro (escolha da Rosane).
 - Sem desconto. Parcelamento só pelo Affirm, no Vagaro. **Não aceita seguro (insurance)** de nenhum plano.
 
