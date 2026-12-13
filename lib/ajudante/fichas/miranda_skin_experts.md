@@ -66,6 +66,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Cliente escreve de novo enquanto a Carol pensa: uma resposta só, às duas.
 
 ## Passa para a equipe (avisa o Samuel)
+- 13/12: nunca convida para hoje (puxa para o próximo dia aberto e avisa a equipe). O horário que a equipe ofereceu não é negado nem trocado; a equipe confirma.
 - Complicação depois de um procedimento (urgente); reclamação ou reembolso.
 - Pacotes ou condições fora da tabela; serviços que a equipe fecha.
 - Cliente pede uma pessoa; dúvidas de pagamento que ela não sabe.

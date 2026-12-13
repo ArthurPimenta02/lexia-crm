@@ -24,6 +24,7 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Sinal de 40% para fechar a marcação. IBAN e MB WAY vão na confirmação, escrita pelo sistema.
 
 ## Marcação e confirmação
+- 13/12: a hora que o Martim ofereceu ou combinou nunca é negada nem trocada; o Martim é avisado para confirmar. O lembrete diz sempre o dia e a data.
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo e pede o "sim".
 - Só o "sim" do cliente cria a marcação.
 - Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**

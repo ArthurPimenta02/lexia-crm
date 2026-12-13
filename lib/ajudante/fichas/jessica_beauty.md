@@ -40,6 +40,8 @@ Versão de 07/12/2026. Horas de Boston.
 - **Sempre com a equipe**, também na resposta ao lembrete. A Lexie acolhe, oferece outro dia (cancelamento), avisa a equipe e não mexe na agenda. Trocar de horário antes de confirmar é marcação normal.
 
 ## Passa para a equipe
+- **Equipe na conversa (13/12)**: se a equipe já combinou horário ou falou por último, a palavra dela é final. O agente não oferece outro horário, não manda link e não repete "vou confirmar com a equipe"; a quem só confirma, agradece ou avisa que chegou, não responde (a equipe é avisada quando a cliente aceita o horário). Pergunta da cliente é respondida. Erro = oferecer horário depois de a equipe combinar.
+- Dúvida de recuperação sobre o procedimento já marcado vai à equipe (13/12). Pediu outra profissional: procura o horário de novo com ela.
 - Saúde, gravidez, alergia ou remédio; problema depois do procedimento; reclamação; quem se recusa a pagar a avaliação; encaixe; ou quando pedem uma pessoa.
 - Depois disso, fica 24 h sem responder. Se a equipe escrever na conversa, fica 1 h. Ou pausa pelo painel.
 - O que a cliente escreveu na pausa pode ser respondido depois, se a equipe não tiver respondido.
