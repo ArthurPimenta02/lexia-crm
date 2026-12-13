@@ -3,8 +3,7 @@
 Versão de 07/12/2026. Horas de Boston.
 
 ## Situação
-- **No ar desde 03/12, 3h de Boston**, no WhatsApp e no Instagram.
-- As conversas que estavam em andamento ao ligar (últimas 48 h) ficam com a equipe até passarem 2 dias sem contato.
+- **No ar desde 03/12.**
 
 ## Canais e idiomas
 - WhatsApp (+1 781-215-2208) e Instagram; texto, áudio, foto, vídeo, PDF.
@@ -40,21 +39,20 @@ Versão de 07/12/2026. Horas de Boston.
 - **Sempre com a equipe**, também na resposta ao lembrete. A Lexie acolhe, oferece outro dia (cancelamento), avisa a equipe e não mexe na agenda. Trocar de horário antes de confirmar é marcação normal.
 
 ## Passa para a equipe
-- **Equipe na conversa (13/12)**: se a equipe já combinou horário ou falou por último, a palavra dela é final. O agente não oferece outro horário, não manda link e não repete "vou confirmar com a equipe"; a quem só confirma, agradece ou avisa que chegou, não responde (a equipe é avisada quando a cliente aceita o horário). Pergunta da cliente é respondida. Erro = oferecer horário depois de a equipe combinar.
-- Dúvida de recuperação sobre o procedimento já marcado vai à equipe (13/12). Pediu outra profissional: procura o horário de novo com ela.
-- Saúde, gravidez, alergia ou remédio; problema depois do procedimento; reclamação; quem se recusa a pagar a avaliação; encaixe; ou quando pedem uma pessoa.
+- Equipe combinou ou falou por último: palavra final, sem horário nem link; a quem só confirma ou agradece, não responde (13/12).
+- Recuperação do que já está marcado (13/12); saúde, gravidez, alergia ou remédio; problema depois do procedimento; reclamação; quem se recusa a pagar a avaliação; encaixe; ou quando pedem uma pessoa.
 - Depois disso, fica 24 h sem responder. Se a equipe escrever na conversa, fica 1 h. Ou pausa pelo painel.
 - O que a cliente escreveu na pausa pode ser respondido depois, se a equipe não tiver respondido.
 
 ## Follow-up (quem parou de responder)
 - Emoji/reação ou resposta à story sem assunto do estúdio: sem resposta nem follow-up, salvo pergunta em aberto (07/12).
-- Só "oi"/emoji: máx. 1 follow-up por 24 h (05/12). Conversa pessoal, sem assunto do estúdio: nenhum (07/12).
+- Só "oi"/emoji: máx. 1 follow-up por 24 h (05/12). Conversa pessoal, nenhum (07/12).
 - 1 h depois da resposta da Lexie e 24 h depois da última mensagem da cliente (no Instagram, às 22 h). Um de cada vez, com 2 a 5 minutos entre envios. Quem adiou tem um ritmo mais leve.
 - **3 e 7 dias**, só no WhatsApp e pelo interesse: quente recebe os dois, morno só o de 7 dias, frio nenhum. Até 10 por dia.
 - Não sai para quem já marcou, teve lembrete há < 48 h, recusou, foi rude, está em pausa ou bloqueada. Lista de espera desligada.
 
 ## Escrita
-- Não repete o que ela já leu nem a mesma ideia duas vezes.
+- Não repete o que ela já leu.
 - Mensagem nova enquanto a Lexie pensa: uma resposta só, às duas.
 
 ## O que a Lexie não faz
