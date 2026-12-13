@@ -13,7 +13,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Dia ou período só é "cheio" se a agenda está ocupada; senão, diz o motivo.
 - Domingo fechado. Samuel, de segunda a sexta: início entre 3:30 PM e 7:00 PM. Terça e quinta tudo termina até 7:30 PM; nos outros dias, até 8:00 PM.
 - Sábado: das 10 AM às 8 PM. Pedido de sábado antes das 10 AM: não nega nem confirma, a equipe avalia caso a caso.
-- Para marcar precisa do horário, do nome completo e do telefone. Não pede pagamento antecipado: o pagamento é na clínica, no dia.
+- Para marcar precisa do horário, do nome completo e do telefone. O pagamento é na clínica, no dia, nunca antes.
 
 ## Como vende
 - Na primeira resposta a quem veio de um anúncio, fala do que o anúncio oferecia.
