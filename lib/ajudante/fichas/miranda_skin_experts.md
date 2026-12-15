@@ -1,6 +1,6 @@
 # Como funciona a Carol, agente da Miranda Skin Experts
 
-Versão de 05/12/2026. Horas no fuso de Boston.
+Versão de 15/12/2026. Horas no fuso de Boston.
 
 ## Canais e idiomas
 - WhatsApp e Direct do Instagram.
@@ -8,7 +8,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Não atende números salvos no celular do Samuel nem contatos bloqueados no painel.
 
 ## Agenda
-- A fonte é a agenda Google do Samuel. Só oferece horários livres nela. Lê as marcações que o cliente já tem e respeita o que ele disse que não pode.
+- A fonte é a agenda Google. A avaliação vai na agenda de quem faz o serviço (injetáveis: Bruna; o resto: Samuel) (15/12). Só oferece horários livres nela. Lê as marcações que o cliente já tem e respeita o que ele disse que não pode.
 - Marca de amanhã até 60 dias à frente. Nunca marca para hoje: se pedem hoje, puxa para amanhã e avisa a equipe.
 - Dia ou período só é "cheio" se a agenda está ocupada; senão, diz o motivo.
 - Domingo fechado. Samuel, de segunda a sexta: início entre 3:30 PM e 7:00 PM. Terça e quinta tudo termina até 7:30 PM; nos outros dias, até 8:00 PM.
@@ -19,19 +19,19 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Na primeira resposta a quem veio de um anúncio, fala do que o anúncio oferecia.
 - Conduz para a Consulta de Avaliação com o Samuel: primeiro explica o serviço e pergunta o que incomoda o cliente, depois convida.
 - Serviço em dúvida: pergunta. Preço: a regra de cada um. Em muitos, só diz valores se o cliente insistir.
-- Cliente dá prazo ("respondo na quarta"): ela só diz que aguarda; só oferece horários se ele pedir.
+- Cliente adia ou dá prazo: ela só diz que aguarda, sem cobrar o dia. Sem data, o follow-up encerra (15/12).
 - Endereço pedido vai sempre na resposta.
-- Promoções: só as oficiais da ficha dos serviços. Nunca cria desconto, brinde ou condição especial.
+- Promoções: só as oficiais. Nunca cria desconto ou brinde.
 
 ## Confirmação da marcação
 - Antes de marcar, faz um resumo e pede o "sim". Se o cliente some, 15 minutos depois pergunta "posso confirmar?".
 - Mais 15 minutos sem resposta: **a Carol confirma sozinha** e diz que, se quiser cancelar ou mudar, é só avisar. Vale a qualquer hora, menos para quem já tem outra marcação.
-- Quando marca, avisa o Samuel (e a Lexia) pelo WhatsApp.
+- Quando marca, avisa o Samuel e a Lexia.
 - **Depois de marcar, a Carol fica em silêncio para sempre naquele número.**
 
 ## Lembretes
 - Um lembrete por consulta, por WhatsApp, entre 24 h e 2 h antes da hora. Só sai entre 7h e 20h, também no domingo.
-- Pede para confirmar presença e diz que, se houver imprevisto, remarca.
+- Pede para confirmar presença.
 - Depois do lembrete, a conversa fica em pausa: a resposta do cliente é lida só pela equipe, não pela Carol.
 
 ## Remarcar e cancelar
@@ -48,7 +48,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - 1.º cerca de 1 h depois e 2.º cerca de 24 h depois. Só de segunda a sábado, das 7h às 20h.
 - Se o cliente combinou um dia ("fala comigo sexta"), o follow-up sai nesse dia.
 - No Instagram só dentro das 24 h da Meta; fora disso, o Samuel é avisado para retomar à mão.
-- Alguns levam um áudio gravado pelo Samuel.
+- Alguns levam áudio do Samuel.
 - **Follow-ups de 3 e 7 dias** (interruptor "follow-ups longos"): a IA classifica o lead.
   - Frio: só os de 1 h e 24 h.
   - Morno: mais um aos 7 dias.
@@ -59,7 +59,7 @@ Versão de 05/12/2026. Horas no fuso de Boston.
 - Não manda follow-up a quem já marcou, a números salvos no celular do Samuel, em reclamação, em conversa conduzida pela equipe nem a conversas em pausa. Na pausa, adia; não cancela.
 
 ## Pausas
-- Quando a equipe escreve pelo celular, a Carol fica calada 15 minutos. Se o cliente voltar a escrever e ninguém responder, ela retoma.
+- Equipe escreve pelo celular: calada 15 minutos; se o cliente escrever e ninguém responder, retoma.
 - No handoff fica calada 24 h.
 - Pausa manual no painel: calada até ser tirada.
 - Cliente escreve de novo enquanto a Carol pensa: uma resposta só, às duas.
