@@ -1,6 +1,6 @@
 # Como funciona a Anna, agente da Rosane Bird Paramedical Tattoo
 
-Versão de 13/12/2026. Horas de Marietta (Geórgia).
+Versão de 15/12/2026. Horas de Marietta (Geórgia).
 
 ## Situação
 - **No ar desde 10/12** (Instagram e WhatsApp).
@@ -27,7 +27,7 @@ Versão de 13/12/2026. Horas de Marietta (Geórgia).
 - A Anna nunca marca: mostra os horários livres do Vagaro e, quando ela escolhe, manda o link (vai inteiro uma vez). O depósito já dito não se repete.
 - Quem diz que já marcou recebe só um agradecimento. Remarcar ou cancelar não recebe link de marcação nova.
 - Nunca pede nome, e-mail, telefone, cartão nem fotos. Se ela quiser mandar foto: "pode mandar" e passa à Rosane.
-- Horário do estúdio: seg, ter, qua e sex 9h–18h; sáb 9h–17h. Fechado quinta e domingo.
+- Horário do estúdio: seg, ter, qua e sex 9h–18h; sáb 9h–17h. Fechado quinta e domingo. Recesso: não atende de 24 a 26/12/2026 nem de 30/12/2026 a 02/01/2027 (28 e 29/12 atende).
 - Travas: não repete, sem frases feitas nem negrito, nunca "equipe", nunca "marcado/garantido", nunca inventa vaga, um idioma só.
 
 ## Passa para a Rosane
@@ -40,6 +40,8 @@ Versão de 13/12/2026. Horas de Marietta (Geórgia).
 ## Lembretes e follow-up
 - Ainda não manda lembretes (a Rosane pediu um, 24 h antes).
 - 15 min depois do link: "conseguiu agendar?", uma vez. Sem link: 8 h e ~22 h depois da última mensagem dela, dentro das 24 h da Meta.
+- Depois de a Rosane responder e a cliente se calar: um follow-up 8 h depois (decisão de 11/12), que parte da última fala da Rosane; não sai se o horário que ela ofereceu já passou (15/12).
+- Quem adiou sem data não é cobrada do dia (15/12).
 - Não sai para quem mora noutra cidade, recusou, foi rude, está em pausa ou é conversa pessoal. Emoji ou reação: não responde.
 
 ## O que a Anna não faz

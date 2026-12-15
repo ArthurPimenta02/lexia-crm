@@ -1,9 +1,9 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 07/12/2026. Horas de Nova Iorque.
+Versão de 15/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
-- Atende no WhatsApp, no Instagram e no Messenger.
+- WhatsApp, Instagram e Messenger.
 - Português do Brasil, inglês ou espanhol, na língua da cliente, uma língua por mensagem. No Instagram, se pedirem, dá o WhatsApp +1 617-820-1023.
 
 ## Agenda
@@ -62,8 +62,8 @@ Versão de 07/12/2026. Horas de Nova Iorque.
 ## Pausas
 - Quando a equipe escreve, a Lucy fica calada 1 hora.
 - Quando passa a conversa para a equipe, fica calada 24 horas.
-- Pausa manual pelo painel: fica calada até a pausa ser tirada.
-- Se a cliente escreve de novo enquanto a Lucy pensa, sai uma resposta só, às duas mensagens.
+- Pausa manual pelo painel: calada até ser tirada.
+- Cliente escreve de novo enquanto a Lucy pensa: uma resposta só, às duas.
 
 ## Passa para a equipe
 - Equipe combinou ou falou por último: palavra final, sem horário nem link; a quem só confirma ou agradece, não responde (13/12).
@@ -76,6 +76,7 @@ Versão de 07/12/2026. Horas de Nova Iorque.
 - Erro ao criar a marcação.
 
 ## O que nunca faz
+- Diz que já está marcada sem a marcação existir (15/12).
 - Inventa preço, horário, promoção, forma de pagamento ou link, nem diz que o valor "já está garantido".
 - Dá desconto ou afirma política de reembolso.
 - Escolhe serviço (pergunta) ou horário por ela.

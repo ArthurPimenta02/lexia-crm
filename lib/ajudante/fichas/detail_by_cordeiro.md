@@ -1,6 +1,6 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 05/12/2026. Horas no fuso de Lisboa.
+Versão de 15/12/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - WhatsApp, Instagram e Messenger.
@@ -34,7 +34,7 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - **Lembrete da marcação**: um por marcação, cerca de 48 h antes (entre 48 h e 2 h antes). Só sai das 8h às 20h, por WhatsApp.
   - Leva dia, data, hora, serviço com valor e estado do sinal.
   - Se o Martim mudar a hora, sai um lembrete novo com a hora certa.
-  - Quem disse nos últimos dias que não pode vir não recebe o lembrete.
+  - Quem disse que não pode vir não recebe.
 - **Lembrete do sinal**: sinal por pagar 24 h depois de pedido → uma mensagem (8h–20h), sem valores nem IBAN. Não sai a quem recusou o sinal.
 - **Aviso ao Martim, às 9h**: marcações dos próximos dias sem celular (ficam sem lembrete).
 
@@ -48,7 +48,7 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - Nunca há follow-up de 1 h. WhatsApp: 20 h, 3 dias e 7 dias (os longos pela temperatura, com o interruptor "follow-ups longos"; frio só o de 20 h). Os longos: até 10/dia, seg–sáb, 10h–18h.
 - Instagram e Messenger: só o de ~20 h (janela de 24 h da Meta); depois o Martim recebe aviso.
-- Na dúvida não sai. Não sai a quem: tem marcação ou lembrete há < 48 h, está com o Martim, disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
+- Na dúvida não sai. Não sai a quem: tem marcação ou lembrete há < 48 h, está com o Martim ou só o Martim escreveu (15/12), disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
 - Deu data ("semana que vem aviso"): uma mensagem nessa data e mais nenhuma.
 - Nunca propõe dia ou hora nem repete nada da conversa.
 
@@ -71,9 +71,9 @@ Versão de 05/12/2026. Horas no fuso de Lisboa.
 Fora da lista responde ele próprio; se diz que passa ao Martim, o Martim é avisado.
 
 ## Lista de espera
-- Ligada. Quem queria um dia cheio é avisado se abrir vaga: um de cada vez, 2 h para responder, sem reserva.
+- Ligada. Dia cheio que abre vaga: avisa um de cada vez, 2 h para responder, sem reserva.
 
 ## O que nunca faz
 - Dá desconto, diz um preço fora da tabela ou oferece horas que a agenda não deu.
-- Diz "marcado" antes de a marcação existir.
+- Diz "marcado" ou "já tens marcação" sem a marcação existir.
 - Escreve como se fosse o Martim (só os áudios são na voz dele), promete "vou confirmar e te digo" ou recebe pagamentos.

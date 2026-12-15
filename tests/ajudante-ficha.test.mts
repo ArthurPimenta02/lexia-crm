@@ -39,6 +39,7 @@ const MARCA: Record<string, RegExp> = {
   claudia_leite_spa: /Lucy/,
   detail_by_cordeiro: /Martim/,
   jessica_beauty: /Lexie/,
+  kglow_aesthetics: /Anna, agente da K-Glow/,
   miranda_skin_experts: /Carol/,
   rosane_bird: /Anna, agente da Rosane Bird/,
 };
