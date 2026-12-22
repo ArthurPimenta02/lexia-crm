@@ -203,3 +203,18 @@ test("isolamento: conversas de um cliente não pedido são ignoradas", async () 
   assert.equal(resultado.data.size, 0);
   assert.equal(base.registos.length, 0);
 });
+
+test("21/12: com conversasNovas, só contam as conversas iniciadas no período (a antiga que voltou fica fora)", () => {
+  const mensagens = [
+    msg(A, "instagram:nova", "recebida", 0),
+    msg(A, "instagram:nova", "enviada", 1),
+    msg(A, "instagram:antiga", "recebida", 0),
+    msg(A, "instagram:antiga", "enviada", 1),
+    msg(A, "instagram:antiga", "recebida", 3),
+  ];
+  const [nova] = conversasDaTaxaPrimeiraResposta(mensagens).filter((c) => c.identificador_conversa === "instagram:nova");
+  const so = calcularTaxaPrimeiraResposta(mensagens, new Set(), new Set([nova.chave])).get(A)!;
+  assert.deepEqual(so.total, { responderam: 0, taxa: 0, total: 1 });
+  const todas = calcularTaxaPrimeiraResposta(mensagens).get(A)!;
+  assert.equal(todas.total.total, 2);
+});

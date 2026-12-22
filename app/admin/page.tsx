@@ -522,9 +522,11 @@ export default async function AdminDashboard({
     console.error("Taxa de primeira resposta: falha ao ler a origem", conversasDeAnuncioResult.error);
   }
 
+  // 21/12 (Arthur): só conversas novas, as mesmas de "conversas iniciadas".
   const taxaPrimeiraRespostaPorCliente = calcularTaxaPrimeiraResposta(
     messageMetricRows,
     conversasDeAnuncioResult.data,
+    startedConversationsResult.error ? undefined : startedConversationsResult.data,
   );
   const startedConversationKeys = startedConversationsResult.data;
   const startedConversationCounts = new Map<string, number>();

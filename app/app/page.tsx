@@ -335,7 +335,7 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
     console.error("Taxa de primeira resposta: falha ao ler a origem", conversasDeAnuncioResult.error);
   }
   const taxaPrimeiraResposta =
-    calcularTaxaPrimeiraResposta(messages, conversasDeAnuncioResult.data).get(
+    calcularTaxaPrimeiraResposta(messages, conversasDeAnuncioResult.data, startedConversationsResult.error ? undefined : startedConversationKeys).get(
       profile.cliente_slug,
     ) ?? taxaPrimeiraRespostaVazia();
   const heatmapCells = getReceivedMessagesHeatmap(messages, timezone);

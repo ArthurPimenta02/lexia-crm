@@ -17,6 +17,11 @@
  *
  * Taxa = responderam ÷ total, quebrada por canal (prefixo do identificador) e
  * por origem (anúncio identificado ou não).
+ *
+ * 21/12 (Arthur): só conversas NOVAS — a pessoa nunca tinha escrito antes do
+ * período (as mesmas de "conversas iniciadas", `findStartedConversationKeys`).
+ * Conversa antiga que voltou no período não mede a reação ao primeiro contato.
+ * Quem chama passa essas chaves em `conversasNovas`; sem elas, contam todas.
  */
 import {
   getConversationKey,
@@ -156,14 +161,21 @@ function somar(contagem: ContagemPrimeiraResposta, respondeu: boolean) {
  *
  * @param conversasDeAnuncio Chaves `cliente_slug:identificador` das conversas
  *   que vieram de anúncio (ver `buscarConversasDeAnuncio`).
+ * @param conversasNovas Chaves das conversas iniciadas no período
+ *   (`findStartedConversationKeys`); só essas contam.
  */
 export function calcularTaxaPrimeiraResposta(
   mensagens: DashboardMessageMetricRow[],
   conversasDeAnuncio: ReadonlySet<string> = new Set(),
+  conversasNovas?: ReadonlySet<string>,
 ): Map<string, TaxaPrimeiraResposta> {
   const porCliente = new Map<string, TaxaPrimeiraResposta>();
 
   for (const conversa of conversasDaTaxaPrimeiraResposta(mensagens)) {
+    if (conversasNovas && !conversasNovas.has(conversa.chave)) {
+      continue;
+    }
+
     let taxa = porCliente.get(conversa.cliente_slug);
 
     if (!taxa) {
