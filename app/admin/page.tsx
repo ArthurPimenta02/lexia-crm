@@ -9,6 +9,7 @@ import {
   MessagesSquare,
   MoonStar,
   Percent,
+  Reply,
   RotateCcw,
   Send,
   Timer,
@@ -26,6 +27,11 @@ import { Avatar } from "@/app/components/ds";
 import { FormSubmitButton } from "@/app/components/form-submit-button";
 import { GraficoArea, GraficoBarras, MapaDeCalor } from "@/app/components/graficos";
 import { Card, CardTitulo, Dica, Ranking } from "@/app/components/painel-ui";
+import {
+  CartaoTaxaPrimeiraResposta,
+  linhasDaTaxaDeUmCliente,
+  type LinhaTaxaPrimeiraResposta,
+} from "@/app/components/taxa-primeira-resposta";
 import { getLoggedInUserProfile } from "@/lib/auth/profile";
 import {
   dashboardPeriodOptions,
@@ -59,6 +65,13 @@ import {
   periodoAteAgora,
   saudacaoDaHora,
 } from "@/lib/dashboard/series";
+import {
+  calcularTaxaPrimeiraResposta,
+  conversasDaTaxaPrimeiraResposta,
+  somarTaxasPrimeiraResposta,
+  taxaPrimeiraRespostaVazia,
+} from "@/lib/dashboard/taxa-primeira-resposta";
+import { buscarConversasDeAnuncio } from "@/lib/dashboard/taxa-primeira-resposta-dados";
 import { getClientTimezone, getTimezoneLabel } from "@/lib/clientes/timezone";
 import { LOCALE_DO_IDIOMA } from "@/lib/i18n/idiomas";
 import { getIdioma, getT } from "@/lib/i18n/servidor";
@@ -495,6 +508,24 @@ export default async function AdminDashboard({
   const externalMetrics = new Map(externalMetricsEntries);
 
   const messageMetricRows = messages as DashboardMessageMetricRow[];
+  // Taxa de primeira resposta: a origem de anúncio só se lê com um cliente
+  // escolhido (aí a tela separa anúncio do resto); na visão geral é uma linha
+  // por cliente, sem essa leitura.
+  const conversasDeAnuncioResult = selectedClient
+    ? await buscarConversasDeAnuncio(
+        [selectedClient],
+        conversasDaTaxaPrimeiraResposta(messageMetricRows),
+      )
+    : { data: new Set<string>(), error: null };
+
+  if (conversasDeAnuncioResult.error) {
+    console.error("Taxa de primeira resposta: falha ao ler a origem", conversasDeAnuncioResult.error);
+  }
+
+  const taxaPrimeiraRespostaPorCliente = calcularTaxaPrimeiraResposta(
+    messageMetricRows,
+    conversasDeAnuncioResult.data,
+  );
   const startedConversationKeys = startedConversationsResult.data;
   const startedConversationCounts = new Map<string, number>();
 
@@ -822,6 +853,38 @@ export default async function AdminDashboard({
   const esperando = conversasEsperando(messageMetricRows);
   const saudacao = t(saudacaoDaHora(selectedTimezone));
   const numero = new Intl.NumberFormat(locale);
+  const linhasTaxaPrimeiraResposta: LinhaTaxaPrimeiraResposta[] = selectedClient
+    ? linhasDaTaxaDeUmCliente(
+        taxaPrimeiraRespostaPorCliente.get(selectedClient) ??
+          taxaPrimeiraRespostaVazia(),
+        t,
+      )
+    : [
+        {
+          chave: "todos",
+          contagem: somarTaxasPrimeiraResposta(
+            taxaPrimeiraRespostaPorCliente.values(),
+          ).total,
+          icone: <Reply aria-hidden="true" className="h-4 w-4" />,
+          rotulo: t("Todos os clientes"),
+        },
+        // Uma linha por cliente, quem teve mais conversas na taxa primeiro.
+        ...visibleClients
+          .map((client) => ({
+            client,
+            contagem: (
+              taxaPrimeiraRespostaPorCliente.get(client.slug) ??
+              taxaPrimeiraRespostaVazia()
+            ).total,
+          }))
+          .sort((a, b) => b.contagem.total - a.contagem.total)
+          .map(({ client, contagem }) => ({
+            chave: client.slug,
+            contagem,
+            icone: <Avatar nome={client.nome ?? client.slug} tamanho={28} />,
+            rotulo: client.nome ?? client.slug,
+          })),
+      ];
   const diasDoMapa: [string, string][] = [
     "Seg",
     "Ter",
@@ -1287,7 +1350,7 @@ export default async function AdminDashboard({
         )}
       </div>
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
         <Card>
           <CardTitulo>{t("Captação e retomada")}</CardTitulo>
           <div className="ds-lista pb-1.5">
@@ -1391,6 +1454,21 @@ export default async function AdminDashboard({
             </Link>
           </div>
         </Card>
+
+        <CartaoTaxaPrimeiraResposta
+          dica={t(
+            "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.",
+          )}
+          linhas={linhasTaxaPrimeiraResposta}
+          locale={locale}
+          nota={(contagem) =>
+            t("{responderam} de {total} responderam", {
+              responderam: numero.format(contagem.responderam),
+              total: numero.format(contagem.total),
+            })
+          }
+          titulo={t("Taxa de primeira resposta")}
+        />
       </div>
 
       <div className="grid gap-4 xl:grid-cols-[1.65fr_1fr]">
