@@ -14,6 +14,12 @@ import type { TextosDaArea } from "../traduzir";
  */
 const textos: TextosDaArea = {
   "pt-PT": {
+    "Taxa de primeira resposta": "Taxa de primeira resposta",
+    "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipa.",
+    "{responderam} de {total} responderam": "{responderam} de {total} responderam",
+    "Todas as conversas": "Todas as conversas",
+    "Vindas de anúncio": "Vindas de anúncio",
+    "Sem anúncio identificado": "Sem anúncio identificado",
     "Uma semana": "Uma semana",
     "Período total": "Período total",
     "Por mês, no período": "Por mês, no período",
@@ -217,6 +223,12 @@ const textos: TextosDaArea = {
       'Em Campanhas, podes puxar o histórico com "Atualizar dados".',
   },
   es: {
+    "Taxa de primeira resposta": "Tasa de primera respuesta",
+    "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "De las personas que escribieron primero, cuántas volvieron a escribir después del primer mensaje del agente. No cuenta conversaciones que empezaron con un mensaje nuestro ni las respondidas solo por el equipo.",
+    "{responderam} de {total} responderam": "{responderam} de {total} respondieron",
+    "Todas as conversas": "Todas las conversaciones",
+    "Vindas de anúncio": "Desde anuncios",
+    "Sem anúncio identificado": "Sin anuncio identificado",
     "Uma semana": "Una semana",
     "Período total": "Período total",
     "Por mês, no período": "Por mes, en el período",
@@ -420,6 +432,12 @@ const textos: TextosDaArea = {
       'En Campañas puedes traer el historial con "Actualizar datos".',
   },
   en: {
+    "Taxa de primeira resposta": "First reply rate",
+    "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "Of the people who wrote first, how many wrote again after the agent's first message. Conversations started by us and those answered only by the team are not counted.",
+    "{responderam} de {total} responderam": "{responderam} of {total} replied",
+    "Todas as conversas": "All conversations",
+    "Vindas de anúncio": "From ads",
+    "Sem anúncio identificado": "No ad identified",
     "Uma semana": "One week",
     "Período total": "All time",
     "Por mês, no período": "By month, in the period",

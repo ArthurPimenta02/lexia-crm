@@ -28,6 +28,10 @@ import {
 } from "@/app/components/painel-ui";
 import { CartaoMetrica, LinhaLista, separarUnidade } from "@/app/components/cartoes";
 import { ChannelIcon } from "@/app/components/channel-brand";
+import {
+  CartaoTaxaPrimeiraResposta,
+  linhasDaTaxaDeUmCliente,
+} from "@/app/components/taxa-primeira-resposta";
 import { GraficoArea, GraficoBarras, MapaDeCalor } from "@/app/components/graficos";
 import { exigirEcra } from "@/lib/auth/ecras";
 import { getLoggedInUserProfile, isClientRole } from "@/lib/auth/profile";
@@ -63,6 +67,12 @@ import {
   periodoAteAgora,
   saudacaoDaHora,
 } from "@/lib/dashboard/series";
+import {
+  calcularTaxaPrimeiraResposta,
+  conversasDaTaxaPrimeiraResposta,
+  taxaPrimeiraRespostaVazia,
+} from "@/lib/dashboard/taxa-primeira-resposta";
+import { buscarConversasDeAnuncio } from "@/lib/dashboard/taxa-primeira-resposta-dados";
 import { getExternalClientMetrics } from "@/lib/metrics/external-client-metrics";
 import { fetchAllSupabaseRows } from "@/lib/supabase/fetch-all";
 import { createClient } from "@/lib/supabase/server";
@@ -251,6 +261,15 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
     },
   );
   const messagesResult = await messagesPromise;
+  const conversasDaTaxa = messagesResult.error
+    ? []
+    : conversasDaTaxaPrimeiraResposta(
+        messagesResult.data as DashboardMessageMetricRow[],
+      );
+  const conversasDeAnuncioPromise = buscarConversasDeAnuncio(
+    [profile.cliente_slug],
+    conversasDaTaxa,
+  );
   const startedConversationsPromise = messagesResult.error
     ? Promise.resolve({ data: new Set<string>(), error: messagesResult.error })
     : findStartedConversationKeys(
@@ -268,11 +287,13 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
     externalMetrics,
     startedConversationsResult,
     nomeClienteResult,
+    conversasDeAnuncioResult,
   ] = await Promise.all([
     contactsPromise,
     externalMetricsPromise,
     startedConversationsPromise,
     nomeClientePromise,
+    conversasDeAnuncioPromise,
   ]);
 
   if (
@@ -309,6 +330,14 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
     ),
     range,
   );
+  if (conversasDeAnuncioResult.error) {
+    // Sem a origem, a taxa continua certa; só não separa anúncio do resto.
+    console.error("Taxa de primeira resposta: falha ao ler a origem", conversasDeAnuncioResult.error);
+  }
+  const taxaPrimeiraResposta =
+    calcularTaxaPrimeiraResposta(messages, conversasDeAnuncioResult.data).get(
+      profile.cliente_slug,
+    ) ?? taxaPrimeiraRespostaVazia();
   const heatmapCells = getReceivedMessagesHeatmap(messages, timezone);
   const conversionRate = formatConversionRate(
     externalMetrics.appointments,
@@ -613,7 +642,7 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
         timezone={timezone}
       />
 
-      <div className="grid gap-4 lg:grid-cols-2">
+      <div className="grid gap-4 lg:grid-cols-2 xl:grid-cols-3">
         <Card>
           <CardTitulo>{t("Volume no período")}</CardTitulo>
           <div className="ds-lista pb-1.5">
@@ -708,6 +737,21 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
             />
           </div>
         </Card>
+
+        <CartaoTaxaPrimeiraResposta
+          dica={t(
+            "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.",
+          )}
+          linhas={linhasDaTaxaDeUmCliente(taxaPrimeiraResposta, t)}
+          locale={locale}
+          nota={(contagem) =>
+            t("{responderam} de {total} responderam", {
+              responderam: numero.format(contagem.responderam),
+              total: numero.format(contagem.total),
+            })
+          }
+          titulo={t("Taxa de primeira resposta")}
+        />
       </div>
 
       <div className="grid gap-4 xl:grid-cols-[1.65fr_1fr]">
