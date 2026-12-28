@@ -62,7 +62,9 @@ test("os prazos configurados são os que foram medidos nos workflows", async () 
     "claudia_leite_spa",
     "detail_by_cordeiro",
     "jessica_beauty",
+    "kglow_aesthetics",
     "miranda_skin_experts",
+    "rosane_bird",
   ]);
   assert.deepEqual(getStatusTtls("detail_by_cordeiro"), detail);
   assert.deepEqual(getStatusTtls("miranda_skin_experts"), miranda);
@@ -74,4 +76,40 @@ test("os prazos configurados são os que foram medidos nos workflows", async () 
   const jessica = getStatusTtls("jessica_beauty");
   assert.ok(jessica, "a Jessica tem prazos configurados");
   assert.deepEqual(Object.values(jessica!).sort((a, b) => Number(a) - Number(b)), [3600, 86400]);
+  // Kelly e Rosane (28/12): idem (CONFIG da Anna de cada uma).
+  for (const slug of ["kglow_aesthetics", "rosane_bird"]) {
+    assert.deepEqual(getStatusTtls(slug), { statusTtlHandoff: 86400, statusTtlIntervencao: 3600 }, slug);
+  }
+});
+
+test("Kelly e Rosane: a pausa manual é gravada, lida e retirada na chave que o agente delas lê", async (t) => {
+  const { clearManualPause, getConversationLocks, setManualPause } = await import("@/lib/redis/agent-locks");
+  const pedidos: { comando: string[]; token: string; url: string }[] = [];
+  const guardado = new Map<string, string>();
+  t.mock.method(globalThis, "fetch", async (url: string | URL | Request, init?: RequestInit) => {
+    const corpo = JSON.parse(String(init?.body ?? "[]"));
+    const responder = (comando: string[]) => {
+      pedidos.push({ comando, token: new Headers(init?.headers).get("authorization") ?? "", url: String(url) });
+      const [nome, chave, valor] = [String(comando[0]).toUpperCase(), comando[1], comando[2]];
+      if (nome === "SET") { guardado.set(chave, valor); return { result: "OK" }; }
+      if (nome === "GET") return { result: guardado.get(chave) ?? null };
+      if (nome === "DEL") return { result: guardado.delete(chave) ? 1 : 0 };
+      if (nome === "TTL") return { result: guardado.has(chave) ? 3600 : -2 };
+      return { result: null };
+    };
+    return Response.json(Array.isArray(corpo[0]) ? corpo.map(responder) : responder(corpo));
+  });
+  for (const [slug, prefixo] of [["kglow_aesthetics", "KGLOW"], ["rosane_bird", "ROSANE"]]) {
+    process.env[`${prefixo}_UPSTASH_REDIS_REST_URL`] = `https://redis.test/${slug}`;
+    process.env[`${prefixo}_UPSTASH_REDIS_REST_TOKEN`] = `token-${slug}`;
+    const conversa = "instagram:555";
+    const chave = `lexia:${slug}:instagram:v1:pausa_manual:${conversa}`;
+    assert.equal((await setManualPause(slug, conversa, "60", { role: "admin", userId: "u" })).ok, true);
+    assert.deepEqual([...guardado.keys()], [chave]);
+    assert.deepEqual((await getConversationLocks(slug, conversa)).locks.map((l) => l.kind), ["pausa_manual"]);
+    assert.equal((await clearManualPause(slug, conversa)).ok, true);
+    assert.equal(guardado.size, 0);
+    assert.ok(pedidos.every((p) => p.url.includes(slug) && p.token === `Bearer token-${slug}`), "só o Redis da própria cliente");
+    pedidos.length = 0;
+  }
 });

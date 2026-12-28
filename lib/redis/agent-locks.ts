@@ -100,11 +100,30 @@ const clientConfigs: Record<string, AgentLocksClientConfig> = {
     statusTtlIntervencao: 3600,
   },
   // Jessica Bruns Beauty Studio (01/12/2026): as mesmas chaves e prazos, no Redis próprio dela
-  // (JESSICA_UPSTASH_REDIS_REST_*: mesma API REST, num servidor da Lexia). A Lexie ainda não está ativada.
+  // (JESSICA_UPSTASH_REDIS_REST_*: mesma API REST, num servidor da Lexia).
   jessica_beauty: {
     envPrefix: "JESSICA",
     eternalPauseChannels: [],
     namespacePrefix: "lexia:jessica_beauty:",
+    namespaceSuffix: ":v1",
+    statusTtlHandoff: 86400,
+    statusTtlIntervencao: 3600,
+  },
+  // Kelly (K-Glow) e Rosane Bird (28/12/2026): as mesmas chaves e prazos do agente em código (producao/entrada.ts `chave`,
+  // CONFIG.ttlIntervencao = 3600, ttlHandoff = 86400), cada uma no Redis próprio, num servidor da Lexia
+  // (KGLOW_ e ROSANE_UPSTASH_REDIS_REST_*). Sem estas entradas o painel não mostrava nem gravava as pausas da Anna delas.
+  kglow_aesthetics: {
+    envPrefix: "KGLOW",
+    eternalPauseChannels: [],
+    namespacePrefix: "lexia:kglow_aesthetics:",
+    namespaceSuffix: ":v1",
+    statusTtlHandoff: 86400,
+    statusTtlIntervencao: 3600,
+  },
+  rosane_bird: {
+    envPrefix: "ROSANE",
+    eternalPauseChannels: [],
+    namespacePrefix: "lexia:rosane_bird:",
     namespaceSuffix: ":v1",
     statusTtlHandoff: 86400,
     statusTtlIntervencao: 3600,
