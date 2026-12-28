@@ -1,6 +1,6 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 15/12/2026. Horas de Nova Iorque.
+Versão de 28/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - WhatsApp, Instagram e Messenger.
@@ -12,7 +12,7 @@ Versão de 15/12/2026. Horas de Nova Iorque.
   - **Claudia**: segunda a quarta das 9h às 19h; quinta e sexta das 9h às 18h.
   - **Jessica**: quarta a sexta das 9h às 19h; sábado das 9h às 14h.
   - **Suellen**: segunda a sexta das 9h às 17h.
-  - **Priscilla** (enfermeira): sexta das 12h30 às 18h30.
+  - **Priscilla** (enfermeira): sexta das 12h às 18h (28/12).
 - Atendimentos ao mesmo tempo: 2 na segunda e na terça, 3 de quarta a sexta, 1 no sábado. 15 minutos entre atendimentos da mesma pessoa.
 - Marca de amanhã até 60 dias à frente.
 - Fechado aos domingos, Thanksgiving, Natal, Ano Novo e 4 de Julho.
