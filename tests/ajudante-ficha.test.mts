@@ -76,9 +76,9 @@ test("ficha: as regras que o analista mais precisa estão escritas (lembretes, p
   assert.match(cla, /12 h antes/);
   assert.match(cla, /Nunca marca sozinha/);
   assert.match(fichaDoAgente("asteric")!, /NÃO tem[\s\S]*Lembretes de horário/);
-  // 08/12: a Anna da Rosane ainda não vê o Vagaro: nunca marca, só manda o link; avisos ao WhatsApp pessoal da Rosane.
+  // 28/12: a Anna da Rosane marca sozinha no Vagaro (VAGARO_MARCAR=sim na produção); avisos ao WhatsApp pessoal da Rosane.
   const ros = fichaDoAgente("rosane_bird")!;
-  assert.match(ros, /A Anna nunca marca/);
+  assert.match(ros, /Marca sozinha no Vagaro/);
   assert.match(ros, /US\$ 100/);
   assert.match(ros, /770-882-5976/);
   assert.match(ros, /Ainda não manda lembretes/);
