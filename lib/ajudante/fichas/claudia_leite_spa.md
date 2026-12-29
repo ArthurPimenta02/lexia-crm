@@ -29,7 +29,7 @@ Versão de 28/12/2026. Horas de Nova Iorque.
 
 ## Marcação e confirmação
 - Sem dúvidas, marca e confirma (17/12). Com dúvida, faz resumo e espera o "sim".
-- Sem resposta ao resumo: 15 minutos depois sai uma pergunta, "posso confirmar seu horário…?".
+- Sem resposta ao resumo: 15 minutos depois sai uma pergunta. **Nunca marca sozinha.**
 - Ao marcar, avisa o spa pelo WhatsApp.
 - Marcação para outra pessoa: pede o nome de quem vem (28/12).
 

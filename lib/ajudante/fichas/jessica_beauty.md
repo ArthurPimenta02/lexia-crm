@@ -23,9 +23,9 @@ Versão de 28/12/2026. No ar desde 03/12. Horas de Boston.
 
 ## Marcação e confirmação
 - Pede nome completo, data de nascimento, e-mail e endereço (07/12). O telefone só no Instagram. Sem a data ou o endereço, a marcação segue.
-- Sem dúvidas, marca e confirma (17/12). Com dúvida, faz um resumo e espera o "sim".
+- Sem dúvidas, marca e confirma (17/12). Com dúvida, resumo e "sim".
 - Para outra pessoa: pede nome e nascimento dela (28/12).
-- Sem resposta ao resumo, pergunta 15 minutos depois e, se continuar calada, mais uma vez cerca de 22 horas depois.
+- Sem resposta ao resumo, pergunta 15 minutos depois e mais uma vez cerca de 22 horas depois. **Nunca marca sozinha.**
 - Sem sinal nem link do Pabau (07/12). Depois de marcar pede o cartão (política de cancelamento, nada cobrado hoje), por mensagem ou ligação; o número não fica gravado e a equipe é avisada.
 - Cada agendamento novo, remarcado ou cancelado avisa a equipe e a Lexia. Os avisos vão ao WhatsApp das meninas (+1 781-215-2208), nunca ao celular da Jessica.
 
