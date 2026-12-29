@@ -490,9 +490,9 @@ créditos). Chave = conexão `ia` do PRÓPRIO cliente da conversa em
 `lexia_conexoes` (`chaveDoCliente`, a mesma do onboarding e do ajudante), no
 endereço base dele (cache da Cloudflare). Sem chave, o cliente é saltado com
 `motivo` e nenhuma IA é chamada; nunca há chave global. Modelo
-`ANALISTA_MODELO` (padrão `claude-haiku-4-5`: extração em massa com esquema
-fechado, metade do preço do Sonnet 5), sem raciocínio e sem `temperature`;
-`max_tokens: 6000`; saída estruturada por `output_config.format` (o esquema não
+`ANALISTA_MODELO` (padrão `claude-haiku-5-5` desde 28/12/2026: extração em massa com esquema
+fechado, um décimo do preço do Haiku 4.5), com o raciocínio padrão e sem
+`temperature`; `max_tokens: 10000`; saída estruturada por `output_config.format` (o esquema não
 leva `minimum`/`maximum`, a confiança é limitada a [0, 1] no código). Resposta
 cortada (`stop_reason: "max_tokens"`) ou recusa são reportadas com o motivo,
 em vez de estourar no `JSON.parse`. `versao_prompt` passou a
@@ -951,7 +951,7 @@ referenciadas por nome e precisam existir no n8n antes da importação.
 ### Classificador do Analista (Claude)
 
 ```text
-ANALISTA_MODELO              # opcional; padrão claude-haiku-4-5
+ANALISTA_MODELO              # opcional; padrão claude-haiku-5-5
 ```
 
 Não há chave de IA em variável de ambiente: a chave é a conexão `ia` de cada

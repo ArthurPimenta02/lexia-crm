@@ -106,9 +106,9 @@ export async function emParalelo<T, R>(itens: T[], n: number, fn: (item: T, i: n
 
 // --- IA barata -----------------------------------------------------------------
 
-/** Modelo barato para ler muitas conversas (Haiku 4.5: 1 US$ entrada / 5 US$ saída por milhão). */
-export const MODELO_BARATO = "claude-haiku-4-5";
-export const PRECO_BARATO = { entrada: 1, saida: 5 };
+/** Modelo barato para ler muitas conversas (Haiku 5.5: 0,10 US$ entrada / 0,50 US$ saída por milhão). */
+export const MODELO_BARATO = "claude-haiku-5-5";
+export const PRECO_BARATO = { entrada: 0.1, saida: 0.5 };
 export const custoBarato = (entrada: number, saida: number) => (entrada * PRECO_BARATO.entrada + saida * PRECO_BARATO.saida) / 1e6;
 /** Estimativa conservadora de tokens a partir de caracteres (português gasta ~1 token a cada 3-4 caracteres). */
 export const tokensDe = (caracteres: number) => Math.ceil(caracteres / 3);
@@ -128,6 +128,8 @@ export async function perguntarBarato(
     model: MODELO_BARATO,
     output_config: { format: { schema: pedido.esquema, type: "json_schema" } },
     system: pedido.sistema,
+    // Respostas curtas (500 a 800 tokens): o raciocínio, ligado por omissão no Haiku 5.5, comia esse espaço.
+    thinking: { type: "disabled" },
   };
   let ultimo: unknown = null;
   for (let t = 1; t <= 2; t++) {
