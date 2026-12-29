@@ -122,7 +122,7 @@ globalThis.fetch = (async (_url: string | URL, init?: RequestInit) => {
   const corpo = JSON.parse(String(init?.body)) as Corpo;
   const p = { chave: new Headers(init?.headers).get("x-api-key"), corpo };
   const ok = (j: unknown) => new Response(JSON.stringify(j), { headers: { "content-type": "application/json" }, status: 200 });
-  if (corpo.model === "claude-haiku-4-5") {
+  if (corpo.model === "claude-haiku-5-5") {
     // A leitura em massa: uma chamada por conversa e uma para agrupar.
     haiku.push(p);
     const sistema = String(corpo.system);
@@ -272,7 +272,7 @@ test("6. 'por que tivemos tantos cancelamentos?' → lê as conversas dos cancel
   );
   assert.deepEqual(eventos, ["analisar_varias_conversas"]);
   assert.ok(haiku.length >= 1);
-  assert.ok(haiku.every((p) => p.chave === "chave-do-detail" && p.corpo.model === "claude-haiku-4-5"));
+  assert.ok(haiku.every((p) => p.chave === "chave-do-detail" && p.corpo.model === "claude-haiku-5-5"));
   assert.match(JSON.stringify(devolvidos[0]), /carro avariado/);
   assert.match(JSON.stringify(devolvidos[0]), /Rui|351933333333/);
 });

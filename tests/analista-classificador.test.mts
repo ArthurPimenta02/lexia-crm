@@ -92,7 +92,9 @@ test("classifica com a chave e o endereço do próprio cliente, saída estrutura
   assert.equal(pedidos[0].chave, "chave-da-a");
   const corpo = pedidos[0].corpo as { model: string; temperature?: unknown; output_config: { format: { type: string; schema: { properties: { confianca: Record<string, unknown> } } } }; system: { cache_control?: unknown }[] };
   assert.equal(corpo.model, getClassifierModel());
-  assert.equal(corpo.model, "claude-haiku-4-5");
+  assert.equal(corpo.model, "claude-haiku-5-5");
+  assert.equal("thinking" in corpo, false, "raciocínio ligado (o padrão do Haiku 5.5): sem ele o modelo barato erra mais");
+  assert.ok((corpo as unknown as { max_tokens: number }).max_tokens >= 10_000, "o raciocínio conta no limite de saída");
   assert.equal("temperature" in corpo, false);
   assert.equal(corpo.output_config.format.type, "json_schema");
   assert.equal("minimum" in corpo.output_config.format.schema.properties.confianca, false);
@@ -103,7 +105,7 @@ test("classifica com a chave e o endereço do próprio cliente, saída estrutura
   assert.equal(gravado.cliente_slug, "empresa_a");
   assert.equal(gravado.confianca, 1, "a confiança é limitada a [0, 1]");
   assert.deepEqual((gravado.evidencias as { message_ids: string[] }[])[0].message_ids, ["empresa_a-m1"], "ids de fora da conversa caem");
-  assert.equal(gravado.modelo, "claude-haiku-4-5");
+  assert.equal(gravado.modelo, "claude-haiku-5-5");
 });
 
 test("cada cliente usa a SUA chave, nunca a de outro nem a global", async () => {

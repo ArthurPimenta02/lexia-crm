@@ -18,16 +18,17 @@ import type { AnalystScope, ConversationInsightPayload } from "./types";
  * do ajudante). Sem essa chave o cliente é saltado, com o motivo no resultado:
  * nunca há chave global nem de outro cliente.
  *
- * Modelo: `ANALISTA_MODELO`, padrão claude-haiku-4-5. É extração com esquema
+ * Modelo: `ANALISTA_MODELO`, padrão claude-haiku-5-5. É extração com esquema
  * fechado, em massa (o cron corre várias conversas por cliente a cada ciclo):
- * o Haiku 4.5 custa metade do Sonnet 5 (1/5 contra 2/10 US$ por milhão) e a
- * transcrição (até ~24 mil caracteres) cabe com folga nos 200K de contexto.
- * Sem raciocínio (o Haiku 4.5 só pensa se pedirem) e sem `temperature`.
+ * o Haiku 5.5 custa um décimo do 4.5 (0,10/0,50 contra 1/5 US$ por milhão) e a
+ * transcrição (até ~24 mil caracteres) fica longe dos 100 mil tokens em que o
+ * preço sobe. Com o raciocínio padrão do modelo (conta em `max_tokens`) e sem
+ * `temperature`. Para voltar atrás: ANALISTA_MODELO=claude-haiku-4-5.
  */
 export const classifierPromptVersion = "lexia_conversation_classifier_v2";
 
 export function getClassifierModel() {
-  return process.env.ANALISTA_MODELO?.trim() || "claude-haiku-4-5";
+  return process.env.ANALISTA_MODELO?.trim() || "claude-haiku-5-5";
 }
 
 export const motivoSemChave = "sem chave Anthropic do cliente (conexão 'ia')";
@@ -254,7 +255,7 @@ async function classifyConversation(
   const model = getClassifierModel();
   const r = await fetch(`${ia.base}/v1/messages`, {
     body: JSON.stringify({
-      max_tokens: 6000,
+      max_tokens: 10_000,
       messages: [
         {
           content: `Analise esta conversa de atendimento.\n\n${buildTranscript(candidate)}`,

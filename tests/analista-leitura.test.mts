@@ -85,7 +85,7 @@ mock.module("@/lib/movel/resultados", {
   },
 });
 
-type Pedido = { url: string; chave: string | null; corpo: { model: string; system: string; max_tokens: number; messages: { content: string }[]; output_config?: unknown } };
+type Pedido = { url: string; chave: string | null; corpo: { model: string; system: string; max_tokens: number; messages: { content: string }[]; output_config?: unknown; thinking?: unknown } };
 const pedidos: Pedido[] = [];
 let falharIa = false;
 // IA falsa: responde conforme o conteúdo (as chamadas correm em paralelo, a ordem não é fixa).
@@ -179,7 +179,8 @@ test("ler várias: chave e modelo barato do PRÓPRIO cliente; a conversa de outr
   for (const p of pedidos) {
     assert.equal(p.chave, "chave-da-a");
     assert.equal(p.url, "https://cache-a.exemplo/v1/messages");
-    assert.equal(p.corpo.model, "claude-haiku-4-5");
+    assert.equal(p.corpo.model, "claude-haiku-5-5");
+    assert.deepEqual(p.corpo.thinking, { type: "disabled" }, "respostas de 500 tokens: o raciocínio comia o espaço da resposta");
     assert.ok(p.corpo.output_config);
     assert.doesNotMatch(JSON.stringify(p.corpo), /SEGREDO-DA-B/);
   }
