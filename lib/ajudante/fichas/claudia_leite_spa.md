@@ -28,8 +28,8 @@ Versão de 28/12/2026. Horas de Nova Iorque.
 - Outro desconto, cupom, pacote ou gift card: equipe.
 
 ## Marcação e confirmação
-- Antes de marcar, faz um resumo e pede o "sim". Só o "sim" da cliente marca.
-- Sem resposta ao resumo: 15 minutos depois sai uma pergunta, "posso confirmar seu horário…?". **Nunca marca sozinha.**
+- Sem dúvidas, marca e confirma (17/12). Com dúvida, faz resumo e espera o "sim".
+- Sem resposta ao resumo: 15 minutos depois sai uma pergunta, "posso confirmar seu horário…?".
 - Ao marcar, avisa o spa pelo WhatsApp.
 - Marcação para outra pessoa: pede o nome de quem vem (28/12).
 
