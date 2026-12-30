@@ -1,6 +1,6 @@
 # Como funciona a Anna, agente da K-Glow Aesthetics
 
-Versão de 28/12/2026. Horas de Philadelphia.
+Versão de 29/12/2026. Horas de Philadelphia.
 
 ## Situação
 - **No ar desde 09/12**, no WhatsApp e no Instagram.
@@ -33,7 +33,8 @@ Versão de 28/12/2026. Horas de Philadelphia.
 - Dois por marcação, por WhatsApp: 24 h antes e 2 h antes, se o telefone estiver no evento.
 
 ## Follow-up (quem parou de responder)
-- 1.º cerca de 8 h depois e 2.º cerca de 22 h depois, dentro das 24 h da Meta. 3 e 7 dias só no WhatsApp, pelo interesse.
+- Escolheu o horário e só faltam os dados: lembrete leve aos 20 min, 1 por dia, das 9h às 22h, a mais dos outros (29/12).
+- 1.º cerca de 1 h depois e 2.º cerca de 22 h depois, dentro das 24 h da Meta. 3 e 7 dias só no WhatsApp, pelo interesse.
 - Emoji, reação ou resposta à story sem assunto da clínica: sem resposta nem follow-up.
 - Quem adiou sem data não é cobrado do dia (15/12). A oferta do anúncio é conferida no cadastro antes de sair (28/12).
 - Não sai para quem já marcou, recusou, foi rude, está em pausa, é conversa pessoal ou está com a equipe.

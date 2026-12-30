@@ -1,6 +1,6 @@
 # Como funciona a Anna, agente da Rosane Bird Paramedical Tattoo
 
-Versão de 28/12/2026. Horas de Marietta (Geórgia).
+Versão de 29/12/2026. Horas de Marietta (Geórgia).
 
 ## Situação
 - **No ar desde 10/12** (Instagram e WhatsApp).
@@ -40,6 +40,7 @@ Versão de 28/12/2026. Horas de Marietta (Geórgia).
 
 ## Lembretes e follow-up
 - Ainda não manda lembretes (a Rosane pediu um, 24 h antes).
+- Escolheu o horário e só faltam os dados: lembrete leve aos 20 min, 1 por dia, das 9h às 22h, a mais dos outros (29/12).
 - 15 min depois do link: "conseguiu agendar?", uma vez. Sem link: 8 h e ~22 h depois da última mensagem dela, dentro das 24 h da Meta.
 - Depois de a Rosane responder e a cliente se calar: um follow-up 8 h depois (decisão de 11/12), que parte da última fala da Rosane; não sai se o horário que ela ofereceu já passou (15/12).
 - Quem adiou sem data não é cobrada do dia (15/12).
