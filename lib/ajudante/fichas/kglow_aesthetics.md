@@ -1,6 +1,6 @@
 # Como funciona a Anna, agente da K-Glow Aesthetics
 
-Versão de 29/12/2026. Horas de Philadelphia.
+Versão de 30/12/2026. Horas de Philadelphia.
 
 ## Situação
 - **No ar desde 09/12**, no WhatsApp e no Instagram.

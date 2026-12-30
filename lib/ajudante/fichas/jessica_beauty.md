@@ -1,6 +1,6 @@
 # Como funciona a Lexie, agente da Jessica Bruns Beauty Studio
 
-Versão de 29/12/2026. No ar desde 03/12. Horas de Boston.
+Versão de 30/12/2026. No ar desde 03/12. Horas de Boston.
 
 ## Canais e idiomas
 - WhatsApp (+1 781-215-2208) e Instagram; texto, áudio, foto, vídeo, PDF.
