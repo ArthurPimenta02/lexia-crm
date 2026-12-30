@@ -23,7 +23,7 @@ Versão de 29/12/2026. Horas de Philadelphia.
 - Promoção para clientes novas: toxina a US$ 11 por unidade até 31/12/2026.
 - Toxinas: nunca fala de retoque ("touch-up"); se perguntarem, passa à profissional. Diz que o efeito dura em média 3 a 4 meses.
 - **Exames de sangue**: estão no catálogo. Responde "sim, fazemos" e passa à profissional na hora (decisão de 01/12).
-- Serviço em dúvida: pergunta qual. Fora do catálogo: não diz sim nem não, avisa a profissional.
+- Serviço em dúvida: pergunta qual, uma vez; quem quer a consulta não precisa escolher (30/12). Fora do catálogo: não diz sim nem não, avisa a profissional.
 - Parcelamento pelo Cherry. Sem sinal. Sem desconto.
 
 ## Remarcar e cancelar
@@ -36,7 +36,7 @@ Versão de 29/12/2026. Horas de Philadelphia.
 - Escolheu o horário e só faltam os dados: lembrete leve aos 20 min, 1 por dia, das 9h às 22h, a mais dos outros (29/12).
 - 1.º cerca de 1 h depois e 2.º cerca de 22 h depois, dentro das 24 h da Meta. 3 e 7 dias só no WhatsApp, pelo interesse.
 - Emoji, reação ou resposta à story sem assunto da clínica: sem resposta nem follow-up.
-- Quem adiou sem data não é cobrado do dia (15/12). A oferta do anúncio é conferida no cadastro antes de sair (28/12).
+- Texto barrado na conferência: tenta mais uma vez, 30 min depois (30/12). Quem adiou sem data não é cobrado do dia (15/12). A oferta do anúncio é conferida no cadastro antes de sair (28/12).
 - Não sai para quem já marcou, recusou, foi rude, está em pausa, é conversa pessoal ou está com a equipe.
 
 ## Passa para a profissional

@@ -12,7 +12,7 @@ Versão de 15/12/2026. Horas no fuso de Lisboa.
 - Fonte: agenda Google do Martim.
 - Martim: seg–sex 9h–18h, sábado 9h–13h. Fechado aos domingos e feriados nacionais.
 - Almoço 12h30–13h00; 15 min de margem no fim de cada serviço.
-- Marca de amanhã até 60 dias à frente. Pedido para hoje passa para o Martim.
+- Marca de amanhã até 60 dias à frente. Pedido para hoje, ou hora já falada para hoje (30/12), passa para o Martim.
 - Avaliações: 15 min, só com o Martim; não impedem serviços.
 - Serviço que passa do fecho: sem vaga no próprio dia para o pedido (ou se quiser essa hora), fica pronto no dia seguinte, com aviso, se o estúdio abrir e houver espaço.
 
@@ -24,19 +24,18 @@ Versão de 15/12/2026. Horas no fuso de Lisboa.
 
 ## Marcação e confirmação
 - A hora que o Martim deu nunca é negada nem trocada (13/12).
-- Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo e pede o "sim".
-- Só o "sim" do cliente cria a marcação.
-- Se o cliente não responde ao resumo, 15 minutos depois sai uma pergunta de confirmação. **Nunca marca sozinho.**
+- Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo; só o "sim" marca.
+- Sem resposta ao resumo: 15 minutos depois pergunta. **Nunca marca sozinho.**
 - Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal.
 - Quando chega o comprovante, avisa o Martim.
 
 ## Lembretes
 - **Lembrete da marcação**: um por marcação, cerca de 48 h antes (entre 48 h e 2 h antes). Só sai das 8h às 20h, por WhatsApp.
   - Leva dia, data, hora, serviço com valor e estado do sinal.
-  - Se o Martim mudar a hora, sai um lembrete novo com a hora certa.
+  - O Martim mudou a hora: sai um novo, com a hora certa.
   - Quem disse que não pode vir não recebe.
 - **Lembrete do sinal**: sinal por pagar 24 h depois de pedido → uma mensagem (8h–20h), sem valores nem IBAN. Não sai a quem recusou o sinal.
-- **Aviso ao Martim, às 9h**: marcações dos próximos dias sem celular (ficam sem lembrete).
+- **Aviso ao Martim, às 9h**: próximas marcações sem celular (sem lembrete).
 
 ## Remarcar e cancelar
 - **Remarcar**: cria a nova, depois apaga a antiga.
@@ -53,7 +52,7 @@ Versão de 15/12/2026. Horas no fuso de Lisboa.
 - Nunca propõe dia ou hora nem repete nada da conversa.
 
 ## Escrita
-- Uma língua por mensagem; duração da tabela; no Instagram dá o WhatsApp (+351 911 702 463) se pedirem.
+- Uma língua por mensagem; quem diz que não fala português passa a inglês (30/12); duração da tabela; no Instagram dá o WhatsApp (+351 911 702 463) se pedirem.
 - Não repete a abertura, a pergunta das vagas nem o emoji. Cliente escreve de novo enquanto ele pensa: uma resposta só, às duas. Sem o carro, dá a faixa de preço (citadino e carro grande).
 
 ## Áudios
