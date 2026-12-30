@@ -794,10 +794,12 @@ export class AnalystDataContext {
       name: "obter_desempenho",
       result: {
         agendamentos: externalMetrics?.appointments ?? null,
+        agendamentos_cancelados: externalMetrics?.cancelledAppointments ?? null,
+        agendamentos_da_equipe: externalMetrics?.teamAppointments ?? null,
         agendamentos_configurados: externalMetrics?.isConfigured ?? false,
         agendamentos_observacao:
           this.scope.channel === "todos"
-            ? "Métrica agregada do banco externo; não atribui agendamento a uma conversa específica."
+            ? "Marcados pelo agente e não cancelados, da agenda espelhada; não atribui agendamento a uma conversa específica."
             : "Indisponível por canal porque os agendamentos externos não têm vínculo confiável com a conversa.",
         autonomia: {
           conversas_autonomas: autonomy.autonomousConversations,

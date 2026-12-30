@@ -2,6 +2,7 @@ import "server-only";
 
 import { getMoedaDoCliente } from "@/lib/servicos/config";
 import { createAdminClient } from "@/lib/supabase/admin";
+import { lerTudo } from "@/lib/supabase/fetch-all";
 import { lerTemperaturas } from "@/lib/temperatura/leitura";
 
 import { canalDe, quemEscreveu, telefoneDe, telefoneLegivel } from "./conversas";
@@ -86,7 +87,7 @@ export async function dadosHoje(clienteSlug: string, fuso: string, agora = new D
     base.from("lexia_agendamentos").select("id, inicio, fim, titulo, nome_cliente, telefone_digitos, servico, executor, valor_previsto, origem, dados, dia_inteiro")
       .eq("cliente_slug", clienteSlug).gte("inicio", dHoje.inicio).lt("inicio", amanhaLim.fim).neq("estado", "cancelado").eq("dia_inteiro", false).order("inicio", { ascending: true }).limit(500),
     lerMensagensDaEspera(clienteSlug, agora),
-    base.from("lexia_mensagens").select("identificador_conversa, direccao, origem").eq("cliente_slug", clienteSlug).gte("criado_em", dHoje.inicio).lt("criado_em", dHoje.fim).limit(20000),
+    lerTudo<{ identificador_conversa: string; direccao: string; origem: string | null }>((a, b) => base.from("lexia_mensagens").select("identificador_conversa, direccao, origem").eq("cliente_slug", clienteSlug).gte("criado_em", dHoje.inicio).lt("criado_em", dHoje.fim).order("id").range(a, b)).then((data) => ({ data })),
     base.from("lexia_contactos").select("origem_tipo").eq("cliente_slug", clienteSlug).gte("criado_em", dHoje.inicio).lt("criado_em", dHoje.fim).limit(5000),
     base.from("lexia_contactos").select("origem_tipo, telefone_digitos").eq("cliente_slug", clienteSlug).gte("criado_em", sete.inicio).lt("criado_em", sete.fim).limit(5000),
     base.from("lexia_agendamentos").select("telefone_digitos").eq("cliente_slug", clienteSlug).neq("estado", "cancelado").gte("criado_no_google", sete.inicio).lt("criado_no_google", sete.fim).limit(2000),

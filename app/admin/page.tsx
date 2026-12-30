@@ -736,6 +736,8 @@ export default async function AdminDashboard({
 
     return {
       appointments: metrics?.appointments ?? null,
+      cancelledAppointments: metrics?.cancelledAppointments ?? 0,
+      teamAppointments: metrics?.teamAppointments ?? 0,
       activeConversations: activeConversationCounts.get(client.slug) ?? 0,
       autonomy: autonomyMetricsByClient.get(client.slug) ?? null,
       client,
@@ -764,6 +766,8 @@ export default async function AdminDashboard({
   const totals = rows.reduce(
     (current, row) => ({
       appointments: current.appointments + (row.appointments ?? 0),
+      cancelledAppointments: current.cancelledAppointments + row.cancelledAppointments,
+      teamAppointments: current.teamAppointments + row.teamAppointments,
       activeConversations:
         current.activeConversations + row.activeConversations,
       conversations: current.conversations + row.conversations,
@@ -775,6 +779,8 @@ export default async function AdminDashboard({
     }),
     {
       appointments: 0,
+      cancelledAppointments: 0,
+      teamAppointments: 0,
       activeConversations: 0,
       conversations: 0,
       followups: 0,
@@ -932,13 +938,18 @@ export default async function AdminDashboard({
             "Os agendamentos não possuem canal associado e não podem ser filtrados com segurança.",
           )
         : t(
-            "Agendamentos válidos criados no período, conforme o estado de cada cliente.",
+            "Agendamentos feitos pelo agente no período e não cancelados. Embaixo: os marcados pela equipe e os do agente que foram cancelados.",
           ),
       faisca: temAgendamentos ? serieAgendamentos : undefined,
       href: undefined,
       icone: <CalendarCheck aria-hidden="true" className="h-4 w-4" />,
       label: t("Agendamentos"),
-      nota: undefined,
+      nota: selectedChannel
+        ? undefined
+        : t("{equipe} pela equipe · {cancelados} cancelados", {
+              cancelados: numero.format(totals.cancelledAppointments),
+              equipe: numero.format(totals.teamAppointments),
+            }),
       valor: selectedChannel ? "--" : numero.format(totals.appointments),
     },
     {
@@ -1286,6 +1297,11 @@ export default async function AdminDashboard({
                         {row.conversionRate !== "--" ? (
                           <span className="ml-1.5 text-xs font-normal text-muted-foreground">
                             {row.conversionRate}
+                          </span>
+                        ) : null}
+                        {row.appointments !== null && row.teamAppointments ? (
+                          <span className="block text-xs font-normal text-muted-foreground">
+                            {t("+ {n} pela equipe", { n: numero.format(row.teamAppointments) })}
                           </span>
                         ) : null}
                       </dd>
