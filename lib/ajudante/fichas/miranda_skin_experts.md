@@ -1,6 +1,6 @@
 # Como funciona a Carol, agente da Miranda Skin Experts
 
-Versão de 15/12/2026. Horas no fuso de Boston.
+Versão de 30/12/2026. Horas no fuso de Boston.
 
 ## Canais e idiomas
 - WhatsApp e Direct do Instagram.
@@ -46,7 +46,7 @@ Versão de 15/12/2026. Horas no fuso de Boston.
 - Sem follow-up com marcação ou lembrete há < 48 h (07/12).
 - Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
 - 1.º cerca de 1 h depois e 2.º cerca de 24 h depois. Só de segunda a sábado, das 7h às 20h.
-- Se o cliente combinou um dia ("fala comigo sexta"), o follow-up sai nesse dia.
+- Cliente deu um dia: follow-up só nesse dia. Não diz que olhou a agenda nem retoma horário passado (30/12).
 - No Instagram só dentro das 24 h da Meta; fora disso, o Samuel é avisado para retomar à mão.
 - Alguns levam áudio do Samuel.
 - **Follow-ups de 3 e 7 dias** (interruptor "follow-ups longos"): a IA classifica o lead.

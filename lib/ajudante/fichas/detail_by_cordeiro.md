@@ -1,10 +1,10 @@
 # Como funciona o agente do Detail by Cordeiro
 
-Versão de 15/12/2026. Horas no fuso de Lisboa.
+Versão de 30/12/2026. Horas no fuso de Lisboa.
 
 ## Canais e idiomas
 - WhatsApp, Instagram e Messenger.
-- Entende áudio e fotos (carro, comprovante do sinal).
+- Entende áudio e fotos (carro, comprovante).
 - Português de Portugal (por "tu") ou inglês, conforme o cliente.
 - WhatsApp: ignora quem está salvo no celular do Martim. Lembretes e confirmações saem; follow-up não.
 
@@ -24,6 +24,7 @@ Versão de 15/12/2026. Horas no fuso de Lisboa.
 
 ## Marcação e confirmação
 - A hora que o Martim deu nunca é negada nem trocada (13/12).
+- Anúncio + "os pacotes": diz de que serviço ele é (30/12).
 - Pede sempre o carro. Com horário, serviço, carro, nome e telefone, faz um resumo; só o "sim" marca.
 - Sem resposta ao resumo: 15 minutos depois pergunta. **Nunca marca sozinho.**
 - Ao marcar: cria o evento, avisa o Martim (e a Lexia) e manda a confirmação com o sinal.
@@ -43,8 +44,8 @@ Versão de 15/12/2026. Horas no fuso de Lisboa.
 - Só nas que o agente marcou e seguem no horário dele; feitas ou movidas pelo Martim vão para ele.
 
 ## Follow-up (quem parou de responder)
-- Só emoji/reação ("😂"): sem resposta nem follow-up, salvo pergunta em aberto (07/12).
-- Nunca falou de serviço, preço ou horário: máx. 1 follow-up por 24 h (05/12).
+- Só emoji/reação: nem resposta nem follow-up, salvo pergunta em aberto.
+- Não falou de serviço nem preço: máx. 1 por 24 h.
 - Nunca há follow-up de 1 h. WhatsApp: 20 h, 3 dias e 7 dias (os longos pela temperatura, com o interruptor "follow-ups longos"; frio só o de 20 h). Os longos: até 10/dia, seg–sáb, 10h–18h.
 - Instagram e Messenger: só o de ~20 h (janela de 24 h da Meta); depois o Martim recebe aviso.
 - Na dúvida não sai. Não sai a quem: tem marcação ou lembrete há < 48 h, está com o Martim ou só o Martim escreveu (15/12), disse que não quer, disse que ia pensar ou dizia depois sem data, disse que fica longe/não dá, mostrou-se farto, fechou com "ok, obrigado", ou já levou 3 seguidos.
