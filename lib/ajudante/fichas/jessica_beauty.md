@@ -30,7 +30,7 @@ Versão de 30/12/2026. No ar desde 03/12. Horas de Boston.
 - Cada agendamento novo, remarcado ou cancelado avisa a equipe e a Lexia. Os avisos vão ao WhatsApp das meninas (+1 781-215-2208), nunca ao celular da Jessica.
 
 ## Lembretes
-- Dois por marcação, por WhatsApp, das 8h às 21h30: **24 h antes** (pede para confirmar) e **2 h antes** (só lembra).
+- Um por marcação (22/12), por WhatsApp, das 8h às 21h30, **24 h antes**: pede para confirmar. Com menos de 24 h: nenhum.
 - Valem para as marcações da equipe com telefone. Sem telefone, a equipe é avisada.
 
 ## Remarcar e cancelar
