@@ -1,6 +1,6 @@
 # Como funciona a Lucy, agente da Claudia Leite Spa
 
-Versão de 28/12/2026. Horas de Nova Iorque.
+Versão de 29/12/2026. Horas de Nova Iorque.
 
 ## Canais e idiomas
 - WhatsApp, Instagram e Messenger.
@@ -48,15 +48,13 @@ Versão de 28/12/2026. Horas de Nova Iorque.
 
 ## Follow-up (quem parou de responder)
 - Emoji/reação ou story sem assunto do spa: sem resposta nem follow-up, salvo pergunta em aberto.
-- Nunca falou de serviço, preço ou horário: máx. 1 por 24 h.
+- Nunca falou do spa: máx. 1 por 24 h.
+- Escolheu o horário e só faltam os dados: lembrete leve aos 20 min, 1 por dia, das 9h às 22h, a mais dos outros (29/12).
 - 1.º em 1 h e 2.º cerca de 22 h depois da mensagem dela, um de cada vez.
 - No máximo 2 em 24 h, de segunda a sábado, das 9h às 20h, sempre dentro das 24 h da Meta. Confere no cadastro se a oferta do anúncio vale.
 - Se a cliente disse quando volta ("te falo sexta"), o follow-up sai nesse dia às 10h.
 - Desmarcou e ninguém respondeu, ou aceitou ser procurada: um retorno, no dia seguinte ou no combinado. Fora do WhatsApp, ou com o horário antigo na agenda, lembra a equipe (28/12).
-- **Follow-ups de 3 e 7 dias** (interruptor "follow-ups longos"), pela temperatura:
-  - Morno: mais um aos 7 dias.
-  - Quente: mais um aos 3 dias e outro aos 7 dias.
-  - Só por WhatsApp, no máximo 10 por dia, de segunda a sábado das 10h às 18h.
+- **3 e 7 dias** (interruptor "follow-ups longos"): morno só aos 7, quente aos 3 e aos 7. Só WhatsApp, até 10 por dia, seg. a sáb., 10h às 18h.
 - Fora esse retorno, nunca sai com marcação feita ou lembrete há < 48 h, à espera do "sim" do resumo, em pausa, depois de recusa, adiamento ou despedida, em reclamação ou em conversa conduzida pela equipe.
 
 ## Lista de espera
