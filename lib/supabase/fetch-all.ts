@@ -52,3 +52,23 @@ export async function fetchAllSupabaseRows<T>(
     batchStart += concurrentPageCount * pageSize;
   }
 }
+
+/**
+ * Lê todas as páginas e rebenta se alguma falhar. O Supabase devolve no máximo 1000 linhas por pedido,
+ * mesmo com `.limit(30000)`: num mês cheio o app contava só as primeiras mil mensagens.
+ * A consulta tem de trazer uma ordem estável (`.order("id")`).
+ */
+export async function lerTudo<T>(
+  pagina: (de: number, ate: number) => PromiseLike<{ data: unknown; error: unknown }>,
+) {
+  const { data, error } = await fetchAllSupabaseRows<T>(async (de, ate) => {
+    const r = await pagina(de, ate);
+    return { data: (r.data ?? []) as T[], error: r.error };
+  });
+
+  if (error) {
+    throw new Error("Não foi possível ler os dados.");
+  }
+
+  return data;
+}

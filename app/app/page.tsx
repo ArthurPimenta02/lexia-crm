@@ -403,14 +403,20 @@ export default async function AppPage({ searchParams }: DashboardPageProps) {
     },
     {
       dica: t(
-        "Agendamentos válidos criados no período, conforme o estado usado por este cliente.",
+        "Agendamentos feitos pelo agente no período e não cancelados. Embaixo: os marcados pela equipe e os do agente que foram cancelados.",
       ),
       cor: "var(--ds-destaque)",
       faisca: externalMetrics.isConfigured ? serieAgendamentos : undefined,
       href: "/app/agenda",
       icone: <CalendarCheck aria-hidden="true" className="h-4 w-4" />,
       label: t("Agendamentos"),
-      nota: undefined,
+      nota:
+        externalMetrics.appointments === null
+          ? undefined
+          : t("{equipe} pela equipe · {cancelados} cancelados", {
+              cancelados: numero.format(externalMetrics.cancelledAppointments),
+              equipe: numero.format(externalMetrics.teamAppointments),
+            }),
       valor:
         externalMetrics.appointments === null
           ? "--"

@@ -1,16 +1,31 @@
-import { createClient } from "@supabase/supabase-js";
-
+import { ehAtendimento } from "@/lib/agenda/atendimento";
 import { getClientTimezone } from "@/lib/clientes/timezone";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { fetchAllSupabaseRows } from "@/lib/supabase/fetch-all";
 
+/**
+ * Agendamentos do período, iguais para TODAS as empresas (30/12/2026).
+ *
+ * Antes havia uma configuração por cliente: quem não estava na lista (Jessica, Kelly, Rosane) aparecia sem
+ * agendamentos, e Miranda e Detail liam a tabela do próprio agente, que continua "confirmada" depois de o
+ * evento ser apagado da agenda. Agora a fonte é uma só, `lexia_agendamentos`, a mesma do app, da agenda e do
+ * pipeline: o espelho do Google, do Pabau, do Moxie e do Vagaro que o serviço da plataforma mantém.
+ *
+ * O número principal continua a ser o do AGENTE (é ele que se divide pelas conversas); o que a equipe marcou
+ * e o que foi cancelado vêm à parte.
+ */
 export type ExternalClientMetrics = {
   /** Quando cada agendamento do período foi criado (para o gráfico por dia). */
   appointmentDates: string[];
   appointmentWeekdays: { label: string; value: number }[];
+  /** Marcados pelo agente no período e não cancelados. `null` = não sabemos (nunca confundir com zero). */
   appointments: number | null;
+  /** Marcados pelo agente no período e depois cancelados. */
+  cancelledAppointments: number;
   isConfigured: boolean;
   services: { label: string; value: number }[];
+  /** Marcados pela equipe no período e não cancelados. */
+  teamAppointments: number;
 };
 
 type MetricsRange = {
@@ -18,66 +33,14 @@ type MetricsRange = {
   start: Date;
 };
 
-type ExternalClientConfig = {
-  appointments: {
-    appointmentDateColumn: string;
-    dateColumn: string;
-    hasClienteSlug: boolean;
-    serviceColumn: string;
-    statusColumn: string;
-    statusValues: string[];
-    table: string;
-    /** Só as linhas com esta coluna = valor (ex.: origem = agente). */
-    onlyWhere?: { column: string; value: string };
-  };
-  envPrefix: string;
-  /**
-   * As marcações estão na Supabase CENTRAL (lexia_agendamentos, o espelho do Google), não numa base do
-   * cliente. Claudia, 13/11/2026: as marcações dela só existem no Google Calendar.
-   */
-  central?: boolean;
-};
-
-const clientConfigs: Record<string, ExternalClientConfig> = {
-  detail_by_cordeiro: {
-    appointments: {
-      appointmentDateColumn: "data_inicio",
-      dateColumn: "criado_em",
-      hasClienteSlug: true,
-      serviceColumn: "servico",
-      statusColumn: "estado",
-      statusValues: ["confirmada", "pendente_sinal"],
-      table: "marcacoes",
-    },
-    envPrefix: "DETAIL_BY_CORDEIRO",
-  },
-  miranda_skin_experts: {
-    appointments: {
-      appointmentDateColumn: "inicio",
-      dateColumn: "criado_em",
-      hasClienteSlug: false,
-      serviceColumn: "servico",
-      statusColumn: "status",
-      statusValues: ["confirmado"],
-      table: "agendamentos_miranda_skin",
-    },
-    envPrefix: "MIRANDA",
-  },
-  claudia_leite_spa: {
-    appointments: {
-      appointmentDateColumn: "inicio",
-      dateColumn: "criado_no_google",
-      hasClienteSlug: true,
-      // As que a Lucy marcou (como a Miranda, cuja tabela é a do agente): a conversão é do agente.
-      onlyWhere: { column: "origem", value: "agente" },
-      serviceColumn: "servico",
-      statusColumn: "estado",
-      statusValues: ["confirmado"],
-      table: "lexia_agendamentos",
-    },
-    central: true,
-    envPrefix: "CLAUDIA_LEITE_SPA",
-  },
+type LinhaAgenda = {
+  criado_no_google: string;
+  dados: unknown;
+  estado: string;
+  inicio: string;
+  origem: string;
+  servico: string | null;
+  titulo: string | null;
 };
 
 const emptyAppointmentWeekdays = [
@@ -95,99 +58,22 @@ function emptyExternalMetrics(isConfigured: boolean): ExternalClientMetrics {
     appointmentDates: [],
     appointmentWeekdays: emptyAppointmentWeekdays,
     appointments: null,
+    cancelledAppointments: 0,
     isConfigured,
     services: [],
+    teamAppointments: 0,
   };
 }
 
-function createExternalClient(config: ExternalClientConfig) {
-  if (config.central) {
-    return createAdminClient();
-  }
-
-  const supabaseUrl = process.env[`${config.envPrefix}_SUPABASE_URL`]?.trim();
-  const serviceRoleKey =
-    process.env[`${config.envPrefix}_SUPABASE_SERVICE_ROLE_KEY`]?.trim();
-
-  if (!supabaseUrl || !serviceRoleKey) {
-    return null;
-  }
-
-  return createClient(supabaseUrl, serviceRoleKey, {
-    auth: {
-      autoRefreshToken: false,
-      persistSession: false,
-    },
-  });
-}
-
-async function listAppointments(
-  supabase: ReturnType<typeof createExternalClient>,
-  config: ExternalClientConfig,
-  clienteSlug: string,
-  range: MetricsRange,
-) {
-  if (!supabase) {
-    return { data: null, error: null };
-  }
-
-  const selectedColumns = Array.from(
-    new Set([
-      "id",
-      config.appointments.appointmentDateColumn,
-      config.appointments.dateColumn,
-      config.appointments.serviceColumn,
-    ]),
-  ).join(",");
-
-  return fetchAllSupabaseRows<Record<string, unknown>>(async (from, to) => {
-    let query = supabase
-      .from(config.appointments.table)
-      .select(selectedColumns)
-      .in(config.appointments.statusColumn, config.appointments.statusValues)
-      .gte(config.appointments.dateColumn, range.start.toISOString())
-      .lt(config.appointments.dateColumn, range.end.toISOString());
-
-    if (config.appointments.hasClienteSlug) {
-      query = query.eq("cliente_slug", clienteSlug);
-    }
-
-    if (config.appointments.onlyWhere) {
-      query = query.eq(config.appointments.onlyWhere.column, config.appointments.onlyWhere.value);
-    }
-
-    const result = await query
-      .order(config.appointments.dateColumn, { ascending: true })
-      .order("id", { ascending: true })
-      .range(from, to);
-
-    return {
-      data: (result.data ?? []) as unknown as Record<string, unknown>[],
-      error: result.error,
-    };
-  });
-}
-
-function getTextValue(row: Record<string, unknown>, column: string) {
-  const value = row[column];
-
-  return typeof value === "string" && value.trim() ? value.trim() : null;
-}
-
-function buildServiceRanking(
-  rows: Record<string, unknown>[],
-  config: ExternalClientConfig,
-) {
+function buildServiceRanking(rows: LinhaAgenda[]) {
   const counts = new Map<string, number>();
 
   for (const row of rows) {
-    const service = getTextValue(row, config.appointments.serviceColumn);
+    const service = row.servico?.trim();
 
-    if (!service) {
-      continue;
+    if (service) {
+      counts.set(service, (counts.get(service) ?? 0) + 1);
     }
-
-    counts.set(service, (counts.get(service) ?? 0) + 1);
   }
 
   return Array.from(counts.entries())
@@ -196,43 +82,17 @@ function buildServiceRanking(
     .slice(0, 6);
 }
 
-function buildWeekdayCounts(
-  rows: Record<string, unknown>[],
-  config: ExternalClientConfig,
-  timeZone: string,
-) {
-  const counts = [...emptyAppointmentWeekdays];
-  const weekdayIndexes = new Map([
-    ["Mon", 0],
-    ["Tue", 1],
-    ["Wed", 2],
-    ["Thu", 3],
-    ["Fri", 4],
-    ["Sat", 5],
-    ["Sun", 6],
-  ]);
+function buildWeekdayCounts(rows: LinhaAgenda[], timeZone: string) {
+  const counts = emptyAppointmentWeekdays.map((dia) => ({ ...dia }));
+  const ordem = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+  const formato = new Intl.DateTimeFormat("en-US", { timeZone, weekday: "short" });
 
   for (const row of rows) {
-    const dateValue = getTextValue(row, config.appointments.appointmentDateColumn);
+    const indice = ordem.indexOf(formato.format(new Date(row.inicio)));
 
-    if (!dateValue) {
-      continue;
+    if (indice >= 0) {
+      counts[indice].value += 1;
     }
-
-    const weekday = new Intl.DateTimeFormat("en-US", {
-      timeZone,
-      weekday: "short",
-    }).format(new Date(dateValue));
-    const mondayFirstIndex = weekdayIndexes.get(weekday);
-
-    if (mondayFirstIndex === undefined) {
-      continue;
-    }
-
-    counts[mondayFirstIndex] = {
-      ...counts[mondayFirstIndex],
-      value: counts[mondayFirstIndex].value + 1,
-    };
   }
 
   return counts;
@@ -242,51 +102,56 @@ export async function getExternalClientMetrics(
   clienteSlug: string,
   range: MetricsRange,
 ): Promise<ExternalClientMetrics> {
-  const config = clientConfigs[clienteSlug];
+  // Service role: ignora o RLS. O filtro por `cliente_slug` é a única barreira entre empresas.
+  const supabase = createAdminClient();
+  const { data, error } = await fetchAllSupabaseRows<LinhaAgenda>(
+    async (from, to) => {
+      const result = await supabase
+        .from("lexia_agendamentos")
+        .select("criado_no_google, dados, estado, inicio, origem, servico, titulo")
+        .eq("cliente_slug", clienteSlug)
+        .eq("dia_inteiro", false)
+        .gte("criado_no_google", range.start.toISOString())
+        .lt("criado_no_google", range.end.toISOString())
+        .order("criado_no_google", { ascending: true })
+        .order("id", { ascending: true })
+        .range(from, to);
 
-  if (!config) {
-    return emptyExternalMetrics(false);
-  }
-
-  const supabase = createExternalClient(config);
-
-  if (!supabase) {
-    return emptyExternalMetrics(false);
-  }
-  const appointmentsListResult = await listAppointments(
-    supabase,
-    config,
-    clienteSlug,
-    range,
+      return { data: (result.data ?? []) as LinhaAgenda[], error: result.error };
+    },
   );
 
-  if (appointmentsListResult.error) {
-    console.error(
-      "Erro ao listar agendamentos externos",
-      appointmentsListResult.error,
-    );
+  if (error) {
+    console.error("Erro ao listar agendamentos", error);
+
+    return emptyExternalMetrics(true);
   }
 
-  const appointmentRows =
-    ((appointmentsListResult.data ?? []) as Record<string, unknown>[]) ?? [];
+  if (!data.length) {
+    // Período vazio numa empresa com agenda é zero; empresa sem agenda nenhuma é "não se aplica".
+    const { data: alguma } = await supabase
+      .from("lexia_agendamentos")
+      .select("id")
+      .eq("cliente_slug", clienteSlug)
+      .limit(1);
+
+    return alguma?.length
+      ? { ...emptyExternalMetrics(true), appointments: 0 }
+      : emptyExternalMetrics(false);
+  }
+
+  const doAgente = data.filter((row) => row.origem === "agente");
+  const validos = doAgente.filter((row) => row.estado !== "cancelado");
 
   return {
-    appointmentDates: appointmentsListResult.error
-      ? []
-      : appointmentRows
-          .map((row) => getTextValue(row, config.appointments.dateColumn))
-          .filter((valor): valor is string => Boolean(valor)),
-    appointmentWeekdays: appointmentsListResult.error
-      ? emptyAppointmentWeekdays
-      : buildWeekdayCounts(
-          appointmentRows,
-          config,
-          getClientTimezone(clienteSlug),
-        ),
-    appointments: appointmentsListResult.error ? null : appointmentRows.length,
+    appointmentDates: validos.map((row) => row.criado_no_google),
+    appointmentWeekdays: buildWeekdayCounts(validos, getClientTimezone(clienteSlug)),
+    appointments: validos.length,
+    cancelledAppointments: doAgente.length - validos.length,
     isConfigured: true,
-    services: appointmentsListResult.error
-      ? []
-      : buildServiceRanking(appointmentRows, config),
+    services: buildServiceRanking(validos),
+    teamAppointments: data.filter(
+      (row) => row.origem !== "agente" && row.estado !== "cancelado" && ehAtendimento(row),
+    ).length,
   };
 }

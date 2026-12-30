@@ -36,11 +36,9 @@ export const CLIENTES_DO_FUNIL: {
   { agenda: true, semDado: {}, slug: "miranda_skin_experts" },
   { agenda: true, semDado: {}, slug: "detail_by_cordeiro" },
   {
-    agenda: false,
-    semDado: {
-      compareceu: "agenda_sem_espelho",
-      marcada: "agenda_sem_espelho",
-    },
+    // 30/12: o espelho das agendas dela existe desde novembro.
+    agenda: true,
+    semDado: {},
     slug: "claudia_leite_spa",
   },
   {

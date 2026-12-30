@@ -14,6 +14,10 @@ import type { TextosDaArea } from "../traduzir";
  */
 const textos: TextosDaArea = {
   "pt-PT": {
+    "Agendamentos feitos pelo agente no período e não cancelados. Embaixo: os marcados pela equipe e os do agente que foram cancelados.":
+      "Marcações feitas pelo agente no período e não canceladas. Em baixo: as marcadas pela equipa e as do agente que foram canceladas.",
+    "{equipe} pela equipe · {cancelados} cancelados": "{equipe} pela equipa · {cancelados} canceladas",
+    "+ {n} pela equipe": "+ {n} pela equipa",
     "Taxa de primeira resposta": "Taxa de primeira resposta",
     "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipa.",
     "{responderam} de {total} responderam": "{responderam} de {total} responderam",
@@ -78,8 +82,6 @@ const textos: TextosDaArea = {
     "Conversas em que a primeira mensagem do cliente caiu dentro do período escolhido.":
       "Conversas em que a primeira mensagem do cliente caiu dentro do período escolhido.",
     "Conversas iniciadas": "Conversas iniciadas",
-    "Agendamentos válidos criados no período, conforme o estado usado por este cliente.":
-      "Marcações válidas criadas no período, conforme o estado usado por este cliente.",
     Agendamentos: "Marcações",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período. Não é atribuição individual: não diz que foi aquela conversa que gerou aquele agendamento.":
       "Marcações a dividir pelas conversas iniciadas no mesmo período. Não é atribuição individual: não diz que foi aquela conversa que gerou aquela marcação.",
@@ -141,8 +143,6 @@ const textos: TextosDaArea = {
       "Primeira mensagem recebida de cada conversa dentro do período.",
     "Os agendamentos não possuem canal associado e não podem ser filtrados com segurança.":
       "As marcações não têm canal associado e não podem ser filtradas com segurança.",
-    "Agendamentos válidos criados no período, conforme o estado de cada cliente.":
-      "Marcações válidas criadas no período, conforme o estado de cada cliente.",
     "Indisponível com filtro de canal, pois os agendamentos não registram essa origem.":
       "Indisponível com filtro de canal, pois as marcações não registam essa origem.",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período; sem atribuição individual.":
@@ -223,6 +223,10 @@ const textos: TextosDaArea = {
       'Em Campanhas, podes puxar o histórico com "Atualizar dados".',
   },
   es: {
+    "Agendamentos feitos pelo agente no período e não cancelados. Embaixo: os marcados pela equipe e os do agente que foram cancelados.":
+      "Citas hechas por el agente en el período y no canceladas. Abajo: las del equipo y las del agente que se cancelaron.",
+    "{equipe} pela equipe · {cancelados} cancelados": "{equipe} por el equipo · {cancelados} canceladas",
+    "+ {n} pela equipe": "+ {n} por el equipo",
     "Taxa de primeira resposta": "Tasa de primera respuesta",
     "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "De las personas que escribieron primero, cuántas volvieron a escribir después del primer mensaje del agente. No cuenta conversaciones que empezaron con un mensaje nuestro ni las respondidas solo por el equipo.",
     "{responderam} de {total} responderam": "{responderam} de {total} respondieron",
@@ -287,8 +291,6 @@ const textos: TextosDaArea = {
     "Conversas em que a primeira mensagem do cliente caiu dentro do período escolhido.":
       "Conversaciones en las que el primer mensaje del cliente llegó dentro del período elegido.",
     "Conversas iniciadas": "Conversaciones iniciadas",
-    "Agendamentos válidos criados no período, conforme o estado usado por este cliente.":
-      "Citas válidas creadas en el período, según el estado que usa este cliente.",
     Agendamentos: "Citas",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período. Não é atribuição individual: não diz que foi aquela conversa que gerou aquele agendamento.":
       "Citas divididas entre las conversaciones iniciadas en el mismo período. No es una atribución individual: no dice que fue esa conversación la que generó esa cita.",
@@ -350,8 +352,6 @@ const textos: TextosDaArea = {
       "Primer mensaje recibido de cada conversación dentro del período.",
     "Os agendamentos não possuem canal associado e não podem ser filtrados com segurança.":
       "Las citas no tienen un canal asociado y no se pueden filtrar con seguridad.",
-    "Agendamentos válidos criados no período, conforme o estado de cada cliente.":
-      "Citas válidas creadas en el período, según el estado de cada cliente.",
     "Indisponível com filtro de canal, pois os agendamentos não registram essa origem.":
       "No disponible con filtro de canal, porque las citas no registran ese origen.",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período; sem atribuição individual.":
@@ -432,6 +432,10 @@ const textos: TextosDaArea = {
       'En Campañas puedes traer el historial con "Actualizar datos".',
   },
   en: {
+    "Agendamentos feitos pelo agente no período e não cancelados. Embaixo: os marcados pela equipe e os do agente que foram cancelados.":
+      "Appointments booked by the agent in this period and not canceled. Below: those booked by the team and the agent's canceled ones.",
+    "{equipe} pela equipe · {cancelados} cancelados": "{equipe} by the team · {cancelados} canceled",
+    "+ {n} pela equipe": "+ {n} by the team",
     "Taxa de primeira resposta": "First reply rate",
     "Das pessoas que escreveram primeiro, quantas voltaram a escrever depois da primeira mensagem do agente. Não conta conversas que começaram por mensagem nossa nem as respondidas só pela equipe.": "Of the people who wrote first, how many wrote again after the agent's first message. Conversations started by us and those answered only by the team are not counted.",
     "{responderam} de {total} responderam": "{responderam} of {total} replied",
@@ -496,8 +500,6 @@ const textos: TextosDaArea = {
     "Conversas em que a primeira mensagem do cliente caiu dentro do período escolhido.":
       "Conversations where the customer's first message arrived within the selected period.",
     "Conversas iniciadas": "Conversations started",
-    "Agendamentos válidos criados no período, conforme o estado usado por este cliente.":
-      "Valid appointments created in this period, based on the status this business uses.",
     Agendamentos: "Appointments",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período. Não é atribuição individual: não diz que foi aquela conversa que gerou aquele agendamento.":
       "Appointments divided by conversations started in the same period. This isn't one-to-one attribution: it doesn't say that a given conversation led to a given appointment.",
@@ -559,8 +561,6 @@ const textos: TextosDaArea = {
       "First message received in each conversation within this period.",
     "Os agendamentos não possuem canal associado e não podem ser filtrados com segurança.":
       "Appointments have no channel attached, so they can't be filtered reliably.",
-    "Agendamentos válidos criados no período, conforme o estado de cada cliente.":
-      "Valid appointments created in this period, based on each customer's status.",
     "Indisponível com filtro de canal, pois os agendamentos não registram essa origem.":
       "Unavailable with a channel filter, because appointments don't record that source.",
     "Agendamentos divididos pelas conversas iniciadas no mesmo período; sem atribuição individual.":
